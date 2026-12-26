@@ -64,6 +64,15 @@ def main():
     ) as stream:
         claims = list(csv.DictReader(stream))
     assert len(claims) == 27
+    standalone = (
+        ROOT / "manuscript/sparse_residual_paper_en.md"
+    ).read_text(encoding="utf-8")
+    integrated = (
+        ROOT / "manuscript/integrated_warmstart_paper_en.md"
+    ).read_text(encoding="utf-8")
+    assert "+\\mathbf 1(c_t\\le0.90)" in standalone
+    assert "+\\mathbf 1(c_t\\le0.90)" in integrated
+    assert "most of that difference already comes from the stronger classical initialization" in integrated
     print(json.dumps({
         "status": "public release verified",
         "manifest_files": len(manifest["files"]),

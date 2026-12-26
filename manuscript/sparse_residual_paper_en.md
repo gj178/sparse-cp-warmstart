@@ -1,6 +1,6 @@
 # Event-driven sparse neural residuals for Newton warm starts in crystal plasticity
 
-> **Manuscript status.** Journal manuscript draft based on completed development and internally frozen held-out experiments, 26 December 2026. Target journal, author order, affiliations, corresponding author, CRediT roles, funding, competing interests, acknowledgements and journal-specific formatting are unresolved and must be supplied and approved by the accountable human authors before submission. Key numerical claims in this draft are mapped in `sparse_residual_paper_claim_map.csv`.
+> **Manuscript status.** Single-study draft retained for provenance. For submission, use the integrated manuscript `integrated_warmstart_paper_en.md`, which combines this study with the preceding boundary experiment and corrects the residual-combination equation. Target journal, author order, affiliations, corresponding author, CRediT roles, funding, competing interests, acknowledgements and journal-specific formatting remain unresolved and must be supplied and approved by the accountable human authors. Key numerical claims in this draft are mapped in `sparse_residual_paper_claim_map.csv`.
 
 ## Abstract
 
@@ -115,7 +115,7 @@ The complete candidate is
 \[
 \sigma_t^{\rm guess}
 =\sigma_t^{\rm base}
-\mathbf 1(c_t\le0.90)\,\alpha f_\theta(x_t).
++\mathbf 1(c_t\le0.90)\,\alpha f_\theta(x_t).
 \]
 
 There is no hidden state and no cross-increment latent update. If the indicator is zero, the residual feature rotation and network evaluation are not executed.
@@ -315,7 +315,7 @@ In the internally frozen held-out cohort, the sparse method reduced local Newton
 
 ## Data, code and reproducibility
 
-The research workspace contains formal manifests, train-only normalizers, signed-slip audits, model checkpoints, exported Fortran assets, frozen protocols, per-state CSV logs, summary JSON/CSV files, generated figures and SHA-256 manifests. The sparse-residual manifest records 540 entries and the corrected-v2 evidence manifest records 144; both were checked after workspace cleanup with no missing files or hash mismatch. Raw Abaqus database files and vendor UMAT sources are subject to software licences and are not publicly redistributed in the workspace. A persistent public repository and archive DOI remain outstanding. Reproduction is possible with licensed Abaqus 2024, Intel Fortran Classic 2021.13, Visual Studio 2022, Intel oneAPI and the Python environment recorded in `requirements_frozen.txt`.
+The research workspace contains formal manifests, train-only normalizers, signed-slip audits, model checkpoints, exported Fortran assets, frozen protocols, per-state CSV logs, summary JSON/CSV files, generated figures and SHA-256 manifests. The sparse-residual manifest records 540 entries and the corrected-v2 evidence manifest records 144; both were checked after workspace cleanup with no missing files or hash mismatch. A public code and data release is available at https://github.com/gj178/sparse-cp-warmstart and https://github.com/gj178/sparse-cp-warmstart/releases/tag/v1.0.1. Release v1.0.0 retains the earlier standalone snapshot and its residual-combination typography; v1.0.1 includes this corrected equation, the integrated manuscript and the updated provenance statements. Raw Abaqus database files and vendor UMAT sources are subject to software licences and are not publicly redistributed. A persistent archive DOI remains outstanding. Reproduction is possible with licensed Abaqus 2024, Intel Fortran Classic 2021.13, Visual Studio 2022, Intel oneAPI and the Python environment recorded in `requirements_frozen.txt`.
 
 ## Declarations
 

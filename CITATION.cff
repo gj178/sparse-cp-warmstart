@@ -1,13 +1,13 @@
 cff-version: 1.2.0
 message: "Please cite this software release and the associated article when available."
 type: software
-title: "Event-driven sparse neural residuals for Newton warm starts in crystal plasticity"
-version: 1.0.0
+title: "From stress accuracy to solver utility: neural warm starts in crystal plasticity"
+version: 1.0.1
 date-released: 2026-12-26
 license: MIT
 repository-code: "https://github.com/gj178/sparse-cp-warmstart"
 authors:
-  - name: "gj178"
+  - name: "The Authors"
 keywords:
   - crystal plasticity finite element
   - neural warm start
@@ -15,7 +15,8 @@ keywords:
   - event-driven inference
   - solver utility
 abstract: >-
-  Code, trained models, extracted data and evidence for an event-driven
-  stateless residual network that corrects classical stress extrapolation at
-  selected reversals in an implicit crystal-plasticity UMAT.
+  Code, trained models, extracted data and evidence for a controlled study of
+  recurrent and event-driven neural warm starts in implicit crystal plasticity.
+  The release includes the integrated boundary manuscript, corrected standalone
+  drafts, custom predictor modules and sanitized numerical evidence.
 

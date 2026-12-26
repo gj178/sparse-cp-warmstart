@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "created_utc": "2026-12-26T12:43:12.375415+00:00",
+  "version": "1.0.1",
+  "created_utc": "2026-12-26T14:59:18.409903+00:00",
   "files": [
     {
       "path": ".gitattributes",
@@ -11,36 +11,6 @@
       "path": ".gitignore",
       "bytes": 77,
       "sha256": "f5ec5a7942bee91a935fb10f14ac5980af99f4782c018df2b205dc7bff9429bc"
-    },
-    {
-      "path": "CHANGELOG.md",
-      "bytes": 410,
-      "sha256": "3c6e960b52f1a5d38fd88540dc528f84311e5e8ce674df974665547bc53fb23b"
-    },
-    {
-      "path": "CITATION.cff",
-      "bytes": 717,
-      "sha256": "93d6bba0311f02db213adaf269958bf63d4b5f31b77d3e765c073635922b457c"
-    },
-    {
-      "path": "DATA_LICENSE.md",
-      "bytes": 705,
-      "sha256": "edf1b9f0cc1fec3ea434ac8d31204f78df949940c30fa454415665ed156da4ce"
-    },
-    {
-      "path": "LICENSE",
-      "bytes": 1069,
-      "sha256": "321f11fbc0012b25ac4bf7905d84d358e74a6d9d761f62957e39c65461fe11fd"
-    },
-    {
-      "path": "NOTICE.md",
-      "bytes": 555,
-      "sha256": "0f6d8bb915da89acd2fdf655b7bbd2a08b5d2f2e66dc7d02df8e123dbe1fb5e6"
-    },
-    {
-      "path": "README.md",
-      "bytes": 5393,
-      "sha256": "e1d1564caf27d99f0c5991a2d87d7da3ecd9e02ddaacfea46539de4508cfa4f2"
     },
     {
       "path": "archive/prior_boundary_draft/boundary_figures/fig1_accuracy_is_not_iteration_benefit.pdf",
@@ -74,13 +44,13 @@
     },
     {
       "path": "archive/prior_boundary_draft/boundary_method_paper_en.md",
-      "bytes": 47238,
-      "sha256": "e60ce421b79040a83c0be1af31ca645006da6d31c98feda2f428a00932c994c9"
+      "bytes": 47564,
+      "sha256": "1f9defec7c6ceb74bcc22687627f09e8cb9600eb0cfafa353787ee90baee38ef"
     },
     {
       "path": "archive/prior_boundary_draft/boundary_paper_claim_map.csv",
-      "bytes": 5761,
-      "sha256": "ead3e51d20ad489fc3ee45ab39b27cf88518dfa395eee3382d13a9820f15072d"
+      "bytes": 5702,
+      "sha256": "7ddbb2a9222530bbc38ad5a0dfebbeed975b2e866fc206b0f3743618e2c88376"
     },
     {
       "path": "archive/prior_boundary_draft/corrected_v2_research_report.md",
@@ -121,6 +91,16 @@
       "path": "archive/prior_boundary_draft/revision_notes_2026-12-26.md",
       "bytes": 2506,
       "sha256": "56fb6f6402cf0e025c830a802c3a1fa064a8e05201c4087109e01c3b08b3afa5"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 1204,
+      "sha256": "3833ffb54c6eaae2990104907d73787b2fdfe36e4d0a610fe7fc7bc481174b6f"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 819,
+      "sha256": "9105368eb69c625be8136ee7a919e943108c3bce6370d1cfe9b84306773ab9b3"
     },
     {
       "path": "configs/baseline_parameters.json",
@@ -253,11 +233,6 @@
       "sha256": "7f2ed7edbded18d97ce64127f66036c64ddc9a7509a352fe4ce206a15fca3740"
     },
     {
-      "path": "data/README.md",
-      "bytes": 1523,
-      "sha256": "43d390a2b856e8fdef124b6dbc5b0a5914f23c0ffda257cca387cd677d7c4937"
-    },
-    {
       "path": "data/processed/online_v3/normalizer_v3.json",
       "bytes": 2104,
       "sha256": "977e457c819ccb3df8292265ded2ac30357511426fe7ccda72ebbcba6ffbb562"
@@ -286,6 +261,16 @@
       "path": "data/raw/validation/validation_dataset_v1.h5",
       "bytes": 28821492,
       "sha256": "1df3a63ce457fcc53b420efc2c64bddc78fa0d7a64a7764db97188c83deab98d"
+    },
+    {
+      "path": "data/README.md",
+      "bytes": 1523,
+      "sha256": "43d390a2b856e8fdef124b6dbc5b0a5914f23c0ffda257cca387cd677d7c4937"
+    },
+    {
+      "path": "DATA_LICENSE.md",
+      "bytes": 705,
+      "sha256": "edf1b9f0cc1fec3ea434ac8d31204f78df949940c30fa454415665ed156da4ce"
     },
     {
       "path": "docs/literature_review_zh_2021_2026.md",
@@ -323,6 +308,51 @@
       "sha256": "7341c7d22c25494b3ca50514b9e3789d5240ccba4ec44a492fa0cf8a6d117816"
     },
     {
+      "path": "LICENSE",
+      "bytes": 1069,
+      "sha256": "321f11fbc0012b25ac4bf7905d84d358e74a6d9d761f62957e39c65461fe11fd"
+    },
+    {
+      "path": "manuscript/boundary_figures/fig1_accuracy_is_not_iteration_benefit.pdf",
+      "bytes": 19172,
+      "sha256": "54fc65e659c7a65b962d98833a9e0ca1e079aded2d16748ed31a57c5f98b6863"
+    },
+    {
+      "path": "manuscript/boundary_figures/fig1_accuracy_is_not_iteration_benefit.png",
+      "bytes": 108836,
+      "sha256": "d057cc929eb778ea342fd6f29c7de492ee79390f0b2ff0527f01e41da27f5e5e"
+    },
+    {
+      "path": "manuscript/boundary_figures/fig2_confirmatory_iteration_effects.pdf",
+      "bytes": 22667,
+      "sha256": "eb8c113062586b58627ddcddbb2ef9750f66ad6dc3d4b7a901d230fcd28eef73"
+    },
+    {
+      "path": "manuscript/boundary_figures/fig2_confirmatory_iteration_effects.png",
+      "bytes": 202261,
+      "sha256": "4bd10f2b06ba59273fc4fc059e5b00f98d735791609928b610031ac1b230b1d6"
+    },
+    {
+      "path": "manuscript/boundary_figures/fig3_local_savings_and_end_to_end_cost.pdf",
+      "bytes": 19176,
+      "sha256": "9620f99187f2d59360f4f680cc8d517b20f57d9e2b7fba77c215c3d8be3829f3"
+    },
+    {
+      "path": "manuscript/boundary_figures/fig3_local_savings_and_end_to_end_cost.png",
+      "bytes": 90139,
+      "sha256": "3ca13c80779773b7e339be86c7c33e7d2e7411d997dfcab2783e775685792fc1"
+    },
+    {
+      "path": "manuscript/integrated_warmstart_merge_notes_zh.md",
+      "bytes": 2861,
+      "sha256": "8dd12442946d3d27e91e9313d245b69729600dfa16248fa5249c04da95eb18d8"
+    },
+    {
+      "path": "manuscript/integrated_warmstart_paper_en.md",
+      "bytes": 68398,
+      "sha256": "d4678743036c33318f504d10547333b1e4ce18bc64799721ce3e102ffbf80e79"
+    },
+    {
       "path": "manuscript/sparse_residual_figures/fig1_development_selection.pdf",
       "bytes": 19617,
       "sha256": "315dbf0e16668b98eacc2e699c9f85a0054d3e33f55e9474d82329acde6afbe8"
@@ -349,8 +379,8 @@
     },
     {
       "path": "manuscript/sparse_residual_paper_en.md",
-      "bytes": 46412,
-      "sha256": "9339a2892b2e6a82baf02495f18c8d1fe630a1637fe67ce17877f49f0890494c"
+      "bytes": 46845,
+      "sha256": "3c302bd67544df37b0b34b6d236430d2570a4cfb29dc42fb86eb375eaa17536d"
     },
     {
       "path": "manuscript/sparse_residual_report_2026-12-26.md",
@@ -606,6 +636,16 @@
       "path": "models/week9/symmetry_seed_20261228/cubic_symmetry.pt",
       "bytes": 77893,
       "sha256": "ee2c351bdd52bae137f9d81f2669a5aef5af0bd30b10dc0191d3fb74883dd942"
+    },
+    {
+      "path": "NOTICE.md",
+      "bytes": 555,
+      "sha256": "0f6d8bb915da89acd2fdf655b7bbd2a08b5d2f2e66dc7d02df8e123dbe1fb5e6"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6221,
+      "sha256": "72aa2a0b4ee2a1265218f97c67d6e1ae43240ce6628a6be36357e7fa46169858"
     },
     {
       "path": "requirements_frozen.txt",
@@ -3454,8 +3494,8 @@
     },
     {
       "path": "src_model/audit_public_release.py",
-      "bytes": 2729,
-      "sha256": "0a4a13e84bcaa3c2c7857eb4723a7e83518be334f5b3acdf109deb857379cd28"
+      "bytes": 3164,
+      "sha256": "648127d1f6eaec48fda50c8f3e9a4b983410cfae288abcb40cec8be3aba186d4"
     },
     {
       "path": "src_model/audit_signed_symmetry.py",

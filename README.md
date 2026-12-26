@@ -1,8 +1,8 @@
-# Event-driven sparse neural residuals for Newton warm starts in crystal plasticity
+# From stress accuracy to solver utility: neural warm starts in crystal plasticity
 
-This repository is the reproducible software, model and evidence release accompanying the manuscript of the same title. It studies when a neural initial guess changes the work of an implicit crystal-plasticity Newton solve and where the required inference is executed.
+This repository is the reproducible software, model and evidence release accompanying the integrated manuscript *From stress accuracy to solver utility: a controlled boundary study of recurrent and event-driven neural warm starts in crystal plasticity*. It studies when a neural initial guess changes the work of an implicit crystal-plasticity Newton solve and where the required inference is executed.
 
-The central method predicts a stress-space residual over a strong classical extrapolation. A stateless 30–24–6 network with 894 parameters is evaluated only at live strain reversals whose tensor cosine is at most 0.90. When the gate closes, feature rotations and network evaluation are skipped. The original constitutive Newton correction, tolerances and governing equations are retained.
+The first stage shows that an online-consistent recurrent predictor can be more accurate than persistence while increasing local Newton work. A live cosine gate recovers conditional local value, but a cheap classical extrapolator has a lower aggregate point estimate and the recurrent network still pays its inference cost at every state. The second stage therefore predicts a stress-space residual over a strong classical extrapolation. A stateless 30–24–6 network with 894 parameters is evaluated only at live strain reversals whose tensor cosine is at most 0.90. When the gate closes, feature rotations and network evaluation are skipped. The original constitutive Newton correction, tolerances and governing equations are retained.
 
 ## Main results
 
@@ -17,11 +17,11 @@ On 21 trajectories completed by all methods in the internally frozen held-out co
 | Original GRU with cosine write gate, full recurrence | 156,746 |
 | Step-scaled base + event-driven sparse residual | **151,713** |
 
-The sparse method used the residual network at 160 of 16,128 states. Relative to its step-scaled base it saved 484 local iterations (−0.318%; trajectory-bootstrap 95% CI −1,419 to +342). Relative to the gated recurrent comparator it saved 5,033 iterations (95% CI −7,542 to −2,805). Across 21 alternating timing pairs, wall-time and Abaqus-CPU intervals included zero. The results establish compute-skipping sparse inference and a local-work advantage over the tested recurrent implementation; they do not establish resolved end-to-end acceleration over the strong classical base.
+The sparse method used the residual network at 160 of 16,128 states. Relative to its step-scaled base it saved 484 local iterations (−0.318%; trajectory-bootstrap 95% CI −1,419 to +342). Relative to the gated recurrent comparator it saved 5,033 iterations (95% CI −7,542 to −2,805); the classical base alone already accounts for 4,549 iterations of that complete-method contrast. Across 21 alternating timing pairs, wall-time and Abaqus-CPU intervals included zero. The results establish compute-skipping sparse inference and a local-work advantage over the tested recurrent implementation; they do not establish resolved end-to-end acceleration or a resolved incremental neural benefit over the strong classical base.
 
 ## Repository layout
 
-- `manuscript/`: English manuscript, Chinese research report, claim map, submission checklist and figures.
+- `manuscript/`: integrated English submission draft, corrected standalone sparse-residual draft, Chinese research reports, claim maps, submission checklist and figures.
 - `src_model/`: model training, residual-target construction, statistical analysis, auditing and figure rendering.
 - `src_data/`: input rendering, Abaqus orchestration and timing scripts.
 - `fortran/`: the authors' custom `online_predict.f` modules. Commercial/vendor UMAT sources and compiled libraries are not included.
@@ -31,9 +31,9 @@ The sparse method used the residual network at 160 of 16,128 states. Relative to
 - `data/raw/`: extracted Abaqus histories for training, validation and calibration in HDF5 format.
 - `data/processed/online_v3/`: live-UMAT feature sequences and train-only normalizer used to train the residual regressor.
 - `docs/`: data context and literature review.
-- `archive/`: earlier boundary-study draft and compact supporting summaries, retained for provenance.
+- `archive/`: corrected boundary-study draft and compact supporting summaries, retained for provenance.
 
-The large HDF5 files are stored with Git LFS. A self-contained source-data snapshot is also attached to the `v1.0.0` GitHub Release.
+The large HDF5 files are stored with Git LFS. A self-contained source-data snapshot is attached to the `v1.0.1` GitHub Release. Release `v1.0.0` remains available as the earlier standalone sparse-residual snapshot.
 
 ## Quick verification
 
@@ -68,5 +68,5 @@ The authors' source code is released under the MIT License. Derived scientific d
 
 ## Citation
 
-Release metadata are provided in `CITATION.cff`. Author names, affiliations and the final article citation remain reserved for the accountable manuscript authors; the software release is maintained under the authenticated GitHub account `gj178`.
+Release metadata are provided in `CITATION.cff`. It uses the collective placeholder “The Authors”; personal author names, affiliations and the final article citation remain reserved for the accountable manuscript authors. The software release is maintained under the authenticated GitHub account `gj178`.
 
