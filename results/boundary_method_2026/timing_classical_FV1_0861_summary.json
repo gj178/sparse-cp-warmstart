@@ -1,0 +1,53 @@
+{
+  "trajectory": "FV1_0861",
+  "family": "C_symmetric",
+  "orientation": "OR060",
+  "setting": "confirmatory fixed N=96; alternating off versus beta=0.5 damped extrapolation; eight pairs; selected post hoc as largest damped saving",
+  "n_per_mode": 8,
+  "all_jobs_successful": true,
+  "local_iterations_persistence": 11120,
+  "local_iterations_damped": 10030,
+  "local_saved": 1090,
+  "local_percent": -9.802158273381295,
+  "metrics": {
+    "process_wall_s": {
+      "off_mean": 14.47363825,
+      "off_sd": 0.10038617168109205,
+      "off_median": 14.4713855,
+      "damped_mean": 14.521379624999998,
+      "damped_sd": 0.12095991931797362,
+      "damped_median": 14.4759725,
+      "paired_difference_mean": 0.04774137499999953,
+      "paired_difference_sd": 0.15941349953406225,
+      "difference_percent": 0.3298505474254031,
+      "welch_p": 0.40526866741533374,
+      "paired_p": 0.42497080972819745
+    },
+    "standard_os_cpu_s": {
+      "off_mean": 3.947265625,
+      "off_sd": 0.08636763296833815,
+      "off_median": 3.921875,
+      "damped_mean": 3.86328125,
+      "damped_sd": 0.122960482001042,
+      "damped_median": 3.8203125,
+      "paired_difference_mean": -0.083984375,
+      "paired_difference_sd": 0.08094788440002176,
+      "difference_percent": -2.127659574468085,
+      "welch_p": 0.13876254646850583,
+      "paired_p": 0.021882926974811232
+    },
+    "abaqus_cpu_reported_s": {
+      "off_mean": 2.1875,
+      "off_sd": 0.08345229603962792,
+      "off_median": 2.2,
+      "damped_mean": 2.125,
+      "damped_sd": 0.0886405260427919,
+      "damped_median": 2.1500000000000004,
+      "paired_difference_mean": -0.062499999999999944,
+      "paired_difference_sd": 0.13024701806293193,
+      "difference_percent": -2.857142857142857,
+      "welch_p": 0.16860886146426793,
+      "paired_p": 0.21683754561890126
+    }
+  }
+}

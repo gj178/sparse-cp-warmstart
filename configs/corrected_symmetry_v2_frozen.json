@@ -1,0 +1,31 @@
+{
+  "version": "corrected_signed_symmetry_v2",
+  "status": "FROZEN_BEFORE_GENERATING_OR_READING_FORMAL_TEST_SPLITS",
+  "training_data": "formal_v1 train only",
+  "selection_data": ["formal_v1 validation", "formal_v1 calibration diagnostics"],
+  "seeds": [20261224, 20261225, 20261226, 20261227, 20261228],
+  "models": {
+    "20261224": "models/corrected_symmetry_v2/seed_20261224/cubic_symmetry.pt",
+    "20261225": "models/corrected_symmetry_v2/seed_20261225/cubic_symmetry.pt",
+    "20261226": "models/corrected_symmetry_v2/seed_20261226/cubic_symmetry.pt",
+    "20261227": "models/corrected_symmetry_v2/seed_20261227/cubic_symmetry.pt",
+    "20261228": "models/corrected_symmetry_v2/seed_20261228/cubic_symmetry.pt"
+  },
+  "normalizer": "results/adjustment_v2_corrected/train_only_residual_normalizer.json",
+  "symmetry_correction": "signed gammasum channel permutation multiplied by sign of mapped direction-normal pair",
+  "symmetry_audit": "results/corrected_symmetry_v2/signed_slip_symmetry_audit.json",
+  "ensemble_rule": "unweighted mean of five independent seeds, no test-dependent subset selection",
+  "validation": {
+    "component_RMSE_MPa": 2.8181896209716797,
+    "component_MAE_MPa": 0.8182091116905212,
+    "Mises_RMSE_MPa": 5.925843238710388,
+    "whole_trajectory_bootstrap_95ci_component_RMSE_MPa": [2.507812684774399, 3.1012014329433435]
+  },
+  "calibration_diagnostic": {
+    "component_RMSE_MPa": 2.7134199142456055,
+    "component_MAE_MPa": 0.787095844745636,
+    "Mises_RMSE_MPa": 5.408377647399902
+  },
+  "frozen_before_test": true,
+  "formal_test_status_at_freeze": "inputs rendered only; no test ODB or label generated or read"
+}

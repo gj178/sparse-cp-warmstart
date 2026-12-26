@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "fit_split": "train",
+  "allowed_for_transform": ["train", "validation", "calibration", "test_interpolation", "test_unseen_orientation", "test_unseen_path", "test_combined_ood"],
+  "excluded_from_statistics": ["all week-3 engineering pilot trajectories", "all rejected/non-converged attempts"],
+  "rules": {
+    "stress_and_previous_stress": "component-wise standardization using train accepted states only; save 6 mean and 6 positive scales",
+    "incremental_strain_and_strain": "component-wise train-only standardization; never mix validation or test scaling",
+    "SDV1_to_12": "train-only mean and floored std; zero-variance systems use explicit positive floor",
+    "time": "normalize by each prescribed trajectory duration; duration itself is standardized using train trajectories only",
+    "orientation": "represent as rotation matrix or lattice-frame transformation; raw discontinuous Euler angles are not direct numerical features",
+    "excluded_numeric_features": ["Abaqus built-in PE", "Abaqus built-in PEEQ", "raw failed or rejected increments"],
+    "split_usage": {
+      "train": "fit normalization and model parameters",
+      "validation": "early stopping and hyperparameter selection using frozen train normalization",
+      "calibration": "fit uncertainty scales and gate thresholds using frozen train normalization",
+      "all tests": "inference only; no statistic, threshold, or model selection may use target labels"
+    }
+  },
+  "serialized_artifact_requirements": ["fitted_split=train", "n_train_rows", "feature_names", "mean", "scale", "data/manifest hashes"]
+}

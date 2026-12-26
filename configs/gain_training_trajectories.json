@@ -1,0 +1,74 @@
+[
+  {
+    "trajectory_id": "FV1_0001",
+    "family": "M_tension",
+    "orientation_id": "OR001",
+    "target_increments": 120
+  },
+  {
+    "trajectory_id": "FV1_0061",
+    "family": "M_tension",
+    "orientation_id": "OR103",
+    "target_increments": 120
+  },
+  {
+    "trajectory_id": "FV1_0121",
+    "family": "M_compression",
+    "orientation_id": "OR001",
+    "target_increments": 120
+  },
+  {
+    "trajectory_id": "FV1_0169",
+    "family": "M_compression",
+    "orientation_id": "OR083",
+    "target_increments": 120
+  },
+  {
+    "trajectory_id": "FV1_0217",
+    "family": "C_symmetric",
+    "orientation_id": "OR001",
+    "target_increments": 200
+  },
+  {
+    "trajectory_id": "FV1_0281",
+    "family": "C_symmetric",
+    "orientation_id": "OR108",
+    "target_increments": 200
+  },
+  {
+    "trajectory_id": "FV1_0345",
+    "family": "B_variable",
+    "orientation_id": "OR001",
+    "target_increments": 220
+  },
+  {
+    "trajectory_id": "FV1_0409",
+    "family": "B_variable",
+    "orientation_id": "OR108",
+    "target_increments": 220
+  },
+  {
+    "trajectory_id": "FV1_0473",
+    "family": "S_shear",
+    "orientation_id": "OR001",
+    "target_increments": 180
+  },
+  {
+    "trajectory_id": "FV1_0521",
+    "family": "S_shear",
+    "orientation_id": "OR083",
+    "target_increments": 180
+  },
+  {
+    "trajectory_id": "FV1_0569",
+    "family": "R_rate",
+    "orientation_id": "OR001",
+    "target_increments": 120
+  },
+  {
+    "trajectory_id": "FV1_0605",
+    "family": "R_rate",
+    "orientation_id": "OR059",
+    "target_increments": 120
+  }
+]

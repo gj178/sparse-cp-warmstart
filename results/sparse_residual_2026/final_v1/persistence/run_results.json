@@ -1,0 +1,275 @@
+{
+  "config": "configs\\sparse_residual_final_v1.json",
+  "config_sha256": "eb414b5d3e90ba42931593f4f40c4006a434fec72870f4bbcaeb47eb50617973",
+  "method": {
+    "mode": "record",
+    "short": "per",
+    "description": "previous committed stress; no predictor override"
+  },
+  "results": [
+    {
+      "trajectory_id": "FV1_0809",
+      "method": "persistence",
+      "job": "sr_per_0809",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 23.865
+    },
+    {
+      "trajectory_id": "FV1_0839",
+      "method": "persistence",
+      "job": "sr_per_0839",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 23.981
+    },
+    {
+      "trajectory_id": "FV1_0863",
+      "method": "persistence",
+      "job": "sr_per_0863",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 20.939
+    },
+    {
+      "trajectory_id": "FV1_0895",
+      "method": "persistence",
+      "job": "sr_per_0895",
+      "returncode": 1,
+      "completed": false,
+      "expected_states": 768,
+      "logged_states": 528,
+      "ok": false,
+      "wall_s": 24.307
+    },
+    {
+      "trajectory_id": "FV1_0927",
+      "method": "persistence",
+      "job": "sr_per_0927",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 22.809
+    },
+    {
+      "trajectory_id": "FV1_0951",
+      "method": "persistence",
+      "job": "sr_per_0951",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 23.69
+    },
+    {
+      "trajectory_id": "FV1_0810",
+      "method": "persistence",
+      "job": "sr_per_0810",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 21.335
+    },
+    {
+      "trajectory_id": "FV1_0840",
+      "method": "persistence",
+      "job": "sr_per_0840",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 23.887
+    },
+    {
+      "trajectory_id": "FV1_0864",
+      "method": "persistence",
+      "job": "sr_per_0864",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 19.706
+    },
+    {
+      "trajectory_id": "FV1_0896",
+      "method": "persistence",
+      "job": "sr_per_0896",
+      "returncode": 1,
+      "completed": false,
+      "expected_states": 768,
+      "logged_states": 0,
+      "ok": false,
+      "wall_s": 21.755
+    },
+    {
+      "trajectory_id": "FV1_0928",
+      "method": "persistence",
+      "job": "sr_per_0928",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 20.176
+    },
+    {
+      "trajectory_id": "FV1_0952",
+      "method": "persistence",
+      "job": "sr_per_0952",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 23.006
+    },
+    {
+      "trajectory_id": "FV1_0811",
+      "method": "persistence",
+      "job": "sr_per_0811",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 22.828
+    },
+    {
+      "trajectory_id": "FV1_0841",
+      "method": "persistence",
+      "job": "sr_per_0841",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 20.635
+    },
+    {
+      "trajectory_id": "FV1_0865",
+      "method": "persistence",
+      "job": "sr_per_0865",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 22.731
+    },
+    {
+      "trajectory_id": "FV1_0897",
+      "method": "persistence",
+      "job": "sr_per_0897",
+      "returncode": 1,
+      "completed": false,
+      "expected_states": 768,
+      "logged_states": 0,
+      "ok": false,
+      "wall_s": 22.662
+    },
+    {
+      "trajectory_id": "FV1_0929",
+      "method": "persistence",
+      "job": "sr_per_0929",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 19.659
+    },
+    {
+      "trajectory_id": "FV1_0953",
+      "method": "persistence",
+      "job": "sr_per_0953",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 19.708
+    },
+    {
+      "trajectory_id": "FV1_0812",
+      "method": "persistence",
+      "job": "sr_per_0812",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 19.21
+    },
+    {
+      "trajectory_id": "FV1_0842",
+      "method": "persistence",
+      "job": "sr_per_0842",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 19.669
+    },
+    {
+      "trajectory_id": "FV1_0866",
+      "method": "persistence",
+      "job": "sr_per_0866",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 20.662
+    },
+    {
+      "trajectory_id": "FV1_0898",
+      "method": "persistence",
+      "job": "sr_per_0898",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 20.537
+    },
+    {
+      "trajectory_id": "FV1_0930",
+      "method": "persistence",
+      "job": "sr_per_0930",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 20.036
+    },
+    {
+      "trajectory_id": "FV1_0954",
+      "method": "persistence",
+      "job": "sr_per_0954",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 20.347
+    }
+  ]
+}

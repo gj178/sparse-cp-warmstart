@@ -1,0 +1,27 @@
+{
+  "diagnostic_enabled": true,
+  "diagnostic_mode": "shadow: observe only; sigma0 and all constitutive equations unchanged",
+  "changed_files": [
+    "diagnostics.f added",
+    "OXFORD-UMAT.f call timer and accepted-increment flush",
+    "cpsolver.f branch/convergence and local iteration counters"
+  ],
+  "counters": {
+    "calls": "UMAT solve calls recorded for initialized material points",
+    "elastic_calls": "pure elastic branch",
+    "plastic_calls": "CP_Dunne branch",
+    "inner_iter_total": "sum of iter returned by Dunne_innerloop (and Hardie backup if enabled) per UMAT call",
+    "outer_iter_total": "CP_Dunne outer loop counter",
+    "failed_calls": "cpconv==0",
+    "cutback_requests": "pnewdt==cutback"
+  },
+  "outputs": [
+    "shadow_diagnostics_by_increment.csv",
+    "shadow_diagnostics_inner_iter_histogram.csv"
+  ],
+  "timer": {
+    "implementation": "Fortran system_clock around solve",
+    "resolution_limit": "about 1 ms; zeros for sub-resolution calls; lower-bound only",
+    "authoritative_overhead": "Abaqus .msg total CPU and wallclock"
+  }
+}

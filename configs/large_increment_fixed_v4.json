@@ -1,0 +1,10 @@
+{
+  "purpose": "Escalation after the pre-registered fixed N=72 grid exposed nonconvergence on difficult variable-amplitude trajectories",
+  "frozen_after_N72_failures_before_N96_runs": true,
+  "n_fixed_increments": 96,
+  "trajectories": "all 24 trajectories in configs/independent_online_v3_calibration.json",
+  "step_control": "request initial = maximum = minimum = duration / 96, targeting a constant increment grid; every produced run is audited for exact accepted-state alignment and successful completion",
+  "record": "compiled_online v3 seed 20261224, CP_PREDICT_MODE=record",
+  "gated": "compiled_gated v3 seed 20261224, CP_PREDICT_MODE=hybrid, live cosine <= 0.99",
+  "paired_metric": "sum of logged local_iters over identical accepted increment keys (kinc, npt)"
+}

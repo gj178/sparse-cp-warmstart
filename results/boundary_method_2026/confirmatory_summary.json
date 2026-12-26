@@ -1,0 +1,5315 @@
+{
+  "protocol": "boundary_confirmatory_fixed96_v1",
+  "frozen_utc": "2026-12-26T10:47:46.542013+00:00",
+  "sign_convention": "delta = intervention - persistence; negative is fewer local Newton iterations",
+  "baseline": {
+    "method": "persistence",
+    "solver_completed": 20,
+    "incomplete_ids": [
+      "FV1_0891",
+      "FV1_0892",
+      "FV1_0893",
+      "FV1_0894"
+    ],
+    "local_iters": 154772,
+    "states": 15360
+  },
+  "methods": {
+    "classical_beta100": {
+      "method": "classical_beta100",
+      "solver_completed": 20,
+      "solver_incomplete_ids": [
+        "FV1_0891",
+        "FV1_0892",
+        "FV1_0893",
+        "FV1_0894"
+      ],
+      "failure_rate_percent": 16.666666666666668,
+      "failure_rate_wilson95_percent": [
+        6.678676328632951,
+        35.853070649699056
+      ],
+      "paired_complete_trajectories": 20,
+      "excluded_from_paired": [
+        {
+          "trajectory": "FV1_0891",
+          "family": "B_variable",
+          "orientation": "OR042",
+          "reason": "baseline_and_intervention_incomplete",
+          "baseline_completed": false,
+          "intervention_completed": false,
+          "logged_states": 0
+        },
+        {
+          "trajectory": "FV1_0892",
+          "family": "B_variable",
+          "orientation": "OR046",
+          "reason": "baseline_and_intervention_incomplete",
+          "baseline_completed": false,
+          "intervention_completed": false,
+          "logged_states": 384
+        },
+        {
+          "trajectory": "FV1_0893",
+          "family": "B_variable",
+          "orientation": "OR060",
+          "reason": "baseline_and_intervention_incomplete",
+          "baseline_completed": false,
+          "intervention_completed": false,
+          "logged_states": 560
+        },
+        {
+          "trajectory": "FV1_0894",
+          "family": "B_variable",
+          "orientation": "OR063",
+          "reason": "baseline_and_intervention_incomplete",
+          "baseline_completed": false,
+          "intervention_completed": false,
+          "logged_states": 0
+        }
+      ],
+      "baseline_local_iters": 154772,
+      "intervention_local_iters": 154131,
+      "delta_iters": -641,
+      "relative_percent": -0.41415759956581294,
+      "trajectories_improved": 15,
+      "trajectories_worsened": 5,
+      "trajectories_unchanged": 0,
+      "best_delta_iters": -1553,
+      "worst_delta_iters": 3387,
+      "states_baseline": 15360,
+      "states_intervention": 15360,
+      "activated_states": 15360,
+      "activated_coverage_percent": 100.0,
+      "activated_beneficial_states": 5142,
+      "activated_harmful_states": 1447,
+      "activated_unchanged_states": 8771,
+      "activated_delta_iters": -641,
+      "inactive_delta_iters": 0,
+      "bootstrap": {
+        "seed": 20261226,
+        "draws": 10000,
+        "trajectory_ci95": [
+          -9620.025,
+          10429.399999999994
+        ],
+        "orientation_cluster_ci95": [
+          -11371.0,
+          9852.0
+        ]
+      },
+      "largest_absolute_trajectory": {
+        "trajectory": "FV1_0860",
+        "delta_iters": 3387
+      },
+      "leave_one_trajectory_out_min_delta": -4028,
+      "leave_one_trajectory_out_max_delta": 912,
+      "leave_one_out_all_still_negative": false,
+      "leave_one_out": [
+        {
+          "omit": "FV1_0805",
+          "delta_without": -385
+        },
+        {
+          "omit": "FV1_0806",
+          "delta_without": -880
+        },
+        {
+          "omit": "FV1_0807",
+          "delta_without": 189
+        },
+        {
+          "omit": "FV1_0808",
+          "delta_without": -237
+        },
+        {
+          "omit": "FV1_0835",
+          "delta_without": -346
+        },
+        {
+          "omit": "FV1_0836",
+          "delta_without": -565
+        },
+        {
+          "omit": "FV1_0837",
+          "delta_without": 912
+        },
+        {
+          "omit": "FV1_0838",
+          "delta_without": -531
+        },
+        {
+          "omit": "FV1_0859",
+          "delta_without": -3490
+        },
+        {
+          "omit": "FV1_0860",
+          "delta_without": -4028
+        },
+        {
+          "omit": "FV1_0861",
+          "delta_without": -574
+        },
+        {
+          "omit": "FV1_0862",
+          "delta_without": -670
+        },
+        {
+          "omit": "FV1_0923",
+          "delta_without": 511
+        },
+        {
+          "omit": "FV1_0924",
+          "delta_without": -241
+        },
+        {
+          "omit": "FV1_0925",
+          "delta_without": -97
+        },
+        {
+          "omit": "FV1_0926",
+          "delta_without": -497
+        },
+        {
+          "omit": "FV1_0947",
+          "delta_without": -25
+        },
+        {
+          "omit": "FV1_0948",
+          "delta_without": -1019
+        },
+        {
+          "omit": "FV1_0949",
+          "delta_without": 332
+        },
+        {
+          "omit": "FV1_0950",
+          "delta_without": -538
+        }
+      ],
+      "by_family": [
+        {
+          "family": "C_symmetric",
+          "paired_trajectories": 4,
+          "delta_iters": 6198,
+          "activated_states": 3072,
+          "improved_trajectories": 1,
+          "worsened_trajectories": 3,
+          "equal_trajectories": 0
+        },
+        {
+          "family": "M_compression",
+          "paired_trajectories": 4,
+          "delta_iters": -2034,
+          "activated_states": 3072,
+          "improved_trajectories": 4,
+          "worsened_trajectories": 0,
+          "equal_trajectories": 0
+        },
+        {
+          "family": "M_tension",
+          "paired_trajectories": 4,
+          "delta_iters": -1251,
+          "activated_states": 3072,
+          "improved_trajectories": 3,
+          "worsened_trajectories": 1,
+          "equal_trajectories": 0
+        },
+        {
+          "family": "R_rate",
+          "paired_trajectories": 4,
+          "delta_iters": -1314,
+          "activated_states": 3072,
+          "improved_trajectories": 3,
+          "worsened_trajectories": 1,
+          "equal_trajectories": 0
+        },
+        {
+          "family": "S_shear",
+          "paired_trajectories": 4,
+          "delta_iters": -2240,
+          "activated_states": 3072,
+          "improved_trajectories": 4,
+          "worsened_trajectories": 0,
+          "equal_trajectories": 0
+        }
+      ],
+      "by_orientation": [
+        {
+          "orientation": "OR042",
+          "paired_trajectories": 5,
+          "delta_iters": 530,
+          "improved_trajectories": 4,
+          "worsened_trajectories": 1
+        },
+        {
+          "orientation": "OR046",
+          "paired_trajectories": 5,
+          "delta_iters": 3528,
+          "improved_trajectories": 2,
+          "worsened_trajectories": 3
+        },
+        {
+          "orientation": "OR060",
+          "paired_trajectories": 5,
+          "delta_iters": -3967,
+          "improved_trajectories": 5,
+          "worsened_trajectories": 0
+        },
+        {
+          "orientation": "OR063",
+          "paired_trajectories": 5,
+          "delta_iters": -732,
+          "improved_trajectories": 4,
+          "worsened_trajectories": 1
+        }
+      ],
+      "by_trajectory": [
+        {
+          "trajectory": "FV1_0805",
+          "family": "M_tension",
+          "orientation": "OR042",
+          "baseline_local_iters": 6923,
+          "intervention_local_iters": 6667,
+          "delta_iters": -256,
+          "relative_percent": -3.6978188646540517,
+          "states": 768,
+          "activated_states": 768,
+          "coverage_percent": 100.0,
+          "improved_states": 183,
+          "worsened_states": 12,
+          "unchanged_states": 573,
+          "activated_delta_iters": -256,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 183,
+          "activated_harmful_states": 12,
+          "activated_unchanged_states": 573
+        },
+        {
+          "trajectory": "FV1_0806",
+          "family": "M_tension",
+          "orientation": "OR046",
+          "baseline_local_iters": 5817,
+          "intervention_local_iters": 6056,
+          "delta_iters": 239,
+          "relative_percent": 4.108647068935878,
+          "states": 768,
+          "activated_states": 768,
+          "coverage_percent": 100.0,
+          "improved_states": 32,
+          "worsened_states": 140,
+          "unchanged_states": 596,
+          "activated_delta_iters": 239,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 32,
+          "activated_harmful_states": 140,
+          "activated_unchanged_states": 596
+        },
+        {
+          "trajectory": "FV1_0807",
+          "family": "M_tension",
+          "orientation": "OR060",
+          "baseline_local_iters": 7161,
+          "intervention_local_iters": 6331,
+          "delta_iters": -830,
+          "relative_percent": -11.590559977656753,
+          "states": 768,
+          "activated_states": 768,
+          "coverage_percent": 100.0,
+          "improved_states": 399,
+          "worsened_states": 11,
+          "unchanged_states": 358,
+          "activated_delta_iters": -830,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 399,
+          "activated_harmful_states": 11,
+          "activated_unchanged_states": 358
+        },
+        {
+          "trajectory": "FV1_0808",
+          "family": "M_tension",
+          "orientation": "OR063",
+          "baseline_local_iters": 6469,
+          "intervention_local_iters": 6065,
+          "delta_iters": -404,
+          "relative_percent": -6.245169268820528,
+          "states": 768,
+          "activated_states": 768,
+          "coverage_percent": 100.0,
+          "improved_states": 284,
+          "worsened_states": 17,
+          "unchanged_states": 467,
+          "activated_delta_iters": -404,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 284,
+          "activated_harmful_states": 17,
+          "activated_unchanged_states": 467
+        },
+        {
+          "trajectory": "FV1_0835",
+          "family": "M_compression",
+          "orientation": "OR042",
+          "baseline_local_iters": 6875,
+          "intervention_local_iters": 6580,
+          "delta_iters": -295,
+          "relative_percent": -4.290909090909091,
+          "states": 768,
+          "activated_states": 768,
+          "coverage_percent": 100.0,
+          "improved_states": 184,
+          "worsened_states": 21,
+          "unchanged_states": 563,
+          "activated_delta_iters": -295,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 184,
+          "activated_harmful_states": 21,
+          "activated_unchanged_states": 563
+        },
+        {
+          "trajectory": "FV1_0836",
+          "family": "M_compression",
+          "orientation": "OR046",
+          "baseline_local_iters": 6419,
+          "intervention_local_iters": 6343,
+          "delta_iters": -76,
+          "relative_percent": -1.183985044399439,
+          "states": 768,
+          "activated_states": 768,
+          "coverage_percent": 100.0,
+          "improved_states": 108,
+          "worsened_states": 21,
+          "unchanged_states": 639,
+          "activated_delta_iters": -76,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 108,
+          "activated_harmful_states": 21,
+          "activated_unchanged_states": 639
+        },
+        {
+          "trajectory": "FV1_0837",
+          "family": "M_compression",
+          "orientation": "OR060",
+          "baseline_local_iters": 7049,
+          "intervention_local_iters": 5496,
+          "delta_iters": -1553,
+          "relative_percent": -22.031493828911902,
+          "states": 768,
+          "activated_states": 768,
+          "coverage_percent": 100.0,
+          "improved_states": 631,
+          "worsened_states": 17,
+          "unchanged_states": 120,
+          "activated_delta_iters": -1553,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 631,
+          "activated_harmful_states": 17,
+          "activated_unchanged_states": 120
+        },
+        {
+          "trajectory": "FV1_0838",
+          "family": "M_compression",
+          "orientation": "OR063",
+          "baseline_local_iters": 6700,
+          "intervention_local_iters": 6590,
+          "delta_iters": -110,
+          "relative_percent": -1.6417910447761195,
+          "states": 768,
+          "activated_states": 768,
+          "coverage_percent": 100.0,
+          "improved_states": 111,
+          "worsened_states": 21,
+          "unchanged_states": 636,
+          "activated_delta_iters": -110,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 111,
+          "activated_harmful_states": 21,
+          "activated_unchanged_states": 636
+        },
+        {
+          "trajectory": "FV1_0859",
+          "family": "C_symmetric",
+          "orientation": "OR042",
+          "baseline_local_iters": 16113,
+          "intervention_local_iters": 18962,
+          "delta_iters": 2849,
+          "relative_percent": 17.681375287035312,
+          "states": 768,
+          "activated_states": 768,
+          "coverage_percent": 100.0,
+          "improved_states": 220,
+          "worsened_states": 256,
+          "unchanged_states": 292,
+          "activated_delta_iters": 2849,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 220,
+          "activated_harmful_states": 256,
+          "activated_unchanged_states": 292
+        },
+        {
+          "trajectory": "FV1_0860",
+          "family": "C_symmetric",
+          "orientation": "OR046",
+          "baseline_local_iters": 12764,
+          "intervention_local_iters": 16151,
+          "delta_iters": 3387,
+          "relative_percent": 26.53556878721404,
+          "states": 768,
+          "activated_states": 768,
+          "coverage_percent": 100.0,
+          "improved_states": 162,
+          "worsened_states": 389,
+          "unchanged_states": 217,
+          "activated_delta_iters": 3387,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 162,
+          "activated_harmful_states": 389,
+          "activated_unchanged_states": 217
+        },
+        {
+          "trajectory": "FV1_0861",
+          "family": "C_symmetric",
+          "orientation": "OR060",
+          "baseline_local_iters": 11120,
+          "intervention_local_iters": 11053,
+          "delta_iters": -67,
+          "relative_percent": -0.6025179856115108,
+          "states": 768,
+          "activated_states": 768,
+          "coverage_percent": 100.0,
+          "improved_states": 458,
+          "worsened_states": 143,
+          "unchanged_states": 167,
+          "activated_delta_iters": -67,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 458,
+          "activated_harmful_states": 143,
+          "activated_unchanged_states": 167
+        },
+        {
+          "trajectory": "FV1_0862",
+          "family": "C_symmetric",
+          "orientation": "OR063",
+          "baseline_local_iters": 7918,
+          "intervention_local_iters": 7947,
+          "delta_iters": 29,
+          "relative_percent": 0.3662541045718616,
+          "states": 768,
+          "activated_states": 768,
+          "coverage_percent": 100.0,
+          "improved_states": 166,
+          "worsened_states": 73,
+          "unchanged_states": 529,
+          "activated_delta_iters": 29,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 166,
+          "activated_harmful_states": 73,
+          "activated_unchanged_states": 529
+        },
+        {
+          "trajectory": "FV1_0923",
+          "family": "S_shear",
+          "orientation": "OR042",
+          "baseline_local_iters": 6376,
+          "intervention_local_iters": 5224,
+          "delta_iters": -1152,
+          "relative_percent": -18.06775407779172,
+          "states": 768,
+          "activated_states": 768,
+          "coverage_percent": 100.0,
+          "improved_states": 608,
+          "worsened_states": 16,
+          "unchanged_states": 144,
+          "activated_delta_iters": -1152,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 608,
+          "activated_harmful_states": 16,
+          "activated_unchanged_states": 144
+        },
+        {
+          "trajectory": "FV1_0924",
+          "family": "S_shear",
+          "orientation": "OR046",
+          "baseline_local_iters": 6760,
+          "intervention_local_iters": 6360,
+          "delta_iters": -400,
+          "relative_percent": -5.9171597633136095,
+          "states": 768,
+          "activated_states": 768,
+          "coverage_percent": 100.0,
+          "improved_states": 224,
+          "worsened_states": 8,
+          "unchanged_states": 536,
+          "activated_delta_iters": -400,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 224,
+          "activated_harmful_states": 8,
+          "activated_unchanged_states": 536
+        },
+        {
+          "trajectory": "FV1_0925",
+          "family": "S_shear",
+          "orientation": "OR060",
+          "baseline_local_iters": 6888,
+          "intervention_local_iters": 6344,
+          "delta_iters": -544,
+          "relative_percent": -7.897793263646922,
+          "states": 768,
+          "activated_states": 768,
+          "coverage_percent": 100.0,
+          "improved_states": 296,
+          "worsened_states": 16,
+          "unchanged_states": 456,
+          "activated_delta_iters": -544,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 296,
+          "activated_harmful_states": 16,
+          "activated_unchanged_states": 456
+        },
+        {
+          "trajectory": "FV1_0926",
+          "family": "S_shear",
+          "orientation": "OR063",
+          "baseline_local_iters": 6552,
+          "intervention_local_iters": 6408,
+          "delta_iters": -144,
+          "relative_percent": -2.197802197802198,
+          "states": 768,
+          "activated_states": 768,
+          "coverage_percent": 100.0,
+          "improved_states": 128,
+          "worsened_states": 24,
+          "unchanged_states": 616,
+          "activated_delta_iters": -144,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 128,
+          "activated_harmful_states": 24,
+          "activated_unchanged_states": 616
+        },
+        {
+          "trajectory": "FV1_0947",
+          "family": "R_rate",
+          "orientation": "OR042",
+          "baseline_local_iters": 7225,
+          "intervention_local_iters": 6609,
+          "delta_iters": -616,
+          "relative_percent": -8.525951557093425,
+          "states": 768,
+          "activated_states": 768,
+          "coverage_percent": 100.0,
+          "improved_states": 345,
+          "worsened_states": 10,
+          "unchanged_states": 413,
+          "activated_delta_iters": -616,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 345,
+          "activated_harmful_states": 10,
+          "activated_unchanged_states": 413
+        },
+        {
+          "trajectory": "FV1_0948",
+          "family": "R_rate",
+          "orientation": "OR046",
+          "baseline_local_iters": 5817,
+          "intervention_local_iters": 6195,
+          "delta_iters": 378,
+          "relative_percent": 6.498194945848375,
+          "states": 768,
+          "activated_states": 768,
+          "coverage_percent": 100.0,
+          "improved_states": 37,
+          "worsened_states": 226,
+          "unchanged_states": 505,
+          "activated_delta_iters": 378,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 37,
+          "activated_harmful_states": 226,
+          "activated_unchanged_states": 505
+        },
+        {
+          "trajectory": "FV1_0949",
+          "family": "R_rate",
+          "orientation": "OR060",
+          "baseline_local_iters": 7154,
+          "intervention_local_iters": 6181,
+          "delta_iters": -973,
+          "relative_percent": -13.600782778864971,
+          "states": 768,
+          "activated_states": 768,
+          "coverage_percent": 100.0,
+          "improved_states": 462,
+          "worsened_states": 11,
+          "unchanged_states": 295,
+          "activated_delta_iters": -973,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 462,
+          "activated_harmful_states": 11,
+          "activated_unchanged_states": 295
+        },
+        {
+          "trajectory": "FV1_0950",
+          "family": "R_rate",
+          "orientation": "OR063",
+          "baseline_local_iters": 6672,
+          "intervention_local_iters": 6569,
+          "delta_iters": -103,
+          "relative_percent": -1.5437649880095923,
+          "states": 768,
+          "activated_states": 768,
+          "coverage_percent": 100.0,
+          "improved_states": 104,
+          "worsened_states": 15,
+          "unchanged_states": 649,
+          "activated_delta_iters": -103,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 104,
+          "activated_harmful_states": 15,
+          "activated_unchanged_states": 649
+        }
+      ]
+    },
+    "classical_beta050": {
+      "method": "classical_beta050",
+      "solver_completed": 20,
+      "solver_incomplete_ids": [
+        "FV1_0891",
+        "FV1_0892",
+        "FV1_0893",
+        "FV1_0894"
+      ],
+      "failure_rate_percent": 16.666666666666668,
+      "failure_rate_wilson95_percent": [
+        6.678676328632951,
+        35.853070649699056
+      ],
+      "paired_complete_trajectories": 20,
+      "excluded_from_paired": [
+        {
+          "trajectory": "FV1_0891",
+          "family": "B_variable",
+          "orientation": "OR042",
+          "reason": "baseline_and_intervention_incomplete",
+          "baseline_completed": false,
+          "intervention_completed": false,
+          "logged_states": 0
+        },
+        {
+          "trajectory": "FV1_0892",
+          "family": "B_variable",
+          "orientation": "OR046",
+          "reason": "baseline_and_intervention_incomplete",
+          "baseline_completed": false,
+          "intervention_completed": false,
+          "logged_states": 384
+        },
+        {
+          "trajectory": "FV1_0893",
+          "family": "B_variable",
+          "orientation": "OR060",
+          "reason": "baseline_and_intervention_incomplete",
+          "baseline_completed": false,
+          "intervention_completed": false,
+          "logged_states": 560
+        },
+        {
+          "trajectory": "FV1_0894",
+          "family": "B_variable",
+          "orientation": "OR063",
+          "reason": "baseline_and_intervention_incomplete",
+          "baseline_completed": false,
+          "intervention_completed": false,
+          "logged_states": 0
+        }
+      ],
+      "baseline_local_iters": 154772,
+      "intervention_local_iters": 149412,
+      "delta_iters": -5360,
+      "relative_percent": -3.4631587108779365,
+      "trajectories_improved": 17,
+      "trajectories_worsened": 3,
+      "trajectories_unchanged": 0,
+      "best_delta_iters": -1090,
+      "worst_delta_iters": 984,
+      "states_baseline": 15360,
+      "states_intervention": 15360,
+      "activated_states": 15360,
+      "activated_coverage_percent": 100.0,
+      "activated_beneficial_states": 3930,
+      "activated_harmful_states": 689,
+      "activated_unchanged_states": 10741,
+      "activated_delta_iters": -5360,
+      "inactive_delta_iters": 0,
+      "bootstrap": {
+        "seed": 20261226,
+        "draws": 10000,
+        "trajectory_ci95": [
+          -8543.05,
+          -1802.9500000000007
+        ],
+        "orientation_cluster_ci95": [
+          -10528.0,
+          -212.0
+        ]
+      },
+      "largest_absolute_trajectory": {
+        "trajectory": "FV1_0861",
+        "delta_iters": -1090
+      },
+      "leave_one_trajectory_out_min_delta": -6344,
+      "leave_one_trajectory_out_max_delta": -4270,
+      "leave_one_out_all_still_negative": true,
+      "leave_one_out": [
+        {
+          "omit": "FV1_0805",
+          "delta_without": -5038
+        },
+        {
+          "omit": "FV1_0806",
+          "delta_without": -5403
+        },
+        {
+          "omit": "FV1_0807",
+          "delta_without": -4954
+        },
+        {
+          "omit": "FV1_0808",
+          "delta_without": -5245
+        },
+        {
+          "omit": "FV1_0835",
+          "delta_without": -5052
+        },
+        {
+          "omit": "FV1_0836",
+          "delta_without": -5184
+        },
+        {
+          "omit": "FV1_0837",
+          "delta_without": -4785
+        },
+        {
+          "omit": "FV1_0838",
+          "delta_without": -5191
+        },
+        {
+          "omit": "FV1_0859",
+          "delta_without": -5173
+        },
+        {
+          "omit": "FV1_0860",
+          "delta_without": -6344
+        },
+        {
+          "omit": "FV1_0861",
+          "delta_without": -4270
+        },
+        {
+          "omit": "FV1_0862",
+          "delta_without": -4922
+        },
+        {
+          "omit": "FV1_0923",
+          "delta_without": -5200
+        },
+        {
+          "omit": "FV1_0924",
+          "delta_without": -4896
+        },
+        {
+          "omit": "FV1_0925",
+          "delta_without": -4704
+        },
+        {
+          "omit": "FV1_0926",
+          "delta_without": -5104
+        },
+        {
+          "omit": "FV1_0947",
+          "delta_without": -4760
+        },
+        {
+          "omit": "FV1_0948",
+          "delta_without": -5428
+        },
+        {
+          "omit": "FV1_0949",
+          "delta_without": -4942
+        },
+        {
+          "omit": "FV1_0950",
+          "delta_without": -5245
+        }
+      ],
+      "by_family": [
+        {
+          "family": "C_symmetric",
+          "paired_trajectories": 4,
+          "delta_iters": -731,
+          "activated_states": 3072,
+          "improved_trajectories": 3,
+          "worsened_trajectories": 1,
+          "equal_trajectories": 0
+        },
+        {
+          "family": "M_compression",
+          "paired_trajectories": 4,
+          "delta_iters": -1228,
+          "activated_states": 3072,
+          "improved_trajectories": 4,
+          "worsened_trajectories": 0,
+          "equal_trajectories": 0
+        },
+        {
+          "family": "M_tension",
+          "paired_trajectories": 4,
+          "delta_iters": -800,
+          "activated_states": 3072,
+          "improved_trajectories": 3,
+          "worsened_trajectories": 1,
+          "equal_trajectories": 0
+        },
+        {
+          "family": "R_rate",
+          "paired_trajectories": 4,
+          "delta_iters": -1065,
+          "activated_states": 3072,
+          "improved_trajectories": 3,
+          "worsened_trajectories": 1,
+          "equal_trajectories": 0
+        },
+        {
+          "family": "S_shear",
+          "paired_trajectories": 4,
+          "delta_iters": -1536,
+          "activated_states": 3072,
+          "improved_trajectories": 4,
+          "worsened_trajectories": 0,
+          "equal_trajectories": 0
+        }
+      ],
+      "by_orientation": [
+        {
+          "orientation": "OR042",
+          "paired_trajectories": 5,
+          "delta_iters": -1577,
+          "improved_trajectories": 5,
+          "worsened_trajectories": 0
+        },
+        {
+          "orientation": "OR046",
+          "paired_trajectories": 5,
+          "delta_iters": 455,
+          "improved_trajectories": 2,
+          "worsened_trajectories": 3
+        },
+        {
+          "orientation": "OR060",
+          "paired_trajectories": 5,
+          "delta_iters": -3145,
+          "improved_trajectories": 5,
+          "worsened_trajectories": 0
+        },
+        {
+          "orientation": "OR063",
+          "paired_trajectories": 5,
+          "delta_iters": -1093,
+          "improved_trajectories": 5,
+          "worsened_trajectories": 0
+        }
+      ],
+      "by_trajectory": [
+        {
+          "trajectory": "FV1_0805",
+          "family": "M_tension",
+          "orientation": "OR042",
+          "baseline_local_iters": 6923,
+          "intervention_local_iters": 6601,
+          "delta_iters": -322,
+          "relative_percent": -4.651162790697675,
+          "states": 768,
+          "activated_states": 768,
+          "coverage_percent": 100.0,
+          "improved_states": 182,
+          "worsened_states": 8,
+          "unchanged_states": 578,
+          "activated_delta_iters": -322,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 182,
+          "activated_harmful_states": 8,
+          "activated_unchanged_states": 578
+        },
+        {
+          "trajectory": "FV1_0806",
+          "family": "M_tension",
+          "orientation": "OR046",
+          "baseline_local_iters": 5817,
+          "intervention_local_iters": 5860,
+          "delta_iters": 43,
+          "relative_percent": 0.7392126525700533,
+          "states": 768,
+          "activated_states": 768,
+          "coverage_percent": 100.0,
+          "improved_states": 49,
+          "worsened_states": 71,
+          "unchanged_states": 648,
+          "activated_delta_iters": 43,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 49,
+          "activated_harmful_states": 71,
+          "activated_unchanged_states": 648
+        },
+        {
+          "trajectory": "FV1_0807",
+          "family": "M_tension",
+          "orientation": "OR060",
+          "baseline_local_iters": 7161,
+          "intervention_local_iters": 6755,
+          "delta_iters": -406,
+          "relative_percent": -5.669599217986315,
+          "states": 768,
+          "activated_states": 768,
+          "coverage_percent": 100.0,
+          "improved_states": 225,
+          "worsened_states": 6,
+          "unchanged_states": 537,
+          "activated_delta_iters": -406,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 225,
+          "activated_harmful_states": 6,
+          "activated_unchanged_states": 537
+        },
+        {
+          "trajectory": "FV1_0808",
+          "family": "M_tension",
+          "orientation": "OR063",
+          "baseline_local_iters": 6469,
+          "intervention_local_iters": 6354,
+          "delta_iters": -115,
+          "relative_percent": -1.7777090740454475,
+          "states": 768,
+          "activated_states": 768,
+          "coverage_percent": 100.0,
+          "improved_states": 83,
+          "worsened_states": 12,
+          "unchanged_states": 673,
+          "activated_delta_iters": -115,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 83,
+          "activated_harmful_states": 12,
+          "activated_unchanged_states": 673
+        },
+        {
+          "trajectory": "FV1_0835",
+          "family": "M_compression",
+          "orientation": "OR042",
+          "baseline_local_iters": 6875,
+          "intervention_local_iters": 6567,
+          "delta_iters": -308,
+          "relative_percent": -4.48,
+          "states": 768,
+          "activated_states": 768,
+          "coverage_percent": 100.0,
+          "improved_states": 175,
+          "worsened_states": 15,
+          "unchanged_states": 578,
+          "activated_delta_iters": -308,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 175,
+          "activated_harmful_states": 15,
+          "activated_unchanged_states": 578
+        },
+        {
+          "trajectory": "FV1_0836",
+          "family": "M_compression",
+          "orientation": "OR046",
+          "baseline_local_iters": 6419,
+          "intervention_local_iters": 6243,
+          "delta_iters": -176,
+          "relative_percent": -2.741860102819754,
+          "states": 768,
+          "activated_states": 768,
+          "coverage_percent": 100.0,
+          "improved_states": 136,
+          "worsened_states": 8,
+          "unchanged_states": 624,
+          "activated_delta_iters": -176,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 136,
+          "activated_harmful_states": 8,
+          "activated_unchanged_states": 624
+        },
+        {
+          "trajectory": "FV1_0837",
+          "family": "M_compression",
+          "orientation": "OR060",
+          "baseline_local_iters": 7049,
+          "intervention_local_iters": 6474,
+          "delta_iters": -575,
+          "relative_percent": -8.157185416371117,
+          "states": 768,
+          "activated_states": 768,
+          "coverage_percent": 100.0,
+          "improved_states": 315,
+          "worsened_states": 3,
+          "unchanged_states": 450,
+          "activated_delta_iters": -575,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 315,
+          "activated_harmful_states": 3,
+          "activated_unchanged_states": 450
+        },
+        {
+          "trajectory": "FV1_0838",
+          "family": "M_compression",
+          "orientation": "OR063",
+          "baseline_local_iters": 6700,
+          "intervention_local_iters": 6531,
+          "delta_iters": -169,
+          "relative_percent": -2.5223880597014925,
+          "states": 768,
+          "activated_states": 768,
+          "coverage_percent": 100.0,
+          "improved_states": 102,
+          "worsened_states": 13,
+          "unchanged_states": 653,
+          "activated_delta_iters": -169,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 102,
+          "activated_harmful_states": 13,
+          "activated_unchanged_states": 653
+        },
+        {
+          "trajectory": "FV1_0859",
+          "family": "C_symmetric",
+          "orientation": "OR042",
+          "baseline_local_iters": 16113,
+          "intervention_local_iters": 15926,
+          "delta_iters": -187,
+          "relative_percent": -1.1605535902687272,
+          "states": 768,
+          "activated_states": 768,
+          "coverage_percent": 100.0,
+          "improved_states": 339,
+          "worsened_states": 98,
+          "unchanged_states": 331,
+          "activated_delta_iters": -187,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 339,
+          "activated_harmful_states": 98,
+          "activated_unchanged_states": 331
+        },
+        {
+          "trajectory": "FV1_0860",
+          "family": "C_symmetric",
+          "orientation": "OR046",
+          "baseline_local_iters": 12764,
+          "intervention_local_iters": 13748,
+          "delta_iters": 984,
+          "relative_percent": 7.70918207458477,
+          "states": 768,
+          "activated_states": 768,
+          "coverage_percent": 100.0,
+          "improved_states": 266,
+          "worsened_states": 227,
+          "unchanged_states": 275,
+          "activated_delta_iters": 984,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 266,
+          "activated_harmful_states": 227,
+          "activated_unchanged_states": 275
+        },
+        {
+          "trajectory": "FV1_0861",
+          "family": "C_symmetric",
+          "orientation": "OR060",
+          "baseline_local_iters": 11120,
+          "intervention_local_iters": 10030,
+          "delta_iters": -1090,
+          "relative_percent": -9.802158273381295,
+          "states": 768,
+          "activated_states": 768,
+          "coverage_percent": 100.0,
+          "improved_states": 401,
+          "worsened_states": 57,
+          "unchanged_states": 310,
+          "activated_delta_iters": -1090,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 401,
+          "activated_harmful_states": 57,
+          "activated_unchanged_states": 310
+        },
+        {
+          "trajectory": "FV1_0862",
+          "family": "C_symmetric",
+          "orientation": "OR063",
+          "baseline_local_iters": 7918,
+          "intervention_local_iters": 7480,
+          "delta_iters": -438,
+          "relative_percent": -5.531699924223289,
+          "states": 768,
+          "activated_states": 768,
+          "coverage_percent": 100.0,
+          "improved_states": 190,
+          "worsened_states": 32,
+          "unchanged_states": 546,
+          "activated_delta_iters": -438,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 190,
+          "activated_harmful_states": 32,
+          "activated_unchanged_states": 546
+        },
+        {
+          "trajectory": "FV1_0923",
+          "family": "S_shear",
+          "orientation": "OR042",
+          "baseline_local_iters": 6376,
+          "intervention_local_iters": 6216,
+          "delta_iters": -160,
+          "relative_percent": -2.5094102885821834,
+          "states": 768,
+          "activated_states": 768,
+          "coverage_percent": 100.0,
+          "improved_states": 80,
+          "worsened_states": 8,
+          "unchanged_states": 680,
+          "activated_delta_iters": -160,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 80,
+          "activated_harmful_states": 8,
+          "activated_unchanged_states": 680
+        },
+        {
+          "trajectory": "FV1_0924",
+          "family": "S_shear",
+          "orientation": "OR046",
+          "baseline_local_iters": 6760,
+          "intervention_local_iters": 6296,
+          "delta_iters": -464,
+          "relative_percent": -6.863905325443787,
+          "states": 768,
+          "activated_states": 768,
+          "coverage_percent": 100.0,
+          "improved_states": 240,
+          "worsened_states": 8,
+          "unchanged_states": 520,
+          "activated_delta_iters": -464,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 240,
+          "activated_harmful_states": 8,
+          "activated_unchanged_states": 520
+        },
+        {
+          "trajectory": "FV1_0925",
+          "family": "S_shear",
+          "orientation": "OR060",
+          "baseline_local_iters": 6888,
+          "intervention_local_iters": 6232,
+          "delta_iters": -656,
+          "relative_percent": -9.523809523809524,
+          "states": 768,
+          "activated_states": 768,
+          "coverage_percent": 100.0,
+          "improved_states": 320,
+          "worsened_states": 0,
+          "unchanged_states": 448,
+          "activated_delta_iters": -656,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 320,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 448
+        },
+        {
+          "trajectory": "FV1_0926",
+          "family": "S_shear",
+          "orientation": "OR063",
+          "baseline_local_iters": 6552,
+          "intervention_local_iters": 6296,
+          "delta_iters": -256,
+          "relative_percent": -3.907203907203907,
+          "states": 768,
+          "activated_states": 768,
+          "coverage_percent": 100.0,
+          "improved_states": 136,
+          "worsened_states": 8,
+          "unchanged_states": 624,
+          "activated_delta_iters": -256,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 136,
+          "activated_harmful_states": 8,
+          "activated_unchanged_states": 624
+        },
+        {
+          "trajectory": "FV1_0947",
+          "family": "R_rate",
+          "orientation": "OR042",
+          "baseline_local_iters": 7225,
+          "intervention_local_iters": 6625,
+          "delta_iters": -600,
+          "relative_percent": -8.304498269896193,
+          "states": 768,
+          "activated_states": 768,
+          "coverage_percent": 100.0,
+          "improved_states": 312,
+          "worsened_states": 3,
+          "unchanged_states": 453,
+          "activated_delta_iters": -600,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 312,
+          "activated_harmful_states": 3,
+          "activated_unchanged_states": 453
+        },
+        {
+          "trajectory": "FV1_0948",
+          "family": "R_rate",
+          "orientation": "OR046",
+          "baseline_local_iters": 5817,
+          "intervention_local_iters": 5885,
+          "delta_iters": 68,
+          "relative_percent": 1.1689874505758981,
+          "states": 768,
+          "activated_states": 768,
+          "coverage_percent": 100.0,
+          "improved_states": 66,
+          "worsened_states": 97,
+          "unchanged_states": 605,
+          "activated_delta_iters": 68,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 66,
+          "activated_harmful_states": 97,
+          "activated_unchanged_states": 605
+        },
+        {
+          "trajectory": "FV1_0949",
+          "family": "R_rate",
+          "orientation": "OR060",
+          "baseline_local_iters": 7154,
+          "intervention_local_iters": 6736,
+          "delta_iters": -418,
+          "relative_percent": -5.842885099245177,
+          "states": 768,
+          "activated_states": 768,
+          "coverage_percent": 100.0,
+          "improved_states": 234,
+          "worsened_states": 6,
+          "unchanged_states": 528,
+          "activated_delta_iters": -418,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 234,
+          "activated_harmful_states": 6,
+          "activated_unchanged_states": 528
+        },
+        {
+          "trajectory": "FV1_0950",
+          "family": "R_rate",
+          "orientation": "OR063",
+          "baseline_local_iters": 6672,
+          "intervention_local_iters": 6557,
+          "delta_iters": -115,
+          "relative_percent": -1.723621103117506,
+          "states": 768,
+          "activated_states": 768,
+          "coverage_percent": 100.0,
+          "improved_states": 79,
+          "worsened_states": 9,
+          "unchanged_states": 680,
+          "activated_delta_iters": -115,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 79,
+          "activated_harmful_states": 9,
+          "activated_unchanged_states": 680
+        }
+      ]
+    },
+    "neural_seed20261224": {
+      "method": "neural_seed20261224",
+      "solver_completed": 20,
+      "solver_incomplete_ids": [
+        "FV1_0891",
+        "FV1_0892",
+        "FV1_0893",
+        "FV1_0894"
+      ],
+      "failure_rate_percent": 16.666666666666668,
+      "failure_rate_wilson95_percent": [
+        6.678676328632951,
+        35.853070649699056
+      ],
+      "paired_complete_trajectories": 20,
+      "excluded_from_paired": [
+        {
+          "trajectory": "FV1_0891",
+          "family": "B_variable",
+          "orientation": "OR042",
+          "reason": "baseline_and_intervention_incomplete",
+          "baseline_completed": false,
+          "intervention_completed": false,
+          "logged_states": 0
+        },
+        {
+          "trajectory": "FV1_0892",
+          "family": "B_variable",
+          "orientation": "OR046",
+          "reason": "baseline_and_intervention_incomplete",
+          "baseline_completed": false,
+          "intervention_completed": false,
+          "logged_states": 384
+        },
+        {
+          "trajectory": "FV1_0893",
+          "family": "B_variable",
+          "orientation": "OR060",
+          "reason": "baseline_and_intervention_incomplete",
+          "baseline_completed": false,
+          "intervention_completed": false,
+          "logged_states": 560
+        },
+        {
+          "trajectory": "FV1_0894",
+          "family": "B_variable",
+          "orientation": "OR063",
+          "reason": "baseline_and_intervention_incomplete",
+          "baseline_completed": false,
+          "intervention_completed": false,
+          "logged_states": 0
+        }
+      ],
+      "baseline_local_iters": 154772,
+      "intervention_local_iters": 151302,
+      "delta_iters": -3470,
+      "relative_percent": -2.2420075982735894,
+      "trajectories_improved": 15,
+      "trajectories_worsened": 1,
+      "trajectories_unchanged": 4,
+      "best_delta_iters": -1194,
+      "worst_delta_iters": 14,
+      "states_baseline": 15360,
+      "states_intervention": 15360,
+      "activated_states": 458,
+      "activated_coverage_percent": 2.9817708333333335,
+      "activated_beneficial_states": 342,
+      "activated_harmful_states": 89,
+      "activated_unchanged_states": 27,
+      "activated_delta_iters": -3551,
+      "inactive_delta_iters": 81,
+      "bootstrap": {
+        "seed": 20261226,
+        "draws": 10000,
+        "trajectory_ci95": [
+          -6567.05,
+          -1184.9750000000004
+        ],
+        "orientation_cluster_ci95": [
+          -5130.0,
+          -2080.0
+        ]
+      },
+      "largest_absolute_trajectory": {
+        "trajectory": "FV1_0859",
+        "delta_iters": -1194
+      },
+      "leave_one_trajectory_out_min_delta": -3484,
+      "leave_one_trajectory_out_max_delta": -2276,
+      "leave_one_out_all_still_negative": true,
+      "leave_one_out": [
+        {
+          "omit": "FV1_0805",
+          "delta_without": -3346
+        },
+        {
+          "omit": "FV1_0806",
+          "delta_without": -3378
+        },
+        {
+          "omit": "FV1_0807",
+          "delta_without": -3434
+        },
+        {
+          "omit": "FV1_0808",
+          "delta_without": -3484
+        },
+        {
+          "omit": "FV1_0835",
+          "delta_without": -3388
+        },
+        {
+          "omit": "FV1_0836",
+          "delta_without": -3412
+        },
+        {
+          "omit": "FV1_0837",
+          "delta_without": -3461
+        },
+        {
+          "omit": "FV1_0838",
+          "delta_without": -3442
+        },
+        {
+          "omit": "FV1_0859",
+          "delta_without": -2276
+        },
+        {
+          "omit": "FV1_0860",
+          "delta_without": -2864
+        },
+        {
+          "omit": "FV1_0861",
+          "delta_without": -2734
+        },
+        {
+          "omit": "FV1_0862",
+          "delta_without": -3198
+        },
+        {
+          "omit": "FV1_0923",
+          "delta_without": -3470
+        },
+        {
+          "omit": "FV1_0924",
+          "delta_without": -3470
+        },
+        {
+          "omit": "FV1_0925",
+          "delta_without": -3470
+        },
+        {
+          "omit": "FV1_0926",
+          "delta_without": -3470
+        },
+        {
+          "omit": "FV1_0947",
+          "delta_without": -3422
+        },
+        {
+          "omit": "FV1_0948",
+          "delta_without": -3440
+        },
+        {
+          "omit": "FV1_0949",
+          "delta_without": -3437
+        },
+        {
+          "omit": "FV1_0950",
+          "delta_without": -3334
+        }
+      ],
+      "by_family": [
+        {
+          "family": "C_symmetric",
+          "paired_trajectories": 4,
+          "delta_iters": -2808,
+          "activated_states": 355,
+          "improved_trajectories": 4,
+          "worsened_trajectories": 0,
+          "equal_trajectories": 0
+        },
+        {
+          "family": "M_compression",
+          "paired_trajectories": 4,
+          "delta_iters": -177,
+          "activated_states": 31,
+          "improved_trajectories": 4,
+          "worsened_trajectories": 0,
+          "equal_trajectories": 0
+        },
+        {
+          "family": "M_tension",
+          "paired_trajectories": 4,
+          "delta_iters": -238,
+          "activated_states": 36,
+          "improved_trajectories": 3,
+          "worsened_trajectories": 1,
+          "equal_trajectories": 0
+        },
+        {
+          "family": "R_rate",
+          "paired_trajectories": 4,
+          "delta_iters": -247,
+          "activated_states": 36,
+          "improved_trajectories": 4,
+          "worsened_trajectories": 0,
+          "equal_trajectories": 0
+        },
+        {
+          "family": "S_shear",
+          "paired_trajectories": 4,
+          "delta_iters": 0,
+          "activated_states": 0,
+          "improved_trajectories": 0,
+          "worsened_trajectories": 0,
+          "equal_trajectories": 4
+        }
+      ],
+      "by_orientation": [
+        {
+          "orientation": "OR042",
+          "paired_trajectories": 5,
+          "delta_iters": -1448,
+          "improved_trajectories": 4,
+          "worsened_trajectories": 0
+        },
+        {
+          "orientation": "OR046",
+          "paired_trajectories": 5,
+          "delta_iters": -786,
+          "improved_trajectories": 4,
+          "worsened_trajectories": 0
+        },
+        {
+          "orientation": "OR060",
+          "paired_trajectories": 5,
+          "delta_iters": -814,
+          "improved_trajectories": 4,
+          "worsened_trajectories": 0
+        },
+        {
+          "orientation": "OR063",
+          "paired_trajectories": 5,
+          "delta_iters": -422,
+          "improved_trajectories": 3,
+          "worsened_trajectories": 1
+        }
+      ],
+      "by_trajectory": [
+        {
+          "trajectory": "FV1_0805",
+          "family": "M_tension",
+          "orientation": "OR042",
+          "baseline_local_iters": 6923,
+          "intervention_local_iters": 6799,
+          "delta_iters": -124,
+          "relative_percent": -1.7911310125668063,
+          "states": 768,
+          "activated_states": 11,
+          "coverage_percent": 1.4322916666666665,
+          "improved_states": 10,
+          "worsened_states": 0,
+          "unchanged_states": 758,
+          "activated_delta_iters": -124,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 10,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 1
+        },
+        {
+          "trajectory": "FV1_0806",
+          "family": "M_tension",
+          "orientation": "OR046",
+          "baseline_local_iters": 5817,
+          "intervention_local_iters": 5725,
+          "delta_iters": -92,
+          "relative_percent": -1.5815712566615094,
+          "states": 768,
+          "activated_states": 8,
+          "coverage_percent": 1.0416666666666665,
+          "improved_states": 8,
+          "worsened_states": 0,
+          "unchanged_states": 760,
+          "activated_delta_iters": -92,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 8,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0807",
+          "family": "M_tension",
+          "orientation": "OR060",
+          "baseline_local_iters": 7161,
+          "intervention_local_iters": 7125,
+          "delta_iters": -36,
+          "relative_percent": -0.5027230833682447,
+          "states": 768,
+          "activated_states": 8,
+          "coverage_percent": 1.0416666666666665,
+          "improved_states": 6,
+          "worsened_states": 4,
+          "unchanged_states": 758,
+          "activated_delta_iters": -48,
+          "inactive_delta_iters": 12,
+          "activated_beneficial_states": 6,
+          "activated_harmful_states": 2,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0808",
+          "family": "M_tension",
+          "orientation": "OR063",
+          "baseline_local_iters": 6469,
+          "intervention_local_iters": 6483,
+          "delta_iters": 14,
+          "relative_percent": 0.21641675684031536,
+          "states": 768,
+          "activated_states": 9,
+          "coverage_percent": 1.171875,
+          "improved_states": 1,
+          "worsened_states": 8,
+          "unchanged_states": 759,
+          "activated_delta_iters": 14,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 1,
+          "activated_harmful_states": 8,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0835",
+          "family": "M_compression",
+          "orientation": "OR042",
+          "baseline_local_iters": 6875,
+          "intervention_local_iters": 6793,
+          "delta_iters": -82,
+          "relative_percent": -1.1927272727272726,
+          "states": 768,
+          "activated_states": 10,
+          "coverage_percent": 1.3020833333333335,
+          "improved_states": 8,
+          "worsened_states": 1,
+          "unchanged_states": 759,
+          "activated_delta_iters": -82,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 8,
+          "activated_harmful_states": 1,
+          "activated_unchanged_states": 1
+        },
+        {
+          "trajectory": "FV1_0836",
+          "family": "M_compression",
+          "orientation": "OR046",
+          "baseline_local_iters": 6419,
+          "intervention_local_iters": 6361,
+          "delta_iters": -58,
+          "relative_percent": -0.9035675338837825,
+          "states": 768,
+          "activated_states": 7,
+          "coverage_percent": 0.9114583333333334,
+          "improved_states": 8,
+          "worsened_states": 0,
+          "unchanged_states": 760,
+          "activated_delta_iters": -54,
+          "inactive_delta_iters": -4,
+          "activated_beneficial_states": 7,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0837",
+          "family": "M_compression",
+          "orientation": "OR060",
+          "baseline_local_iters": 7049,
+          "intervention_local_iters": 7040,
+          "delta_iters": -9,
+          "relative_percent": -0.1276776847779827,
+          "states": 768,
+          "activated_states": 6,
+          "coverage_percent": 0.78125,
+          "improved_states": 3,
+          "worsened_states": 1,
+          "unchanged_states": 764,
+          "activated_delta_iters": -9,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 3,
+          "activated_harmful_states": 1,
+          "activated_unchanged_states": 2
+        },
+        {
+          "trajectory": "FV1_0838",
+          "family": "M_compression",
+          "orientation": "OR063",
+          "baseline_local_iters": 6700,
+          "intervention_local_iters": 6672,
+          "delta_iters": -28,
+          "relative_percent": -0.417910447761194,
+          "states": 768,
+          "activated_states": 8,
+          "coverage_percent": 1.0416666666666665,
+          "improved_states": 7,
+          "worsened_states": 1,
+          "unchanged_states": 760,
+          "activated_delta_iters": -29,
+          "inactive_delta_iters": 1,
+          "activated_beneficial_states": 7,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 1
+        },
+        {
+          "trajectory": "FV1_0859",
+          "family": "C_symmetric",
+          "orientation": "OR042",
+          "baseline_local_iters": 16113,
+          "intervention_local_iters": 14919,
+          "delta_iters": -1194,
+          "relative_percent": -7.410165704710482,
+          "states": 768,
+          "activated_states": 96,
+          "coverage_percent": 12.5,
+          "improved_states": 72,
+          "worsened_states": 31,
+          "unchanged_states": 665,
+          "activated_delta_iters": -1256,
+          "inactive_delta_iters": 62,
+          "activated_beneficial_states": 71,
+          "activated_harmful_states": 24,
+          "activated_unchanged_states": 1
+        },
+        {
+          "trajectory": "FV1_0860",
+          "family": "C_symmetric",
+          "orientation": "OR046",
+          "baseline_local_iters": 12764,
+          "intervention_local_iters": 12158,
+          "delta_iters": -606,
+          "relative_percent": -4.747727984957693,
+          "states": 768,
+          "activated_states": 96,
+          "coverage_percent": 12.5,
+          "improved_states": 62,
+          "worsened_states": 33,
+          "unchanged_states": 673,
+          "activated_delta_iters": -610,
+          "inactive_delta_iters": 4,
+          "activated_beneficial_states": 62,
+          "activated_harmful_states": 30,
+          "activated_unchanged_states": 4
+        },
+        {
+          "trajectory": "FV1_0861",
+          "family": "C_symmetric",
+          "orientation": "OR060",
+          "baseline_local_iters": 11120,
+          "intervention_local_iters": 10384,
+          "delta_iters": -736,
+          "relative_percent": -6.618705035971223,
+          "states": 768,
+          "activated_states": 117,
+          "coverage_percent": 15.234375,
+          "improved_states": 96,
+          "worsened_states": 19,
+          "unchanged_states": 653,
+          "activated_delta_iters": -729,
+          "inactive_delta_iters": -7,
+          "activated_beneficial_states": 93,
+          "activated_harmful_states": 16,
+          "activated_unchanged_states": 8
+        },
+        {
+          "trajectory": "FV1_0862",
+          "family": "C_symmetric",
+          "orientation": "OR063",
+          "baseline_local_iters": 7918,
+          "intervention_local_iters": 7646,
+          "delta_iters": -272,
+          "relative_percent": -3.435210911846426,
+          "states": 768,
+          "activated_states": 46,
+          "coverage_percent": 5.989583333333334,
+          "improved_states": 40,
+          "worsened_states": 5,
+          "unchanged_states": 723,
+          "activated_delta_iters": -273,
+          "inactive_delta_iters": 1,
+          "activated_beneficial_states": 40,
+          "activated_harmful_states": 4,
+          "activated_unchanged_states": 2
+        },
+        {
+          "trajectory": "FV1_0923",
+          "family": "S_shear",
+          "orientation": "OR042",
+          "baseline_local_iters": 6376,
+          "intervention_local_iters": 6376,
+          "delta_iters": 0,
+          "relative_percent": 0.0,
+          "states": 768,
+          "activated_states": 0,
+          "coverage_percent": 0.0,
+          "improved_states": 0,
+          "worsened_states": 0,
+          "unchanged_states": 768,
+          "activated_delta_iters": 0,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 0,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0924",
+          "family": "S_shear",
+          "orientation": "OR046",
+          "baseline_local_iters": 6760,
+          "intervention_local_iters": 6760,
+          "delta_iters": 0,
+          "relative_percent": 0.0,
+          "states": 768,
+          "activated_states": 0,
+          "coverage_percent": 0.0,
+          "improved_states": 0,
+          "worsened_states": 0,
+          "unchanged_states": 768,
+          "activated_delta_iters": 0,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 0,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0925",
+          "family": "S_shear",
+          "orientation": "OR060",
+          "baseline_local_iters": 6888,
+          "intervention_local_iters": 6888,
+          "delta_iters": 0,
+          "relative_percent": 0.0,
+          "states": 768,
+          "activated_states": 0,
+          "coverage_percent": 0.0,
+          "improved_states": 0,
+          "worsened_states": 0,
+          "unchanged_states": 768,
+          "activated_delta_iters": 0,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 0,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0926",
+          "family": "S_shear",
+          "orientation": "OR063",
+          "baseline_local_iters": 6552,
+          "intervention_local_iters": 6552,
+          "delta_iters": 0,
+          "relative_percent": 0.0,
+          "states": 768,
+          "activated_states": 0,
+          "coverage_percent": 0.0,
+          "improved_states": 0,
+          "worsened_states": 0,
+          "unchanged_states": 768,
+          "activated_delta_iters": 0,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 0,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0947",
+          "family": "R_rate",
+          "orientation": "OR042",
+          "baseline_local_iters": 7225,
+          "intervention_local_iters": 7177,
+          "delta_iters": -48,
+          "relative_percent": -0.6643598615916955,
+          "states": 768,
+          "activated_states": 8,
+          "coverage_percent": 1.0416666666666665,
+          "improved_states": 8,
+          "worsened_states": 0,
+          "unchanged_states": 760,
+          "activated_delta_iters": -48,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 8,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0948",
+          "family": "R_rate",
+          "orientation": "OR046",
+          "baseline_local_iters": 5817,
+          "intervention_local_iters": 5787,
+          "delta_iters": -30,
+          "relative_percent": -0.5157297576070139,
+          "states": 768,
+          "activated_states": 8,
+          "coverage_percent": 1.0416666666666665,
+          "improved_states": 4,
+          "worsened_states": 1,
+          "unchanged_states": 763,
+          "activated_delta_iters": -30,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 4,
+          "activated_harmful_states": 1,
+          "activated_unchanged_states": 3
+        },
+        {
+          "trajectory": "FV1_0949",
+          "family": "R_rate",
+          "orientation": "OR060",
+          "baseline_local_iters": 7154,
+          "intervention_local_iters": 7121,
+          "delta_iters": -33,
+          "relative_percent": -0.4612804025719877,
+          "states": 768,
+          "activated_states": 8,
+          "coverage_percent": 1.0416666666666665,
+          "improved_states": 5,
+          "worsened_states": 4,
+          "unchanged_states": 759,
+          "activated_delta_iters": -45,
+          "inactive_delta_iters": 12,
+          "activated_beneficial_states": 5,
+          "activated_harmful_states": 2,
+          "activated_unchanged_states": 1
+        },
+        {
+          "trajectory": "FV1_0950",
+          "family": "R_rate",
+          "orientation": "OR063",
+          "baseline_local_iters": 6672,
+          "intervention_local_iters": 6536,
+          "delta_iters": -136,
+          "relative_percent": -2.038369304556355,
+          "states": 768,
+          "activated_states": 12,
+          "coverage_percent": 1.5625,
+          "improved_states": 9,
+          "worsened_states": 0,
+          "unchanged_states": 759,
+          "activated_delta_iters": -136,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 9,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 3
+        }
+      ]
+    },
+    "neural_seed20261225": {
+      "method": "neural_seed20261225",
+      "solver_completed": 20,
+      "solver_incomplete_ids": [
+        "FV1_0891",
+        "FV1_0892",
+        "FV1_0893",
+        "FV1_0894"
+      ],
+      "failure_rate_percent": 16.666666666666668,
+      "failure_rate_wilson95_percent": [
+        6.678676328632951,
+        35.853070649699056
+      ],
+      "paired_complete_trajectories": 20,
+      "excluded_from_paired": [
+        {
+          "trajectory": "FV1_0891",
+          "family": "B_variable",
+          "orientation": "OR042",
+          "reason": "baseline_and_intervention_incomplete",
+          "baseline_completed": false,
+          "intervention_completed": false,
+          "logged_states": 0
+        },
+        {
+          "trajectory": "FV1_0892",
+          "family": "B_variable",
+          "orientation": "OR046",
+          "reason": "baseline_and_intervention_incomplete",
+          "baseline_completed": false,
+          "intervention_completed": false,
+          "logged_states": 384
+        },
+        {
+          "trajectory": "FV1_0893",
+          "family": "B_variable",
+          "orientation": "OR060",
+          "reason": "baseline_and_intervention_incomplete",
+          "baseline_completed": false,
+          "intervention_completed": false,
+          "logged_states": 560
+        },
+        {
+          "trajectory": "FV1_0894",
+          "family": "B_variable",
+          "orientation": "OR063",
+          "reason": "baseline_and_intervention_incomplete",
+          "baseline_completed": false,
+          "intervention_completed": false,
+          "logged_states": 0
+        }
+      ],
+      "baseline_local_iters": 154772,
+      "intervention_local_iters": 151896,
+      "delta_iters": -2876,
+      "relative_percent": -1.8582172485979376,
+      "trajectories_improved": 14,
+      "trajectories_worsened": 2,
+      "trajectories_unchanged": 4,
+      "best_delta_iters": -1685,
+      "worst_delta_iters": 461,
+      "states_baseline": 15360,
+      "states_intervention": 15360,
+      "activated_states": 458,
+      "activated_coverage_percent": 2.9817708333333335,
+      "activated_beneficial_states": 321,
+      "activated_harmful_states": 108,
+      "activated_unchanged_states": 29,
+      "activated_delta_iters": -2969,
+      "inactive_delta_iters": 93,
+      "bootstrap": {
+        "seed": 20261226,
+        "draws": 10000,
+        "trajectory_ci95": [
+          -6974.0,
+          -71.92500000000109
+        ],
+        "orientation_cluster_ci95": [
+          -6240.0,
+          -140.0
+        ]
+      },
+      "largest_absolute_trajectory": {
+        "trajectory": "FV1_0859",
+        "delta_iters": -1685
+      },
+      "leave_one_trajectory_out_min_delta": -3337,
+      "leave_one_trajectory_out_max_delta": -1191,
+      "leave_one_out_all_still_negative": true,
+      "leave_one_out": [
+        {
+          "omit": "FV1_0805",
+          "delta_without": -2759
+        },
+        {
+          "omit": "FV1_0806",
+          "delta_without": -2742
+        },
+        {
+          "omit": "FV1_0807",
+          "delta_without": -2827
+        },
+        {
+          "omit": "FV1_0808",
+          "delta_without": -2872
+        },
+        {
+          "omit": "FV1_0835",
+          "delta_without": -2795
+        },
+        {
+          "omit": "FV1_0836",
+          "delta_without": -2824
+        },
+        {
+          "omit": "FV1_0837",
+          "delta_without": -2888
+        },
+        {
+          "omit": "FV1_0838",
+          "delta_without": -2845
+        },
+        {
+          "omit": "FV1_0859",
+          "delta_without": -1191
+        },
+        {
+          "omit": "FV1_0860",
+          "delta_without": -3337
+        },
+        {
+          "omit": "FV1_0861",
+          "delta_without": -2278
+        },
+        {
+          "omit": "FV1_0862",
+          "delta_without": -2615
+        },
+        {
+          "omit": "FV1_0923",
+          "delta_without": -2876
+        },
+        {
+          "omit": "FV1_0924",
+          "delta_without": -2876
+        },
+        {
+          "omit": "FV1_0925",
+          "delta_without": -2876
+        },
+        {
+          "omit": "FV1_0926",
+          "delta_without": -2876
+        },
+        {
+          "omit": "FV1_0947",
+          "delta_without": -2828
+        },
+        {
+          "omit": "FV1_0948",
+          "delta_without": -2780
+        },
+        {
+          "omit": "FV1_0949",
+          "delta_without": -2834
+        },
+        {
+          "omit": "FV1_0950",
+          "delta_without": -2725
+        }
+      ],
+      "by_family": [
+        {
+          "family": "C_symmetric",
+          "paired_trajectories": 4,
+          "delta_iters": -2083,
+          "activated_states": 355,
+          "improved_trajectories": 3,
+          "worsened_trajectories": 1,
+          "equal_trajectories": 0
+        },
+        {
+          "family": "M_compression",
+          "paired_trajectories": 4,
+          "delta_iters": -152,
+          "activated_states": 31,
+          "improved_trajectories": 3,
+          "worsened_trajectories": 1,
+          "equal_trajectories": 0
+        },
+        {
+          "family": "M_tension",
+          "paired_trajectories": 4,
+          "delta_iters": -304,
+          "activated_states": 36,
+          "improved_trajectories": 4,
+          "worsened_trajectories": 0,
+          "equal_trajectories": 0
+        },
+        {
+          "family": "R_rate",
+          "paired_trajectories": 4,
+          "delta_iters": -337,
+          "activated_states": 36,
+          "improved_trajectories": 4,
+          "worsened_trajectories": 0,
+          "equal_trajectories": 0
+        },
+        {
+          "family": "S_shear",
+          "paired_trajectories": 4,
+          "delta_iters": 0,
+          "activated_states": 0,
+          "improved_trajectories": 0,
+          "worsened_trajectories": 0,
+          "equal_trajectories": 4
+        }
+      ],
+      "by_orientation": [
+        {
+          "orientation": "OR042",
+          "paired_trajectories": 5,
+          "delta_iters": -1931,
+          "improved_trajectories": 4,
+          "worsened_trajectories": 0
+        },
+        {
+          "orientation": "OR046",
+          "paired_trajectories": 5,
+          "delta_iters": 179,
+          "improved_trajectories": 3,
+          "worsened_trajectories": 1
+        },
+        {
+          "orientation": "OR060",
+          "paired_trajectories": 5,
+          "delta_iters": -677,
+          "improved_trajectories": 3,
+          "worsened_trajectories": 1
+        },
+        {
+          "orientation": "OR063",
+          "paired_trajectories": 5,
+          "delta_iters": -447,
+          "improved_trajectories": 4,
+          "worsened_trajectories": 0
+        }
+      ],
+      "by_trajectory": [
+        {
+          "trajectory": "FV1_0805",
+          "family": "M_tension",
+          "orientation": "OR042",
+          "baseline_local_iters": 6923,
+          "intervention_local_iters": 6806,
+          "delta_iters": -117,
+          "relative_percent": -1.690018777986422,
+          "states": 768,
+          "activated_states": 11,
+          "coverage_percent": 1.4322916666666665,
+          "improved_states": 8,
+          "worsened_states": 2,
+          "unchanged_states": 758,
+          "activated_delta_iters": -117,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 8,
+          "activated_harmful_states": 2,
+          "activated_unchanged_states": 1
+        },
+        {
+          "trajectory": "FV1_0806",
+          "family": "M_tension",
+          "orientation": "OR046",
+          "baseline_local_iters": 5817,
+          "intervention_local_iters": 5683,
+          "delta_iters": -134,
+          "relative_percent": -2.3035929173113288,
+          "states": 768,
+          "activated_states": 8,
+          "coverage_percent": 1.0416666666666665,
+          "improved_states": 8,
+          "worsened_states": 0,
+          "unchanged_states": 760,
+          "activated_delta_iters": -134,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 8,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0807",
+          "family": "M_tension",
+          "orientation": "OR060",
+          "baseline_local_iters": 7161,
+          "intervention_local_iters": 7112,
+          "delta_iters": -49,
+          "relative_percent": -0.6842619745845552,
+          "states": 768,
+          "activated_states": 8,
+          "coverage_percent": 1.0416666666666665,
+          "improved_states": 5,
+          "worsened_states": 4,
+          "unchanged_states": 759,
+          "activated_delta_iters": -50,
+          "inactive_delta_iters": 1,
+          "activated_beneficial_states": 5,
+          "activated_harmful_states": 3,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0808",
+          "family": "M_tension",
+          "orientation": "OR063",
+          "baseline_local_iters": 6469,
+          "intervention_local_iters": 6465,
+          "delta_iters": -4,
+          "relative_percent": -0.061833359097232955,
+          "states": 768,
+          "activated_states": 9,
+          "coverage_percent": 1.171875,
+          "improved_states": 2,
+          "worsened_states": 1,
+          "unchanged_states": 765,
+          "activated_delta_iters": -4,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 2,
+          "activated_harmful_states": 1,
+          "activated_unchanged_states": 6
+        },
+        {
+          "trajectory": "FV1_0835",
+          "family": "M_compression",
+          "orientation": "OR042",
+          "baseline_local_iters": 6875,
+          "intervention_local_iters": 6794,
+          "delta_iters": -81,
+          "relative_percent": -1.1781818181818182,
+          "states": 768,
+          "activated_states": 10,
+          "coverage_percent": 1.3020833333333335,
+          "improved_states": 8,
+          "worsened_states": 2,
+          "unchanged_states": 758,
+          "activated_delta_iters": -81,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 8,
+          "activated_harmful_states": 2,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0836",
+          "family": "M_compression",
+          "orientation": "OR046",
+          "baseline_local_iters": 6419,
+          "intervention_local_iters": 6367,
+          "delta_iters": -52,
+          "relative_percent": -0.8100950303785637,
+          "states": 768,
+          "activated_states": 7,
+          "coverage_percent": 0.9114583333333334,
+          "improved_states": 6,
+          "worsened_states": 1,
+          "unchanged_states": 761,
+          "activated_delta_iters": -48,
+          "inactive_delta_iters": -4,
+          "activated_beneficial_states": 5,
+          "activated_harmful_states": 1,
+          "activated_unchanged_states": 1
+        },
+        {
+          "trajectory": "FV1_0837",
+          "family": "M_compression",
+          "orientation": "OR060",
+          "baseline_local_iters": 7049,
+          "intervention_local_iters": 7061,
+          "delta_iters": 12,
+          "relative_percent": 0.17023691303731026,
+          "states": 768,
+          "activated_states": 6,
+          "coverage_percent": 0.78125,
+          "improved_states": 1,
+          "worsened_states": 4,
+          "unchanged_states": 763,
+          "activated_delta_iters": 12,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 1,
+          "activated_harmful_states": 4,
+          "activated_unchanged_states": 1
+        },
+        {
+          "trajectory": "FV1_0838",
+          "family": "M_compression",
+          "orientation": "OR063",
+          "baseline_local_iters": 6700,
+          "intervention_local_iters": 6669,
+          "delta_iters": -31,
+          "relative_percent": -0.4626865671641791,
+          "states": 768,
+          "activated_states": 8,
+          "coverage_percent": 1.0416666666666665,
+          "improved_states": 8,
+          "worsened_states": 0,
+          "unchanged_states": 760,
+          "activated_delta_iters": -30,
+          "inactive_delta_iters": -1,
+          "activated_beneficial_states": 7,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 1
+        },
+        {
+          "trajectory": "FV1_0859",
+          "family": "C_symmetric",
+          "orientation": "OR042",
+          "baseline_local_iters": 16113,
+          "intervention_local_iters": 14428,
+          "delta_iters": -1685,
+          "relative_percent": -10.45739465028238,
+          "states": 768,
+          "activated_states": 96,
+          "coverage_percent": 12.5,
+          "improved_states": 76,
+          "worsened_states": 27,
+          "unchanged_states": 665,
+          "activated_delta_iters": -1749,
+          "inactive_delta_iters": 64,
+          "activated_beneficial_states": 75,
+          "activated_harmful_states": 21,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0860",
+          "family": "C_symmetric",
+          "orientation": "OR046",
+          "baseline_local_iters": 12764,
+          "intervention_local_iters": 13225,
+          "delta_iters": 461,
+          "relative_percent": 3.61172046380445,
+          "states": 768,
+          "activated_states": 96,
+          "coverage_percent": 12.5,
+          "improved_states": 50,
+          "worsened_states": 45,
+          "unchanged_states": 673,
+          "activated_delta_iters": 434,
+          "inactive_delta_iters": 27,
+          "activated_beneficial_states": 50,
+          "activated_harmful_states": 42,
+          "activated_unchanged_states": 4
+        },
+        {
+          "trajectory": "FV1_0861",
+          "family": "C_symmetric",
+          "orientation": "OR060",
+          "baseline_local_iters": 11120,
+          "intervention_local_iters": 10522,
+          "delta_iters": -598,
+          "relative_percent": -5.377697841726619,
+          "states": 768,
+          "activated_states": 117,
+          "coverage_percent": 15.234375,
+          "improved_states": 88,
+          "worsened_states": 29,
+          "unchanged_states": 651,
+          "activated_delta_iters": -601,
+          "inactive_delta_iters": 3,
+          "activated_beneficial_states": 86,
+          "activated_harmful_states": 24,
+          "activated_unchanged_states": 7
+        },
+        {
+          "trajectory": "FV1_0862",
+          "family": "C_symmetric",
+          "orientation": "OR063",
+          "baseline_local_iters": 7918,
+          "intervention_local_iters": 7657,
+          "delta_iters": -261,
+          "relative_percent": -3.296286941146754,
+          "states": 768,
+          "activated_states": 46,
+          "coverage_percent": 5.989583333333334,
+          "improved_states": 37,
+          "worsened_states": 2,
+          "unchanged_states": 729,
+          "activated_delta_iters": -261,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 37,
+          "activated_harmful_states": 2,
+          "activated_unchanged_states": 7
+        },
+        {
+          "trajectory": "FV1_0923",
+          "family": "S_shear",
+          "orientation": "OR042",
+          "baseline_local_iters": 6376,
+          "intervention_local_iters": 6376,
+          "delta_iters": 0,
+          "relative_percent": 0.0,
+          "states": 768,
+          "activated_states": 0,
+          "coverage_percent": 0.0,
+          "improved_states": 0,
+          "worsened_states": 0,
+          "unchanged_states": 768,
+          "activated_delta_iters": 0,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 0,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0924",
+          "family": "S_shear",
+          "orientation": "OR046",
+          "baseline_local_iters": 6760,
+          "intervention_local_iters": 6760,
+          "delta_iters": 0,
+          "relative_percent": 0.0,
+          "states": 768,
+          "activated_states": 0,
+          "coverage_percent": 0.0,
+          "improved_states": 0,
+          "worsened_states": 0,
+          "unchanged_states": 768,
+          "activated_delta_iters": 0,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 0,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0925",
+          "family": "S_shear",
+          "orientation": "OR060",
+          "baseline_local_iters": 6888,
+          "intervention_local_iters": 6888,
+          "delta_iters": 0,
+          "relative_percent": 0.0,
+          "states": 768,
+          "activated_states": 0,
+          "coverage_percent": 0.0,
+          "improved_states": 0,
+          "worsened_states": 0,
+          "unchanged_states": 768,
+          "activated_delta_iters": 0,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 0,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0926",
+          "family": "S_shear",
+          "orientation": "OR063",
+          "baseline_local_iters": 6552,
+          "intervention_local_iters": 6552,
+          "delta_iters": 0,
+          "relative_percent": 0.0,
+          "states": 768,
+          "activated_states": 0,
+          "coverage_percent": 0.0,
+          "improved_states": 0,
+          "worsened_states": 0,
+          "unchanged_states": 768,
+          "activated_delta_iters": 0,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 0,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0947",
+          "family": "R_rate",
+          "orientation": "OR042",
+          "baseline_local_iters": 7225,
+          "intervention_local_iters": 7177,
+          "delta_iters": -48,
+          "relative_percent": -0.6643598615916955,
+          "states": 768,
+          "activated_states": 8,
+          "coverage_percent": 1.0416666666666665,
+          "improved_states": 8,
+          "worsened_states": 0,
+          "unchanged_states": 760,
+          "activated_delta_iters": -48,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 8,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0948",
+          "family": "R_rate",
+          "orientation": "OR046",
+          "baseline_local_iters": 5817,
+          "intervention_local_iters": 5721,
+          "delta_iters": -96,
+          "relative_percent": -1.6503352243424445,
+          "states": 768,
+          "activated_states": 8,
+          "coverage_percent": 1.0416666666666665,
+          "improved_states": 8,
+          "worsened_states": 0,
+          "unchanged_states": 760,
+          "activated_delta_iters": -96,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 8,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0949",
+          "family": "R_rate",
+          "orientation": "OR060",
+          "baseline_local_iters": 7154,
+          "intervention_local_iters": 7112,
+          "delta_iters": -42,
+          "relative_percent": -0.5870841487279843,
+          "states": 768,
+          "activated_states": 8,
+          "coverage_percent": 1.0416666666666665,
+          "improved_states": 5,
+          "worsened_states": 4,
+          "unchanged_states": 759,
+          "activated_delta_iters": -43,
+          "inactive_delta_iters": 1,
+          "activated_beneficial_states": 5,
+          "activated_harmful_states": 3,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0950",
+          "family": "R_rate",
+          "orientation": "OR063",
+          "baseline_local_iters": 6672,
+          "intervention_local_iters": 6521,
+          "delta_iters": -151,
+          "relative_percent": -2.263189448441247,
+          "states": 768,
+          "activated_states": 12,
+          "coverage_percent": 1.5625,
+          "improved_states": 8,
+          "worsened_states": 4,
+          "unchanged_states": 756,
+          "activated_delta_iters": -153,
+          "inactive_delta_iters": 2,
+          "activated_beneficial_states": 8,
+          "activated_harmful_states": 3,
+          "activated_unchanged_states": 1
+        }
+      ]
+    },
+    "neural_seed20261226": {
+      "method": "neural_seed20261226",
+      "solver_completed": 20,
+      "solver_incomplete_ids": [
+        "FV1_0891",
+        "FV1_0892",
+        "FV1_0893",
+        "FV1_0894"
+      ],
+      "failure_rate_percent": 16.666666666666668,
+      "failure_rate_wilson95_percent": [
+        6.678676328632951,
+        35.853070649699056
+      ],
+      "paired_complete_trajectories": 20,
+      "excluded_from_paired": [
+        {
+          "trajectory": "FV1_0891",
+          "family": "B_variable",
+          "orientation": "OR042",
+          "reason": "baseline_and_intervention_incomplete",
+          "baseline_completed": false,
+          "intervention_completed": false,
+          "logged_states": 0
+        },
+        {
+          "trajectory": "FV1_0892",
+          "family": "B_variable",
+          "orientation": "OR046",
+          "reason": "baseline_and_intervention_incomplete",
+          "baseline_completed": false,
+          "intervention_completed": false,
+          "logged_states": 384
+        },
+        {
+          "trajectory": "FV1_0893",
+          "family": "B_variable",
+          "orientation": "OR060",
+          "reason": "baseline_and_intervention_incomplete",
+          "baseline_completed": false,
+          "intervention_completed": false,
+          "logged_states": 560
+        },
+        {
+          "trajectory": "FV1_0894",
+          "family": "B_variable",
+          "orientation": "OR063",
+          "reason": "baseline_and_intervention_incomplete",
+          "baseline_completed": false,
+          "intervention_completed": false,
+          "logged_states": 0
+        }
+      ],
+      "baseline_local_iters": 154772,
+      "intervention_local_iters": 150568,
+      "delta_iters": -4204,
+      "relative_percent": -2.716253585919934,
+      "trajectories_improved": 15,
+      "trajectories_worsened": 1,
+      "trajectories_unchanged": 4,
+      "best_delta_iters": -1926,
+      "worst_delta_iters": 18,
+      "states_baseline": 15360,
+      "states_intervention": 15360,
+      "activated_states": 458,
+      "activated_coverage_percent": 2.9817708333333335,
+      "activated_beneficial_states": 357,
+      "activated_harmful_states": 81,
+      "activated_unchanged_states": 20,
+      "activated_delta_iters": -4256,
+      "inactive_delta_iters": 52,
+      "bootstrap": {
+        "seed": 20261226,
+        "draws": 10000,
+        "trajectory_ci95": [
+          -8762.025,
+          -1319.9500000000007
+        ],
+        "orientation_cluster_ci95": [
+          -7400.0,
+          -2274.0
+        ]
+      },
+      "largest_absolute_trajectory": {
+        "trajectory": "FV1_0859",
+        "delta_iters": -1926
+      },
+      "leave_one_trajectory_out_min_delta": -4222,
+      "leave_one_trajectory_out_max_delta": -2278,
+      "leave_one_out_all_still_negative": true,
+      "leave_one_out": [
+        {
+          "omit": "FV1_0805",
+          "delta_without": -4053
+        },
+        {
+          "omit": "FV1_0806",
+          "delta_without": -4096
+        },
+        {
+          "omit": "FV1_0807",
+          "delta_without": -4169
+        },
+        {
+          "omit": "FV1_0808",
+          "delta_without": -4222
+        },
+        {
+          "omit": "FV1_0835",
+          "delta_without": -4140
+        },
+        {
+          "omit": "FV1_0836",
+          "delta_without": -4147
+        },
+        {
+          "omit": "FV1_0837",
+          "delta_without": -4191
+        },
+        {
+          "omit": "FV1_0838",
+          "delta_without": -4140
+        },
+        {
+          "omit": "FV1_0859",
+          "delta_without": -2278
+        },
+        {
+          "omit": "FV1_0860",
+          "delta_without": -3726
+        },
+        {
+          "omit": "FV1_0861",
+          "delta_without": -3524
+        },
+        {
+          "omit": "FV1_0862",
+          "delta_without": -3902
+        },
+        {
+          "omit": "FV1_0923",
+          "delta_without": -4204
+        },
+        {
+          "omit": "FV1_0924",
+          "delta_without": -4204
+        },
+        {
+          "omit": "FV1_0925",
+          "delta_without": -4204
+        },
+        {
+          "omit": "FV1_0926",
+          "delta_without": -4204
+        },
+        {
+          "omit": "FV1_0947",
+          "delta_without": -4113
+        },
+        {
+          "omit": "FV1_0948",
+          "delta_without": -4143
+        },
+        {
+          "omit": "FV1_0949",
+          "delta_without": -4167
+        },
+        {
+          "omit": "FV1_0950",
+          "delta_without": -4049
+        }
+      ],
+      "by_family": [
+        {
+          "family": "C_symmetric",
+          "paired_trajectories": 4,
+          "delta_iters": -3386,
+          "activated_states": 355,
+          "improved_trajectories": 4,
+          "worsened_trajectories": 0,
+          "equal_trajectories": 0
+        },
+        {
+          "family": "M_compression",
+          "paired_trajectories": 4,
+          "delta_iters": -198,
+          "activated_states": 31,
+          "improved_trajectories": 4,
+          "worsened_trajectories": 0,
+          "equal_trajectories": 0
+        },
+        {
+          "family": "M_tension",
+          "paired_trajectories": 4,
+          "delta_iters": -276,
+          "activated_states": 36,
+          "improved_trajectories": 3,
+          "worsened_trajectories": 1,
+          "equal_trajectories": 0
+        },
+        {
+          "family": "R_rate",
+          "paired_trajectories": 4,
+          "delta_iters": -344,
+          "activated_states": 36,
+          "improved_trajectories": 4,
+          "worsened_trajectories": 0,
+          "equal_trajectories": 0
+        },
+        {
+          "family": "S_shear",
+          "paired_trajectories": 4,
+          "delta_iters": 0,
+          "activated_states": 0,
+          "improved_trajectories": 0,
+          "worsened_trajectories": 0,
+          "equal_trajectories": 4
+        }
+      ],
+      "by_orientation": [
+        {
+          "orientation": "OR042",
+          "paired_trajectories": 5,
+          "delta_iters": -2232,
+          "improved_trajectories": 4,
+          "worsened_trajectories": 0
+        },
+        {
+          "orientation": "OR046",
+          "paired_trajectories": 5,
+          "delta_iters": -704,
+          "improved_trajectories": 4,
+          "worsened_trajectories": 0
+        },
+        {
+          "orientation": "OR060",
+          "paired_trajectories": 5,
+          "delta_iters": -765,
+          "improved_trajectories": 4,
+          "worsened_trajectories": 0
+        },
+        {
+          "orientation": "OR063",
+          "paired_trajectories": 5,
+          "delta_iters": -503,
+          "improved_trajectories": 3,
+          "worsened_trajectories": 1
+        }
+      ],
+      "by_trajectory": [
+        {
+          "trajectory": "FV1_0805",
+          "family": "M_tension",
+          "orientation": "OR042",
+          "baseline_local_iters": 6923,
+          "intervention_local_iters": 6772,
+          "delta_iters": -151,
+          "relative_percent": -2.1811353459482885,
+          "states": 768,
+          "activated_states": 11,
+          "coverage_percent": 1.4322916666666665,
+          "improved_states": 9,
+          "worsened_states": 0,
+          "unchanged_states": 759,
+          "activated_delta_iters": -151,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 9,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 2
+        },
+        {
+          "trajectory": "FV1_0806",
+          "family": "M_tension",
+          "orientation": "OR046",
+          "baseline_local_iters": 5817,
+          "intervention_local_iters": 5709,
+          "delta_iters": -108,
+          "relative_percent": -1.8566271273852502,
+          "states": 768,
+          "activated_states": 8,
+          "coverage_percent": 1.0416666666666665,
+          "improved_states": 8,
+          "worsened_states": 0,
+          "unchanged_states": 760,
+          "activated_delta_iters": -108,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 8,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0807",
+          "family": "M_tension",
+          "orientation": "OR060",
+          "baseline_local_iters": 7161,
+          "intervention_local_iters": 7126,
+          "delta_iters": -35,
+          "relative_percent": -0.4887585532746823,
+          "states": 768,
+          "activated_states": 8,
+          "coverage_percent": 1.0416666666666665,
+          "improved_states": 4,
+          "worsened_states": 3,
+          "unchanged_states": 761,
+          "activated_delta_iters": -36,
+          "inactive_delta_iters": 1,
+          "activated_beneficial_states": 4,
+          "activated_harmful_states": 2,
+          "activated_unchanged_states": 2
+        },
+        {
+          "trajectory": "FV1_0808",
+          "family": "M_tension",
+          "orientation": "OR063",
+          "baseline_local_iters": 6469,
+          "intervention_local_iters": 6487,
+          "delta_iters": 18,
+          "relative_percent": 0.2782501159375483,
+          "states": 768,
+          "activated_states": 9,
+          "coverage_percent": 1.171875,
+          "improved_states": 1,
+          "worsened_states": 8,
+          "unchanged_states": 759,
+          "activated_delta_iters": 18,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 1,
+          "activated_harmful_states": 8,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0835",
+          "family": "M_compression",
+          "orientation": "OR042",
+          "baseline_local_iters": 6875,
+          "intervention_local_iters": 6811,
+          "delta_iters": -64,
+          "relative_percent": -0.9309090909090909,
+          "states": 768,
+          "activated_states": 10,
+          "coverage_percent": 1.3020833333333335,
+          "improved_states": 8,
+          "worsened_states": 1,
+          "unchanged_states": 759,
+          "activated_delta_iters": -64,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 8,
+          "activated_harmful_states": 1,
+          "activated_unchanged_states": 1
+        },
+        {
+          "trajectory": "FV1_0836",
+          "family": "M_compression",
+          "orientation": "OR046",
+          "baseline_local_iters": 6419,
+          "intervention_local_iters": 6362,
+          "delta_iters": -57,
+          "relative_percent": -0.8879887832995794,
+          "states": 768,
+          "activated_states": 7,
+          "coverage_percent": 0.9114583333333334,
+          "improved_states": 6,
+          "worsened_states": 3,
+          "unchanged_states": 759,
+          "activated_delta_iters": -54,
+          "inactive_delta_iters": -3,
+          "activated_beneficial_states": 5,
+          "activated_harmful_states": 2,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0837",
+          "family": "M_compression",
+          "orientation": "OR060",
+          "baseline_local_iters": 7049,
+          "intervention_local_iters": 7036,
+          "delta_iters": -13,
+          "relative_percent": -0.18442332245708612,
+          "states": 768,
+          "activated_states": 6,
+          "coverage_percent": 0.78125,
+          "improved_states": 4,
+          "worsened_states": 1,
+          "unchanged_states": 763,
+          "activated_delta_iters": -13,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 4,
+          "activated_harmful_states": 1,
+          "activated_unchanged_states": 1
+        },
+        {
+          "trajectory": "FV1_0838",
+          "family": "M_compression",
+          "orientation": "OR063",
+          "baseline_local_iters": 6700,
+          "intervention_local_iters": 6636,
+          "delta_iters": -64,
+          "relative_percent": -0.9552238805970149,
+          "states": 768,
+          "activated_states": 8,
+          "coverage_percent": 1.0416666666666665,
+          "improved_states": 8,
+          "worsened_states": 1,
+          "unchanged_states": 759,
+          "activated_delta_iters": -69,
+          "inactive_delta_iters": 5,
+          "activated_beneficial_states": 8,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0859",
+          "family": "C_symmetric",
+          "orientation": "OR042",
+          "baseline_local_iters": 16113,
+          "intervention_local_iters": 14187,
+          "delta_iters": -1926,
+          "relative_percent": -11.953081362874697,
+          "states": 768,
+          "activated_states": 96,
+          "coverage_percent": 12.5,
+          "improved_states": 84,
+          "worsened_states": 20,
+          "unchanged_states": 664,
+          "activated_delta_iters": -1960,
+          "inactive_delta_iters": 34,
+          "activated_beneficial_states": 80,
+          "activated_harmful_states": 16,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0860",
+          "family": "C_symmetric",
+          "orientation": "OR046",
+          "baseline_local_iters": 12764,
+          "intervention_local_iters": 12286,
+          "delta_iters": -478,
+          "relative_percent": -3.744907552491382,
+          "states": 768,
+          "activated_states": 96,
+          "coverage_percent": 12.5,
+          "improved_states": 70,
+          "worsened_states": 27,
+          "unchanged_states": 671,
+          "activated_delta_iters": -497,
+          "inactive_delta_iters": 19,
+          "activated_beneficial_states": 70,
+          "activated_harmful_states": 24,
+          "activated_unchanged_states": 2
+        },
+        {
+          "trajectory": "FV1_0861",
+          "family": "C_symmetric",
+          "orientation": "OR060",
+          "baseline_local_iters": 11120,
+          "intervention_local_iters": 10440,
+          "delta_iters": -680,
+          "relative_percent": -6.115107913669065,
+          "states": 768,
+          "activated_states": 117,
+          "coverage_percent": 15.234375,
+          "improved_states": 96,
+          "worsened_states": 22,
+          "unchanged_states": 650,
+          "activated_delta_iters": -674,
+          "inactive_delta_iters": -6,
+          "activated_beneficial_states": 93,
+          "activated_harmful_states": 18,
+          "activated_unchanged_states": 6
+        },
+        {
+          "trajectory": "FV1_0862",
+          "family": "C_symmetric",
+          "orientation": "OR063",
+          "baseline_local_iters": 7918,
+          "intervention_local_iters": 7616,
+          "delta_iters": -302,
+          "relative_percent": -3.814094468300076,
+          "states": 768,
+          "activated_states": 46,
+          "coverage_percent": 5.989583333333334,
+          "improved_states": 39,
+          "worsened_states": 7,
+          "unchanged_states": 722,
+          "activated_delta_iters": -303,
+          "inactive_delta_iters": 1,
+          "activated_beneficial_states": 39,
+          "activated_harmful_states": 6,
+          "activated_unchanged_states": 1
+        },
+        {
+          "trajectory": "FV1_0923",
+          "family": "S_shear",
+          "orientation": "OR042",
+          "baseline_local_iters": 6376,
+          "intervention_local_iters": 6376,
+          "delta_iters": 0,
+          "relative_percent": 0.0,
+          "states": 768,
+          "activated_states": 0,
+          "coverage_percent": 0.0,
+          "improved_states": 0,
+          "worsened_states": 0,
+          "unchanged_states": 768,
+          "activated_delta_iters": 0,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 0,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0924",
+          "family": "S_shear",
+          "orientation": "OR046",
+          "baseline_local_iters": 6760,
+          "intervention_local_iters": 6760,
+          "delta_iters": 0,
+          "relative_percent": 0.0,
+          "states": 768,
+          "activated_states": 0,
+          "coverage_percent": 0.0,
+          "improved_states": 0,
+          "worsened_states": 0,
+          "unchanged_states": 768,
+          "activated_delta_iters": 0,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 0,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0925",
+          "family": "S_shear",
+          "orientation": "OR060",
+          "baseline_local_iters": 6888,
+          "intervention_local_iters": 6888,
+          "delta_iters": 0,
+          "relative_percent": 0.0,
+          "states": 768,
+          "activated_states": 0,
+          "coverage_percent": 0.0,
+          "improved_states": 0,
+          "worsened_states": 0,
+          "unchanged_states": 768,
+          "activated_delta_iters": 0,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 0,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0926",
+          "family": "S_shear",
+          "orientation": "OR063",
+          "baseline_local_iters": 6552,
+          "intervention_local_iters": 6552,
+          "delta_iters": 0,
+          "relative_percent": 0.0,
+          "states": 768,
+          "activated_states": 0,
+          "coverage_percent": 0.0,
+          "improved_states": 0,
+          "worsened_states": 0,
+          "unchanged_states": 768,
+          "activated_delta_iters": 0,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 0,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0947",
+          "family": "R_rate",
+          "orientation": "OR042",
+          "baseline_local_iters": 7225,
+          "intervention_local_iters": 7134,
+          "delta_iters": -91,
+          "relative_percent": -1.259515570934256,
+          "states": 768,
+          "activated_states": 8,
+          "coverage_percent": 1.0416666666666665,
+          "improved_states": 8,
+          "worsened_states": 0,
+          "unchanged_states": 760,
+          "activated_delta_iters": -91,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 8,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0948",
+          "family": "R_rate",
+          "orientation": "OR046",
+          "baseline_local_iters": 5817,
+          "intervention_local_iters": 5756,
+          "delta_iters": -61,
+          "relative_percent": -1.0486505071342616,
+          "states": 768,
+          "activated_states": 8,
+          "coverage_percent": 1.0416666666666665,
+          "improved_states": 8,
+          "worsened_states": 0,
+          "unchanged_states": 760,
+          "activated_delta_iters": -61,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 8,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0949",
+          "family": "R_rate",
+          "orientation": "OR060",
+          "baseline_local_iters": 7154,
+          "intervention_local_iters": 7117,
+          "delta_iters": -37,
+          "relative_percent": -0.5171931786413195,
+          "states": 768,
+          "activated_states": 8,
+          "coverage_percent": 1.0416666666666665,
+          "improved_states": 4,
+          "worsened_states": 3,
+          "unchanged_states": 761,
+          "activated_delta_iters": -38,
+          "inactive_delta_iters": 1,
+          "activated_beneficial_states": 4,
+          "activated_harmful_states": 2,
+          "activated_unchanged_states": 2
+        },
+        {
+          "trajectory": "FV1_0950",
+          "family": "R_rate",
+          "orientation": "OR063",
+          "baseline_local_iters": 6672,
+          "intervention_local_iters": 6517,
+          "delta_iters": -155,
+          "relative_percent": -2.3231414868105515,
+          "states": 768,
+          "activated_states": 12,
+          "coverage_percent": 1.5625,
+          "improved_states": 8,
+          "worsened_states": 1,
+          "unchanged_states": 759,
+          "activated_delta_iters": -155,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 8,
+          "activated_harmful_states": 1,
+          "activated_unchanged_states": 3
+        }
+      ]
+    },
+    "neural_seed20261227": {
+      "method": "neural_seed20261227",
+      "solver_completed": 20,
+      "solver_incomplete_ids": [
+        "FV1_0891",
+        "FV1_0892",
+        "FV1_0893",
+        "FV1_0894"
+      ],
+      "failure_rate_percent": 16.666666666666668,
+      "failure_rate_wilson95_percent": [
+        6.678676328632951,
+        35.853070649699056
+      ],
+      "paired_complete_trajectories": 20,
+      "excluded_from_paired": [
+        {
+          "trajectory": "FV1_0891",
+          "family": "B_variable",
+          "orientation": "OR042",
+          "reason": "baseline_and_intervention_incomplete",
+          "baseline_completed": false,
+          "intervention_completed": false,
+          "logged_states": 0
+        },
+        {
+          "trajectory": "FV1_0892",
+          "family": "B_variable",
+          "orientation": "OR046",
+          "reason": "baseline_and_intervention_incomplete",
+          "baseline_completed": false,
+          "intervention_completed": false,
+          "logged_states": 384
+        },
+        {
+          "trajectory": "FV1_0893",
+          "family": "B_variable",
+          "orientation": "OR060",
+          "reason": "baseline_and_intervention_incomplete",
+          "baseline_completed": false,
+          "intervention_completed": false,
+          "logged_states": 560
+        },
+        {
+          "trajectory": "FV1_0894",
+          "family": "B_variable",
+          "orientation": "OR063",
+          "reason": "baseline_and_intervention_incomplete",
+          "baseline_completed": false,
+          "intervention_completed": false,
+          "logged_states": 0
+        }
+      ],
+      "baseline_local_iters": 154772,
+      "intervention_local_iters": 151149,
+      "delta_iters": -3623,
+      "relative_percent": -2.3408626883415606,
+      "trajectories_improved": 15,
+      "trajectories_worsened": 1,
+      "trajectories_unchanged": 4,
+      "best_delta_iters": -1358,
+      "worst_delta_iters": 15,
+      "states_baseline": 15360,
+      "states_intervention": 15360,
+      "activated_states": 458,
+      "activated_coverage_percent": 2.9817708333333335,
+      "activated_beneficial_states": 348,
+      "activated_harmful_states": 81,
+      "activated_unchanged_states": 29,
+      "activated_delta_iters": -3642,
+      "inactive_delta_iters": 19,
+      "bootstrap": {
+        "seed": 20261226,
+        "draws": 10000,
+        "trajectory_ci95": [
+          -6923.05,
+          -1268.0
+        ],
+        "orientation_cluster_ci95": [
+          -5464.0,
+          -2228.0
+        ]
+      },
+      "largest_absolute_trajectory": {
+        "trajectory": "FV1_0859",
+        "delta_iters": -1358
+      },
+      "leave_one_trajectory_out_min_delta": -3638,
+      "leave_one_trajectory_out_max_delta": -2265,
+      "leave_one_out_all_still_negative": true,
+      "leave_one_out": [
+        {
+          "omit": "FV1_0805",
+          "delta_without": -3495
+        },
+        {
+          "omit": "FV1_0806",
+          "delta_without": -3515
+        },
+        {
+          "omit": "FV1_0807",
+          "delta_without": -3573
+        },
+        {
+          "omit": "FV1_0808",
+          "delta_without": -3638
+        },
+        {
+          "omit": "FV1_0835",
+          "delta_without": -3542
+        },
+        {
+          "omit": "FV1_0836",
+          "delta_without": -3573
+        },
+        {
+          "omit": "FV1_0837",
+          "delta_without": -3598
+        },
+        {
+          "omit": "FV1_0838",
+          "delta_without": -3590
+        },
+        {
+          "omit": "FV1_0859",
+          "delta_without": -2265
+        },
+        {
+          "omit": "FV1_0860",
+          "delta_without": -3227
+        },
+        {
+          "omit": "FV1_0861",
+          "delta_without": -2863
+        },
+        {
+          "omit": "FV1_0862",
+          "delta_without": -3279
+        },
+        {
+          "omit": "FV1_0923",
+          "delta_without": -3623
+        },
+        {
+          "omit": "FV1_0924",
+          "delta_without": -3623
+        },
+        {
+          "omit": "FV1_0925",
+          "delta_without": -3623
+        },
+        {
+          "omit": "FV1_0926",
+          "delta_without": -3623
+        },
+        {
+          "omit": "FV1_0947",
+          "delta_without": -3568
+        },
+        {
+          "omit": "FV1_0948",
+          "delta_without": -3579
+        },
+        {
+          "omit": "FV1_0949",
+          "delta_without": -3571
+        },
+        {
+          "omit": "FV1_0950",
+          "delta_without": -3469
+        }
+      ],
+      "by_family": [
+        {
+          "family": "C_symmetric",
+          "paired_trajectories": 4,
+          "delta_iters": -2858,
+          "activated_states": 355,
+          "improved_trajectories": 4,
+          "worsened_trajectories": 0,
+          "equal_trajectories": 0
+        },
+        {
+          "family": "M_compression",
+          "paired_trajectories": 4,
+          "delta_iters": -189,
+          "activated_states": 31,
+          "improved_trajectories": 4,
+          "worsened_trajectories": 0,
+          "equal_trajectories": 0
+        },
+        {
+          "family": "M_tension",
+          "paired_trajectories": 4,
+          "delta_iters": -271,
+          "activated_states": 36,
+          "improved_trajectories": 3,
+          "worsened_trajectories": 1,
+          "equal_trajectories": 0
+        },
+        {
+          "family": "R_rate",
+          "paired_trajectories": 4,
+          "delta_iters": -305,
+          "activated_states": 36,
+          "improved_trajectories": 4,
+          "worsened_trajectories": 0,
+          "equal_trajectories": 0
+        },
+        {
+          "family": "S_shear",
+          "paired_trajectories": 4,
+          "delta_iters": 0,
+          "activated_states": 0,
+          "improved_trajectories": 0,
+          "worsened_trajectories": 0,
+          "equal_trajectories": 4
+        }
+      ],
+      "by_orientation": [
+        {
+          "orientation": "OR042",
+          "paired_trajectories": 5,
+          "delta_iters": -1622,
+          "improved_trajectories": 4,
+          "worsened_trajectories": 0
+        },
+        {
+          "orientation": "OR046",
+          "paired_trajectories": 5,
+          "delta_iters": -598,
+          "improved_trajectories": 4,
+          "worsened_trajectories": 0
+        },
+        {
+          "orientation": "OR060",
+          "paired_trajectories": 5,
+          "delta_iters": -887,
+          "improved_trajectories": 4,
+          "worsened_trajectories": 0
+        },
+        {
+          "orientation": "OR063",
+          "paired_trajectories": 5,
+          "delta_iters": -516,
+          "improved_trajectories": 3,
+          "worsened_trajectories": 1
+        }
+      ],
+      "by_trajectory": [
+        {
+          "trajectory": "FV1_0805",
+          "family": "M_tension",
+          "orientation": "OR042",
+          "baseline_local_iters": 6923,
+          "intervention_local_iters": 6795,
+          "delta_iters": -128,
+          "relative_percent": -1.8489094323270259,
+          "states": 768,
+          "activated_states": 11,
+          "coverage_percent": 1.4322916666666665,
+          "improved_states": 9,
+          "worsened_states": 1,
+          "unchanged_states": 758,
+          "activated_delta_iters": -128,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 9,
+          "activated_harmful_states": 1,
+          "activated_unchanged_states": 1
+        },
+        {
+          "trajectory": "FV1_0806",
+          "family": "M_tension",
+          "orientation": "OR046",
+          "baseline_local_iters": 5817,
+          "intervention_local_iters": 5709,
+          "delta_iters": -108,
+          "relative_percent": -1.8566271273852502,
+          "states": 768,
+          "activated_states": 8,
+          "coverage_percent": 1.0416666666666665,
+          "improved_states": 8,
+          "worsened_states": 0,
+          "unchanged_states": 760,
+          "activated_delta_iters": -108,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 8,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0807",
+          "family": "M_tension",
+          "orientation": "OR060",
+          "baseline_local_iters": 7161,
+          "intervention_local_iters": 7111,
+          "delta_iters": -50,
+          "relative_percent": -0.6982265046781175,
+          "states": 768,
+          "activated_states": 8,
+          "coverage_percent": 1.0416666666666665,
+          "improved_states": 6,
+          "worsened_states": 2,
+          "unchanged_states": 760,
+          "activated_delta_iters": -52,
+          "inactive_delta_iters": 2,
+          "activated_beneficial_states": 6,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 2
+        },
+        {
+          "trajectory": "FV1_0808",
+          "family": "M_tension",
+          "orientation": "OR063",
+          "baseline_local_iters": 6469,
+          "intervention_local_iters": 6484,
+          "delta_iters": 15,
+          "relative_percent": 0.23187509661462358,
+          "states": 768,
+          "activated_states": 9,
+          "coverage_percent": 1.171875,
+          "improved_states": 1,
+          "worsened_states": 8,
+          "unchanged_states": 759,
+          "activated_delta_iters": 15,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 1,
+          "activated_harmful_states": 8,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0835",
+          "family": "M_compression",
+          "orientation": "OR042",
+          "baseline_local_iters": 6875,
+          "intervention_local_iters": 6794,
+          "delta_iters": -81,
+          "relative_percent": -1.1781818181818182,
+          "states": 768,
+          "activated_states": 10,
+          "coverage_percent": 1.3020833333333335,
+          "improved_states": 9,
+          "worsened_states": 1,
+          "unchanged_states": 758,
+          "activated_delta_iters": -81,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 9,
+          "activated_harmful_states": 1,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0836",
+          "family": "M_compression",
+          "orientation": "OR046",
+          "baseline_local_iters": 6419,
+          "intervention_local_iters": 6369,
+          "delta_iters": -50,
+          "relative_percent": -0.7789375292101574,
+          "states": 768,
+          "activated_states": 7,
+          "coverage_percent": 0.9114583333333334,
+          "improved_states": 6,
+          "worsened_states": 3,
+          "unchanged_states": 759,
+          "activated_delta_iters": -48,
+          "inactive_delta_iters": -2,
+          "activated_beneficial_states": 5,
+          "activated_harmful_states": 2,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0837",
+          "family": "M_compression",
+          "orientation": "OR060",
+          "baseline_local_iters": 7049,
+          "intervention_local_iters": 7024,
+          "delta_iters": -25,
+          "relative_percent": -0.35466023549439635,
+          "states": 768,
+          "activated_states": 6,
+          "coverage_percent": 0.78125,
+          "improved_states": 6,
+          "worsened_states": 0,
+          "unchanged_states": 762,
+          "activated_delta_iters": -25,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 6,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0838",
+          "family": "M_compression",
+          "orientation": "OR063",
+          "baseline_local_iters": 6700,
+          "intervention_local_iters": 6667,
+          "delta_iters": -33,
+          "relative_percent": -0.4925373134328358,
+          "states": 768,
+          "activated_states": 8,
+          "coverage_percent": 1.0416666666666665,
+          "improved_states": 8,
+          "worsened_states": 0,
+          "unchanged_states": 760,
+          "activated_delta_iters": -32,
+          "inactive_delta_iters": -1,
+          "activated_beneficial_states": 7,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 1
+        },
+        {
+          "trajectory": "FV1_0859",
+          "family": "C_symmetric",
+          "orientation": "OR042",
+          "baseline_local_iters": 16113,
+          "intervention_local_iters": 14755,
+          "delta_iters": -1358,
+          "relative_percent": -8.427977409545088,
+          "states": 768,
+          "activated_states": 96,
+          "coverage_percent": 12.5,
+          "improved_states": 76,
+          "worsened_states": 27,
+          "unchanged_states": 665,
+          "activated_delta_iters": -1366,
+          "inactive_delta_iters": 8,
+          "activated_beneficial_states": 73,
+          "activated_harmful_states": 22,
+          "activated_unchanged_states": 1
+        },
+        {
+          "trajectory": "FV1_0860",
+          "family": "C_symmetric",
+          "orientation": "OR046",
+          "baseline_local_iters": 12764,
+          "intervention_local_iters": 12368,
+          "delta_iters": -396,
+          "relative_percent": -3.1024757129426512,
+          "states": 768,
+          "activated_states": 96,
+          "coverage_percent": 12.5,
+          "improved_states": 61,
+          "worsened_states": 35,
+          "unchanged_states": 672,
+          "activated_delta_iters": -403,
+          "inactive_delta_iters": 7,
+          "activated_beneficial_states": 61,
+          "activated_harmful_states": 32,
+          "activated_unchanged_states": 3
+        },
+        {
+          "trajectory": "FV1_0861",
+          "family": "C_symmetric",
+          "orientation": "OR060",
+          "baseline_local_iters": 11120,
+          "intervention_local_iters": 10360,
+          "delta_iters": -760,
+          "relative_percent": -6.83453237410072,
+          "states": 768,
+          "activated_states": 117,
+          "coverage_percent": 15.234375,
+          "improved_states": 100,
+          "worsened_states": 14,
+          "unchanged_states": 654,
+          "activated_delta_iters": -764,
+          "inactive_delta_iters": 4,
+          "activated_beneficial_states": 97,
+          "activated_harmful_states": 10,
+          "activated_unchanged_states": 10
+        },
+        {
+          "trajectory": "FV1_0862",
+          "family": "C_symmetric",
+          "orientation": "OR063",
+          "baseline_local_iters": 7918,
+          "intervention_local_iters": 7574,
+          "delta_iters": -344,
+          "relative_percent": -4.344531447335186,
+          "states": 768,
+          "activated_states": 46,
+          "coverage_percent": 5.989583333333334,
+          "improved_states": 39,
+          "worsened_states": 4,
+          "unchanged_states": 725,
+          "activated_delta_iters": -344,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 39,
+          "activated_harmful_states": 4,
+          "activated_unchanged_states": 3
+        },
+        {
+          "trajectory": "FV1_0923",
+          "family": "S_shear",
+          "orientation": "OR042",
+          "baseline_local_iters": 6376,
+          "intervention_local_iters": 6376,
+          "delta_iters": 0,
+          "relative_percent": 0.0,
+          "states": 768,
+          "activated_states": 0,
+          "coverage_percent": 0.0,
+          "improved_states": 0,
+          "worsened_states": 0,
+          "unchanged_states": 768,
+          "activated_delta_iters": 0,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 0,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0924",
+          "family": "S_shear",
+          "orientation": "OR046",
+          "baseline_local_iters": 6760,
+          "intervention_local_iters": 6760,
+          "delta_iters": 0,
+          "relative_percent": 0.0,
+          "states": 768,
+          "activated_states": 0,
+          "coverage_percent": 0.0,
+          "improved_states": 0,
+          "worsened_states": 0,
+          "unchanged_states": 768,
+          "activated_delta_iters": 0,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 0,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0925",
+          "family": "S_shear",
+          "orientation": "OR060",
+          "baseline_local_iters": 6888,
+          "intervention_local_iters": 6888,
+          "delta_iters": 0,
+          "relative_percent": 0.0,
+          "states": 768,
+          "activated_states": 0,
+          "coverage_percent": 0.0,
+          "improved_states": 0,
+          "worsened_states": 0,
+          "unchanged_states": 768,
+          "activated_delta_iters": 0,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 0,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0926",
+          "family": "S_shear",
+          "orientation": "OR063",
+          "baseline_local_iters": 6552,
+          "intervention_local_iters": 6552,
+          "delta_iters": 0,
+          "relative_percent": 0.0,
+          "states": 768,
+          "activated_states": 0,
+          "coverage_percent": 0.0,
+          "improved_states": 0,
+          "worsened_states": 0,
+          "unchanged_states": 768,
+          "activated_delta_iters": 0,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 0,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0947",
+          "family": "R_rate",
+          "orientation": "OR042",
+          "baseline_local_iters": 7225,
+          "intervention_local_iters": 7170,
+          "delta_iters": -55,
+          "relative_percent": -0.7612456747404844,
+          "states": 768,
+          "activated_states": 8,
+          "coverage_percent": 1.0416666666666665,
+          "improved_states": 7,
+          "worsened_states": 1,
+          "unchanged_states": 760,
+          "activated_delta_iters": -55,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 7,
+          "activated_harmful_states": 1,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0948",
+          "family": "R_rate",
+          "orientation": "OR046",
+          "baseline_local_iters": 5817,
+          "intervention_local_iters": 5773,
+          "delta_iters": -44,
+          "relative_percent": -0.7564036444902871,
+          "states": 768,
+          "activated_states": 8,
+          "coverage_percent": 1.0416666666666665,
+          "improved_states": 6,
+          "worsened_states": 0,
+          "unchanged_states": 762,
+          "activated_delta_iters": -44,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 6,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 2
+        },
+        {
+          "trajectory": "FV1_0949",
+          "family": "R_rate",
+          "orientation": "OR060",
+          "baseline_local_iters": 7154,
+          "intervention_local_iters": 7102,
+          "delta_iters": -52,
+          "relative_percent": -0.726866088901314,
+          "states": 768,
+          "activated_states": 8,
+          "coverage_percent": 1.0416666666666665,
+          "improved_states": 5,
+          "worsened_states": 2,
+          "unchanged_states": 761,
+          "activated_delta_iters": -54,
+          "inactive_delta_iters": 2,
+          "activated_beneficial_states": 5,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 3
+        },
+        {
+          "trajectory": "FV1_0950",
+          "family": "R_rate",
+          "orientation": "OR063",
+          "baseline_local_iters": 6672,
+          "intervention_local_iters": 6518,
+          "delta_iters": -154,
+          "relative_percent": -2.3081534772182253,
+          "states": 768,
+          "activated_states": 12,
+          "coverage_percent": 1.5625,
+          "improved_states": 10,
+          "worsened_states": 0,
+          "unchanged_states": 758,
+          "activated_delta_iters": -153,
+          "inactive_delta_iters": -1,
+          "activated_beneficial_states": 9,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 3
+        }
+      ]
+    },
+    "neural_seed20261228": {
+      "method": "neural_seed20261228",
+      "solver_completed": 20,
+      "solver_incomplete_ids": [
+        "FV1_0891",
+        "FV1_0892",
+        "FV1_0893",
+        "FV1_0894"
+      ],
+      "failure_rate_percent": 16.666666666666668,
+      "failure_rate_wilson95_percent": [
+        6.678676328632951,
+        35.853070649699056
+      ],
+      "paired_complete_trajectories": 20,
+      "excluded_from_paired": [
+        {
+          "trajectory": "FV1_0891",
+          "family": "B_variable",
+          "orientation": "OR042",
+          "reason": "baseline_and_intervention_incomplete",
+          "baseline_completed": false,
+          "intervention_completed": false,
+          "logged_states": 0
+        },
+        {
+          "trajectory": "FV1_0892",
+          "family": "B_variable",
+          "orientation": "OR046",
+          "reason": "baseline_and_intervention_incomplete",
+          "baseline_completed": false,
+          "intervention_completed": false,
+          "logged_states": 384
+        },
+        {
+          "trajectory": "FV1_0893",
+          "family": "B_variable",
+          "orientation": "OR060",
+          "reason": "baseline_and_intervention_incomplete",
+          "baseline_completed": false,
+          "intervention_completed": false,
+          "logged_states": 560
+        },
+        {
+          "trajectory": "FV1_0894",
+          "family": "B_variable",
+          "orientation": "OR063",
+          "reason": "baseline_and_intervention_incomplete",
+          "baseline_completed": false,
+          "intervention_completed": false,
+          "logged_states": 0
+        }
+      ],
+      "baseline_local_iters": 154772,
+      "intervention_local_iters": 150719,
+      "delta_iters": -4053,
+      "relative_percent": -2.618690719251544,
+      "trajectories_improved": 15,
+      "trajectories_worsened": 1,
+      "trajectories_unchanged": 4,
+      "best_delta_iters": -1666,
+      "worst_delta_iters": 23,
+      "states_baseline": 15360,
+      "states_intervention": 15360,
+      "activated_states": 458,
+      "activated_coverage_percent": 2.9817708333333335,
+      "activated_beneficial_states": 333,
+      "activated_harmful_states": 104,
+      "activated_unchanged_states": 21,
+      "activated_delta_iters": -4143,
+      "inactive_delta_iters": 90,
+      "bootstrap": {
+        "seed": 20261226,
+        "draws": 10000,
+        "trajectory_ci95": [
+          -8103.25,
+          -1252.0
+        ],
+        "orientation_cluster_ci95": [
+          -6593.0,
+          -2122.0
+        ]
+      },
+      "largest_absolute_trajectory": {
+        "trajectory": "FV1_0859",
+        "delta_iters": -1666
+      },
+      "leave_one_trajectory_out_min_delta": -4076,
+      "leave_one_trajectory_out_max_delta": -2387,
+      "leave_one_out_all_still_negative": true,
+      "leave_one_out": [
+        {
+          "omit": "FV1_0805",
+          "delta_without": -3923
+        },
+        {
+          "omit": "FV1_0806",
+          "delta_without": -3941
+        },
+        {
+          "omit": "FV1_0807",
+          "delta_without": -3992
+        },
+        {
+          "omit": "FV1_0808",
+          "delta_without": -4076
+        },
+        {
+          "omit": "FV1_0835",
+          "delta_without": -3985
+        },
+        {
+          "omit": "FV1_0836",
+          "delta_without": -4013
+        },
+        {
+          "omit": "FV1_0837",
+          "delta_without": -4052
+        },
+        {
+          "omit": "FV1_0838",
+          "delta_without": -4043
+        },
+        {
+          "omit": "FV1_0859",
+          "delta_without": -2387
+        },
+        {
+          "omit": "FV1_0860",
+          "delta_without": -3369
+        },
+        {
+          "omit": "FV1_0861",
+          "delta_without": -3353
+        },
+        {
+          "omit": "FV1_0862",
+          "delta_without": -3770
+        },
+        {
+          "omit": "FV1_0923",
+          "delta_without": -4053
+        },
+        {
+          "omit": "FV1_0924",
+          "delta_without": -4053
+        },
+        {
+          "omit": "FV1_0925",
+          "delta_without": -4053
+        },
+        {
+          "omit": "FV1_0926",
+          "delta_without": -4053
+        },
+        {
+          "omit": "FV1_0947",
+          "delta_without": -3993
+        },
+        {
+          "omit": "FV1_0948",
+          "delta_without": -3988
+        },
+        {
+          "omit": "FV1_0949",
+          "delta_without": -3994
+        },
+        {
+          "omit": "FV1_0950",
+          "delta_without": -3916
+        }
+      ],
+      "by_family": [
+        {
+          "family": "C_symmetric",
+          "paired_trajectories": 4,
+          "delta_iters": -3333,
+          "activated_states": 355,
+          "improved_trajectories": 4,
+          "worsened_trajectories": 0,
+          "equal_trajectories": 0
+        },
+        {
+          "family": "M_compression",
+          "paired_trajectories": 4,
+          "delta_iters": -119,
+          "activated_states": 31,
+          "improved_trajectories": 4,
+          "worsened_trajectories": 0,
+          "equal_trajectories": 0
+        },
+        {
+          "family": "M_tension",
+          "paired_trajectories": 4,
+          "delta_iters": -280,
+          "activated_states": 36,
+          "improved_trajectories": 3,
+          "worsened_trajectories": 1,
+          "equal_trajectories": 0
+        },
+        {
+          "family": "R_rate",
+          "paired_trajectories": 4,
+          "delta_iters": -321,
+          "activated_states": 36,
+          "improved_trajectories": 4,
+          "worsened_trajectories": 0,
+          "equal_trajectories": 0
+        },
+        {
+          "family": "S_shear",
+          "paired_trajectories": 4,
+          "delta_iters": 0,
+          "activated_states": 0,
+          "improved_trajectories": 0,
+          "worsened_trajectories": 0,
+          "equal_trajectories": 4
+        }
+      ],
+      "by_orientation": [
+        {
+          "orientation": "OR042",
+          "paired_trajectories": 5,
+          "delta_iters": -1924,
+          "improved_trajectories": 4,
+          "worsened_trajectories": 0
+        },
+        {
+          "orientation": "OR046",
+          "paired_trajectories": 5,
+          "delta_iters": -901,
+          "improved_trajectories": 4,
+          "worsened_trajectories": 0
+        },
+        {
+          "orientation": "OR060",
+          "paired_trajectories": 5,
+          "delta_iters": -821,
+          "improved_trajectories": 4,
+          "worsened_trajectories": 0
+        },
+        {
+          "orientation": "OR063",
+          "paired_trajectories": 5,
+          "delta_iters": -407,
+          "improved_trajectories": 3,
+          "worsened_trajectories": 1
+        }
+      ],
+      "by_trajectory": [
+        {
+          "trajectory": "FV1_0805",
+          "family": "M_tension",
+          "orientation": "OR042",
+          "baseline_local_iters": 6923,
+          "intervention_local_iters": 6793,
+          "delta_iters": -130,
+          "relative_percent": -1.8777986422071355,
+          "states": 768,
+          "activated_states": 11,
+          "coverage_percent": 1.4322916666666665,
+          "improved_states": 10,
+          "worsened_states": 0,
+          "unchanged_states": 758,
+          "activated_delta_iters": -130,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 10,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 1
+        },
+        {
+          "trajectory": "FV1_0806",
+          "family": "M_tension",
+          "orientation": "OR046",
+          "baseline_local_iters": 5817,
+          "intervention_local_iters": 5705,
+          "delta_iters": -112,
+          "relative_percent": -1.9253910950661852,
+          "states": 768,
+          "activated_states": 8,
+          "coverage_percent": 1.0416666666666665,
+          "improved_states": 8,
+          "worsened_states": 0,
+          "unchanged_states": 760,
+          "activated_delta_iters": -112,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 8,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0807",
+          "family": "M_tension",
+          "orientation": "OR060",
+          "baseline_local_iters": 7161,
+          "intervention_local_iters": 7100,
+          "delta_iters": -61,
+          "relative_percent": -0.8518363357073034,
+          "states": 768,
+          "activated_states": 8,
+          "coverage_percent": 1.0416666666666665,
+          "improved_states": 7,
+          "worsened_states": 3,
+          "unchanged_states": 758,
+          "activated_delta_iters": -65,
+          "inactive_delta_iters": 4,
+          "activated_beneficial_states": 7,
+          "activated_harmful_states": 1,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0808",
+          "family": "M_tension",
+          "orientation": "OR063",
+          "baseline_local_iters": 6469,
+          "intervention_local_iters": 6492,
+          "delta_iters": 23,
+          "relative_percent": 0.35554181480908953,
+          "states": 768,
+          "activated_states": 9,
+          "coverage_percent": 1.171875,
+          "improved_states": 1,
+          "worsened_states": 8,
+          "unchanged_states": 759,
+          "activated_delta_iters": 23,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 1,
+          "activated_harmful_states": 8,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0835",
+          "family": "M_compression",
+          "orientation": "OR042",
+          "baseline_local_iters": 6875,
+          "intervention_local_iters": 6807,
+          "delta_iters": -68,
+          "relative_percent": -0.9890909090909091,
+          "states": 768,
+          "activated_states": 10,
+          "coverage_percent": 1.3020833333333335,
+          "improved_states": 8,
+          "worsened_states": 2,
+          "unchanged_states": 758,
+          "activated_delta_iters": -68,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 8,
+          "activated_harmful_states": 2,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0836",
+          "family": "M_compression",
+          "orientation": "OR046",
+          "baseline_local_iters": 6419,
+          "intervention_local_iters": 6379,
+          "delta_iters": -40,
+          "relative_percent": -0.6231500233681259,
+          "states": 768,
+          "activated_states": 7,
+          "coverage_percent": 0.9114583333333334,
+          "improved_states": 6,
+          "worsened_states": 3,
+          "unchanged_states": 759,
+          "activated_delta_iters": -38,
+          "inactive_delta_iters": -2,
+          "activated_beneficial_states": 5,
+          "activated_harmful_states": 2,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0837",
+          "family": "M_compression",
+          "orientation": "OR060",
+          "baseline_local_iters": 7049,
+          "intervention_local_iters": 7048,
+          "delta_iters": -1,
+          "relative_percent": -0.014186409419775855,
+          "states": 768,
+          "activated_states": 6,
+          "coverage_percent": 0.78125,
+          "improved_states": 2,
+          "worsened_states": 2,
+          "unchanged_states": 764,
+          "activated_delta_iters": -1,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 2,
+          "activated_harmful_states": 2,
+          "activated_unchanged_states": 2
+        },
+        {
+          "trajectory": "FV1_0838",
+          "family": "M_compression",
+          "orientation": "OR063",
+          "baseline_local_iters": 6700,
+          "intervention_local_iters": 6690,
+          "delta_iters": -10,
+          "relative_percent": -0.14925373134328357,
+          "states": 768,
+          "activated_states": 8,
+          "coverage_percent": 1.0416666666666665,
+          "improved_states": 5,
+          "worsened_states": 2,
+          "unchanged_states": 761,
+          "activated_delta_iters": -12,
+          "inactive_delta_iters": 2,
+          "activated_beneficial_states": 5,
+          "activated_harmful_states": 1,
+          "activated_unchanged_states": 2
+        },
+        {
+          "trajectory": "FV1_0859",
+          "family": "C_symmetric",
+          "orientation": "OR042",
+          "baseline_local_iters": 16113,
+          "intervention_local_iters": 14447,
+          "delta_iters": -1666,
+          "relative_percent": -10.339477440575932,
+          "states": 768,
+          "activated_states": 96,
+          "coverage_percent": 12.5,
+          "improved_states": 76,
+          "worsened_states": 26,
+          "unchanged_states": 666,
+          "activated_delta_iters": -1743,
+          "inactive_delta_iters": 77,
+          "activated_beneficial_states": 74,
+          "activated_harmful_states": 20,
+          "activated_unchanged_states": 2
+        },
+        {
+          "trajectory": "FV1_0860",
+          "family": "C_symmetric",
+          "orientation": "OR046",
+          "baseline_local_iters": 12764,
+          "intervention_local_iters": 12080,
+          "delta_iters": -684,
+          "relative_percent": -5.3588216859918525,
+          "states": 768,
+          "activated_states": 96,
+          "coverage_percent": 12.5,
+          "improved_states": 56,
+          "worsened_states": 42,
+          "unchanged_states": 670,
+          "activated_delta_iters": -687,
+          "inactive_delta_iters": 3,
+          "activated_beneficial_states": 56,
+          "activated_harmful_states": 40,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0861",
+          "family": "C_symmetric",
+          "orientation": "OR060",
+          "baseline_local_iters": 11120,
+          "intervention_local_iters": 10420,
+          "delta_iters": -700,
+          "relative_percent": -6.294964028776978,
+          "states": 768,
+          "activated_states": 117,
+          "coverage_percent": 15.234375,
+          "improved_states": 94,
+          "worsened_states": 21,
+          "unchanged_states": 653,
+          "activated_delta_iters": -700,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 91,
+          "activated_harmful_states": 17,
+          "activated_unchanged_states": 9
+        },
+        {
+          "trajectory": "FV1_0862",
+          "family": "C_symmetric",
+          "orientation": "OR063",
+          "baseline_local_iters": 7918,
+          "intervention_local_iters": 7635,
+          "delta_iters": -283,
+          "relative_percent": -3.5741348825460975,
+          "states": 768,
+          "activated_states": 46,
+          "coverage_percent": 5.989583333333334,
+          "improved_states": 36,
+          "worsened_states": 7,
+          "unchanged_states": 725,
+          "activated_delta_iters": -284,
+          "inactive_delta_iters": 1,
+          "activated_beneficial_states": 36,
+          "activated_harmful_states": 6,
+          "activated_unchanged_states": 4
+        },
+        {
+          "trajectory": "FV1_0923",
+          "family": "S_shear",
+          "orientation": "OR042",
+          "baseline_local_iters": 6376,
+          "intervention_local_iters": 6376,
+          "delta_iters": 0,
+          "relative_percent": 0.0,
+          "states": 768,
+          "activated_states": 0,
+          "coverage_percent": 0.0,
+          "improved_states": 0,
+          "worsened_states": 0,
+          "unchanged_states": 768,
+          "activated_delta_iters": 0,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 0,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0924",
+          "family": "S_shear",
+          "orientation": "OR046",
+          "baseline_local_iters": 6760,
+          "intervention_local_iters": 6760,
+          "delta_iters": 0,
+          "relative_percent": 0.0,
+          "states": 768,
+          "activated_states": 0,
+          "coverage_percent": 0.0,
+          "improved_states": 0,
+          "worsened_states": 0,
+          "unchanged_states": 768,
+          "activated_delta_iters": 0,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 0,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0925",
+          "family": "S_shear",
+          "orientation": "OR060",
+          "baseline_local_iters": 6888,
+          "intervention_local_iters": 6888,
+          "delta_iters": 0,
+          "relative_percent": 0.0,
+          "states": 768,
+          "activated_states": 0,
+          "coverage_percent": 0.0,
+          "improved_states": 0,
+          "worsened_states": 0,
+          "unchanged_states": 768,
+          "activated_delta_iters": 0,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 0,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0926",
+          "family": "S_shear",
+          "orientation": "OR063",
+          "baseline_local_iters": 6552,
+          "intervention_local_iters": 6552,
+          "delta_iters": 0,
+          "relative_percent": 0.0,
+          "states": 768,
+          "activated_states": 0,
+          "coverage_percent": 0.0,
+          "improved_states": 0,
+          "worsened_states": 0,
+          "unchanged_states": 768,
+          "activated_delta_iters": 0,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 0,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0947",
+          "family": "R_rate",
+          "orientation": "OR042",
+          "baseline_local_iters": 7225,
+          "intervention_local_iters": 7165,
+          "delta_iters": -60,
+          "relative_percent": -0.8304498269896193,
+          "states": 768,
+          "activated_states": 8,
+          "coverage_percent": 1.0416666666666665,
+          "improved_states": 7,
+          "worsened_states": 0,
+          "unchanged_states": 761,
+          "activated_delta_iters": -60,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 7,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 1
+        },
+        {
+          "trajectory": "FV1_0948",
+          "family": "R_rate",
+          "orientation": "OR046",
+          "baseline_local_iters": 5817,
+          "intervention_local_iters": 5752,
+          "delta_iters": -65,
+          "relative_percent": -1.1174144748151968,
+          "states": 768,
+          "activated_states": 8,
+          "coverage_percent": 1.0416666666666665,
+          "improved_states": 8,
+          "worsened_states": 0,
+          "unchanged_states": 760,
+          "activated_delta_iters": -65,
+          "inactive_delta_iters": 0,
+          "activated_beneficial_states": 8,
+          "activated_harmful_states": 0,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0949",
+          "family": "R_rate",
+          "orientation": "OR060",
+          "baseline_local_iters": 7154,
+          "intervention_local_iters": 7095,
+          "delta_iters": -59,
+          "relative_percent": -0.8247134470226447,
+          "states": 768,
+          "activated_states": 8,
+          "coverage_percent": 1.0416666666666665,
+          "improved_states": 7,
+          "worsened_states": 3,
+          "unchanged_states": 758,
+          "activated_delta_iters": -63,
+          "inactive_delta_iters": 4,
+          "activated_beneficial_states": 7,
+          "activated_harmful_states": 1,
+          "activated_unchanged_states": 0
+        },
+        {
+          "trajectory": "FV1_0950",
+          "family": "R_rate",
+          "orientation": "OR063",
+          "baseline_local_iters": 6672,
+          "intervention_local_iters": 6535,
+          "delta_iters": -137,
+          "relative_percent": -2.053357314148681,
+          "states": 768,
+          "activated_states": 12,
+          "coverage_percent": 1.5625,
+          "improved_states": 8,
+          "worsened_states": 5,
+          "unchanged_states": 755,
+          "activated_delta_iters": -138,
+          "inactive_delta_iters": 1,
+          "activated_beneficial_states": 8,
+          "activated_harmful_states": 4,
+          "activated_unchanged_states": 0
+        }
+      ]
+    }
+  },
+  "neural_across_seed": {
+    "scope": "five paired model seeds on identical trajectories; seeds are a sensitivity dimension, not independent datasets",
+    "per_seed_delta_iters": [
+      -3470.0,
+      -2876.0,
+      -4204.0,
+      -3623.0,
+      -4053.0
+    ],
+    "mean_delta_iters": -3645.2,
+    "sample_sd_delta_iters": 524.7415554346729,
+    "per_seed_relative_percent": [
+      -2.2420075982735894,
+      -1.8582172485979376,
+      -2.716253585919934,
+      -2.3408626883415606,
+      -2.618690719251544
+    ],
+    "mean_relative_percent": -2.355206368076913,
+    "sample_sd_relative_percent": 0.33904165833269134,
+    "seeds_with_negative_total": 5,
+    "activated_states_per_seed": [
+      458,
+      458,
+      458,
+      458,
+      458
+    ],
+    "activated_harmful_states_per_seed": [
+      89,
+      108,
+      81,
+      81,
+      104
+    ],
+    "activated_beneficial_states_per_seed": [
+      342,
+      321,
+      357,
+      348,
+      333
+    ],
+    "per_trajectory": {
+      "FV1_0805": {
+        "paired_seeds": 5,
+        "mean_delta_iters": -130.0,
+        "sample_sd_delta_iters": 12.747548783981962,
+        "seeds_improved": 5,
+        "min_delta_iters": -151,
+        "max_delta_iters": -117
+      },
+      "FV1_0806": {
+        "paired_seeds": 5,
+        "mean_delta_iters": -110.8,
+        "sample_sd_delta_iters": 15.07315494513342,
+        "seeds_improved": 5,
+        "min_delta_iters": -134,
+        "max_delta_iters": -92
+      },
+      "FV1_0807": {
+        "paired_seeds": 5,
+        "mean_delta_iters": -46.2,
+        "sample_sd_delta_iters": 10.848963084092414,
+        "seeds_improved": 5,
+        "min_delta_iters": -61,
+        "max_delta_iters": -35
+      },
+      "FV1_0808": {
+        "paired_seeds": 5,
+        "mean_delta_iters": 13.2,
+        "sample_sd_delta_iters": 10.232301793829187,
+        "seeds_improved": 1,
+        "min_delta_iters": -4,
+        "max_delta_iters": 23
+      },
+      "FV1_0835": {
+        "paired_seeds": 5,
+        "mean_delta_iters": -75.2,
+        "sample_sd_delta_iters": 8.526429498916883,
+        "seeds_improved": 5,
+        "min_delta_iters": -82,
+        "max_delta_iters": -64
+      },
+      "FV1_0836": {
+        "paired_seeds": 5,
+        "mean_delta_iters": -51.4,
+        "sample_sd_delta_iters": 7.197221686178632,
+        "seeds_improved": 5,
+        "min_delta_iters": -58,
+        "max_delta_iters": -40
+      },
+      "FV1_0837": {
+        "paired_seeds": 5,
+        "mean_delta_iters": -7.2,
+        "sample_sd_delta_iters": 13.79130160644745,
+        "seeds_improved": 4,
+        "min_delta_iters": -25,
+        "max_delta_iters": 12
+      },
+      "FV1_0838": {
+        "paired_seeds": 5,
+        "mean_delta_iters": -33.2,
+        "sample_sd_delta_iters": 19.485892332659542,
+        "seeds_improved": 5,
+        "min_delta_iters": -64,
+        "max_delta_iters": -10
+      },
+      "FV1_0859": {
+        "paired_seeds": 5,
+        "mean_delta_iters": -1565.8,
+        "sample_sd_delta_iters": 289.57244344032466,
+        "seeds_improved": 5,
+        "min_delta_iters": -1926,
+        "max_delta_iters": -1194
+      },
+      "FV1_0860": {
+        "paired_seeds": 5,
+        "mean_delta_iters": -340.6,
+        "sample_sd_delta_iters": 461.7551299119481,
+        "seeds_improved": 4,
+        "min_delta_iters": -684,
+        "max_delta_iters": 461
+      },
+      "FV1_0861": {
+        "paired_seeds": 5,
+        "mean_delta_iters": -694.8,
+        "sample_sd_delta_iters": 62.37948380677737,
+        "seeds_improved": 5,
+        "min_delta_iters": -760,
+        "max_delta_iters": -598
+      },
+      "FV1_0862": {
+        "paired_seeds": 5,
+        "mean_delta_iters": -292.4,
+        "sample_sd_delta_iters": 32.57759966602819,
+        "seeds_improved": 5,
+        "min_delta_iters": -344,
+        "max_delta_iters": -261
+      },
+      "FV1_0923": {
+        "paired_seeds": 5,
+        "mean_delta_iters": 0.0,
+        "sample_sd_delta_iters": 0.0,
+        "seeds_improved": 0,
+        "min_delta_iters": 0,
+        "max_delta_iters": 0
+      },
+      "FV1_0924": {
+        "paired_seeds": 5,
+        "mean_delta_iters": 0.0,
+        "sample_sd_delta_iters": 0.0,
+        "seeds_improved": 0,
+        "min_delta_iters": 0,
+        "max_delta_iters": 0
+      },
+      "FV1_0925": {
+        "paired_seeds": 5,
+        "mean_delta_iters": 0.0,
+        "sample_sd_delta_iters": 0.0,
+        "seeds_improved": 0,
+        "min_delta_iters": 0,
+        "max_delta_iters": 0
+      },
+      "FV1_0926": {
+        "paired_seeds": 5,
+        "mean_delta_iters": 0.0,
+        "sample_sd_delta_iters": 0.0,
+        "seeds_improved": 0,
+        "min_delta_iters": 0,
+        "max_delta_iters": 0
+      },
+      "FV1_0947": {
+        "paired_seeds": 5,
+        "mean_delta_iters": -60.4,
+        "sample_sd_delta_iters": 17.840964099509872,
+        "seeds_improved": 5,
+        "min_delta_iters": -91,
+        "max_delta_iters": -48
+      },
+      "FV1_0948": {
+        "paired_seeds": 5,
+        "mean_delta_iters": -59.2,
+        "sample_sd_delta_iters": 24.873680869545623,
+        "seeds_improved": 5,
+        "min_delta_iters": -96,
+        "max_delta_iters": -30
+      },
+      "FV1_0949": {
+        "paired_seeds": 5,
+        "mean_delta_iters": -44.6,
+        "sample_sd_delta_iters": 10.737783756436894,
+        "seeds_improved": 5,
+        "min_delta_iters": -59,
+        "max_delta_iters": -33
+      },
+      "FV1_0950": {
+        "paired_seeds": 5,
+        "mean_delta_iters": -146.6,
+        "sample_sd_delta_iters": 9.343446901438464,
+        "seeds_improved": 5,
+        "min_delta_iters": -155,
+        "max_delta_iters": -136
+      }
+    }
+  },
+  "neural_vs_best_classical_descriptive": [
+    {
+      "seed": 20261224,
+      "classical_reference": "classical_beta050",
+      "common_trajectories": 20,
+      "contrast": "neural minus classical; positive means more local iterations for the neural method",
+      "analysis_role": "secondary descriptive contrast; not a confirmatory superiority claim",
+      "neural_minus_classical_local_iters": 1890,
+      "trajectories_neural_better": 5,
+      "trajectories_neural_worse": 15,
+      "descriptive_bootstrap": {
+        "seed": 20261226,
+        "draws": 10000,
+        "trajectory_ci95": [
+          -3098.025,
+          5840.025
+        ],
+        "orientation_cluster_ci95": [
+          -3052.0,
+          7122.0
+        ]
+      },
+      "multiple_comparisons": "all five seeds are reported; no multiplicity adjustment is used to claim superiority when the unadjusted intervals cross zero",
+      "by_trajectory": [
+        {
+          "trajectory": "FV1_0805",
+          "neural_minus_classical_iters": 198
+        },
+        {
+          "trajectory": "FV1_0806",
+          "neural_minus_classical_iters": -135
+        },
+        {
+          "trajectory": "FV1_0807",
+          "neural_minus_classical_iters": 370
+        },
+        {
+          "trajectory": "FV1_0808",
+          "neural_minus_classical_iters": 129
+        },
+        {
+          "trajectory": "FV1_0835",
+          "neural_minus_classical_iters": 226
+        },
+        {
+          "trajectory": "FV1_0836",
+          "neural_minus_classical_iters": 118
+        },
+        {
+          "trajectory": "FV1_0837",
+          "neural_minus_classical_iters": 566
+        },
+        {
+          "trajectory": "FV1_0838",
+          "neural_minus_classical_iters": 141
+        },
+        {
+          "trajectory": "FV1_0859",
+          "neural_minus_classical_iters": -1007
+        },
+        {
+          "trajectory": "FV1_0860",
+          "neural_minus_classical_iters": -1590
+        },
+        {
+          "trajectory": "FV1_0861",
+          "neural_minus_classical_iters": 354
+        },
+        {
+          "trajectory": "FV1_0862",
+          "neural_minus_classical_iters": 166
+        },
+        {
+          "trajectory": "FV1_0923",
+          "neural_minus_classical_iters": 160
+        },
+        {
+          "trajectory": "FV1_0924",
+          "neural_minus_classical_iters": 464
+        },
+        {
+          "trajectory": "FV1_0925",
+          "neural_minus_classical_iters": 656
+        },
+        {
+          "trajectory": "FV1_0926",
+          "neural_minus_classical_iters": 256
+        },
+        {
+          "trajectory": "FV1_0947",
+          "neural_minus_classical_iters": 552
+        },
+        {
+          "trajectory": "FV1_0948",
+          "neural_minus_classical_iters": -98
+        },
+        {
+          "trajectory": "FV1_0949",
+          "neural_minus_classical_iters": 385
+        },
+        {
+          "trajectory": "FV1_0950",
+          "neural_minus_classical_iters": -21
+        }
+      ]
+    },
+    {
+      "seed": 20261225,
+      "classical_reference": "classical_beta050",
+      "common_trajectories": 20,
+      "contrast": "neural minus classical; positive means more local iterations for the neural method",
+      "analysis_role": "secondary descriptive contrast; not a confirmatory superiority claim",
+      "neural_minus_classical_local_iters": 2484,
+      "trajectories_neural_better": 5,
+      "trajectories_neural_worse": 15,
+      "descriptive_bootstrap": {
+        "seed": 20261226,
+        "draws": 10000,
+        "trajectory_ci95": [
+          -2107.1,
+          6057.025
+        ],
+        "orientation_cluster_ci95": [
+          -1260.0,
+          7128.0
+        ]
+      },
+      "multiple_comparisons": "all five seeds are reported; no multiplicity adjustment is used to claim superiority when the unadjusted intervals cross zero",
+      "by_trajectory": [
+        {
+          "trajectory": "FV1_0805",
+          "neural_minus_classical_iters": 205
+        },
+        {
+          "trajectory": "FV1_0806",
+          "neural_minus_classical_iters": -177
+        },
+        {
+          "trajectory": "FV1_0807",
+          "neural_minus_classical_iters": 357
+        },
+        {
+          "trajectory": "FV1_0808",
+          "neural_minus_classical_iters": 111
+        },
+        {
+          "trajectory": "FV1_0835",
+          "neural_minus_classical_iters": 227
+        },
+        {
+          "trajectory": "FV1_0836",
+          "neural_minus_classical_iters": 124
+        },
+        {
+          "trajectory": "FV1_0837",
+          "neural_minus_classical_iters": 587
+        },
+        {
+          "trajectory": "FV1_0838",
+          "neural_minus_classical_iters": 138
+        },
+        {
+          "trajectory": "FV1_0859",
+          "neural_minus_classical_iters": -1498
+        },
+        {
+          "trajectory": "FV1_0860",
+          "neural_minus_classical_iters": -523
+        },
+        {
+          "trajectory": "FV1_0861",
+          "neural_minus_classical_iters": 492
+        },
+        {
+          "trajectory": "FV1_0862",
+          "neural_minus_classical_iters": 177
+        },
+        {
+          "trajectory": "FV1_0923",
+          "neural_minus_classical_iters": 160
+        },
+        {
+          "trajectory": "FV1_0924",
+          "neural_minus_classical_iters": 464
+        },
+        {
+          "trajectory": "FV1_0925",
+          "neural_minus_classical_iters": 656
+        },
+        {
+          "trajectory": "FV1_0926",
+          "neural_minus_classical_iters": 256
+        },
+        {
+          "trajectory": "FV1_0947",
+          "neural_minus_classical_iters": 552
+        },
+        {
+          "trajectory": "FV1_0948",
+          "neural_minus_classical_iters": -164
+        },
+        {
+          "trajectory": "FV1_0949",
+          "neural_minus_classical_iters": 376
+        },
+        {
+          "trajectory": "FV1_0950",
+          "neural_minus_classical_iters": -36
+        }
+      ]
+    },
+    {
+      "seed": 20261226,
+      "classical_reference": "classical_beta050",
+      "common_trajectories": 20,
+      "contrast": "neural minus classical; positive means more local iterations for the neural method",
+      "analysis_role": "secondary descriptive contrast; not a confirmatory superiority claim",
+      "neural_minus_classical_local_iters": 1156,
+      "trajectories_neural_better": 5,
+      "trajectories_neural_worse": 15,
+      "descriptive_bootstrap": {
+        "seed": 20261226,
+        "draws": 10000,
+        "trajectory_ci95": [
+          -4661.175,
+          5671.124999999998
+        ],
+        "orientation_cluster_ci95": [
+          -3628.0,
+          6485.0
+        ]
+      },
+      "multiple_comparisons": "all five seeds are reported; no multiplicity adjustment is used to claim superiority when the unadjusted intervals cross zero",
+      "by_trajectory": [
+        {
+          "trajectory": "FV1_0805",
+          "neural_minus_classical_iters": 171
+        },
+        {
+          "trajectory": "FV1_0806",
+          "neural_minus_classical_iters": -151
+        },
+        {
+          "trajectory": "FV1_0807",
+          "neural_minus_classical_iters": 371
+        },
+        {
+          "trajectory": "FV1_0808",
+          "neural_minus_classical_iters": 133
+        },
+        {
+          "trajectory": "FV1_0835",
+          "neural_minus_classical_iters": 244
+        },
+        {
+          "trajectory": "FV1_0836",
+          "neural_minus_classical_iters": 119
+        },
+        {
+          "trajectory": "FV1_0837",
+          "neural_minus_classical_iters": 562
+        },
+        {
+          "trajectory": "FV1_0838",
+          "neural_minus_classical_iters": 105
+        },
+        {
+          "trajectory": "FV1_0859",
+          "neural_minus_classical_iters": -1739
+        },
+        {
+          "trajectory": "FV1_0860",
+          "neural_minus_classical_iters": -1462
+        },
+        {
+          "trajectory": "FV1_0861",
+          "neural_minus_classical_iters": 410
+        },
+        {
+          "trajectory": "FV1_0862",
+          "neural_minus_classical_iters": 136
+        },
+        {
+          "trajectory": "FV1_0923",
+          "neural_minus_classical_iters": 160
+        },
+        {
+          "trajectory": "FV1_0924",
+          "neural_minus_classical_iters": 464
+        },
+        {
+          "trajectory": "FV1_0925",
+          "neural_minus_classical_iters": 656
+        },
+        {
+          "trajectory": "FV1_0926",
+          "neural_minus_classical_iters": 256
+        },
+        {
+          "trajectory": "FV1_0947",
+          "neural_minus_classical_iters": 509
+        },
+        {
+          "trajectory": "FV1_0948",
+          "neural_minus_classical_iters": -129
+        },
+        {
+          "trajectory": "FV1_0949",
+          "neural_minus_classical_iters": 381
+        },
+        {
+          "trajectory": "FV1_0950",
+          "neural_minus_classical_iters": -40
+        }
+      ]
+    },
+    {
+      "seed": 20261227,
+      "classical_reference": "classical_beta050",
+      "common_trajectories": 20,
+      "contrast": "neural minus classical; positive means more local iterations for the neural method",
+      "analysis_role": "secondary descriptive contrast; not a confirmatory superiority claim",
+      "neural_minus_classical_local_iters": 1737,
+      "trajectories_neural_better": 5,
+      "trajectories_neural_worse": 15,
+      "descriptive_bootstrap": {
+        "seed": 20261226,
+        "draws": 10000,
+        "trajectory_ci95": [
+          -3078.2749999999996,
+          5624.0
+        ],
+        "orientation_cluster_ci95": [
+          -2582.0,
+          6729.0
+        ]
+      },
+      "multiple_comparisons": "all five seeds are reported; no multiplicity adjustment is used to claim superiority when the unadjusted intervals cross zero",
+      "by_trajectory": [
+        {
+          "trajectory": "FV1_0805",
+          "neural_minus_classical_iters": 194
+        },
+        {
+          "trajectory": "FV1_0806",
+          "neural_minus_classical_iters": -151
+        },
+        {
+          "trajectory": "FV1_0807",
+          "neural_minus_classical_iters": 356
+        },
+        {
+          "trajectory": "FV1_0808",
+          "neural_minus_classical_iters": 130
+        },
+        {
+          "trajectory": "FV1_0835",
+          "neural_minus_classical_iters": 227
+        },
+        {
+          "trajectory": "FV1_0836",
+          "neural_minus_classical_iters": 126
+        },
+        {
+          "trajectory": "FV1_0837",
+          "neural_minus_classical_iters": 550
+        },
+        {
+          "trajectory": "FV1_0838",
+          "neural_minus_classical_iters": 136
+        },
+        {
+          "trajectory": "FV1_0859",
+          "neural_minus_classical_iters": -1171
+        },
+        {
+          "trajectory": "FV1_0860",
+          "neural_minus_classical_iters": -1380
+        },
+        {
+          "trajectory": "FV1_0861",
+          "neural_minus_classical_iters": 330
+        },
+        {
+          "trajectory": "FV1_0862",
+          "neural_minus_classical_iters": 94
+        },
+        {
+          "trajectory": "FV1_0923",
+          "neural_minus_classical_iters": 160
+        },
+        {
+          "trajectory": "FV1_0924",
+          "neural_minus_classical_iters": 464
+        },
+        {
+          "trajectory": "FV1_0925",
+          "neural_minus_classical_iters": 656
+        },
+        {
+          "trajectory": "FV1_0926",
+          "neural_minus_classical_iters": 256
+        },
+        {
+          "trajectory": "FV1_0947",
+          "neural_minus_classical_iters": 545
+        },
+        {
+          "trajectory": "FV1_0948",
+          "neural_minus_classical_iters": -112
+        },
+        {
+          "trajectory": "FV1_0949",
+          "neural_minus_classical_iters": 366
+        },
+        {
+          "trajectory": "FV1_0950",
+          "neural_minus_classical_iters": -39
+        }
+      ]
+    },
+    {
+      "seed": 20261228,
+      "classical_reference": "classical_beta050",
+      "common_trajectories": 20,
+      "contrast": "neural minus classical; positive means more local iterations for the neural method",
+      "analysis_role": "secondary descriptive contrast; not a confirmatory superiority claim",
+      "neural_minus_classical_local_iters": 1307,
+      "trajectories_neural_better": 5,
+      "trajectories_neural_worse": 15,
+      "descriptive_bootstrap": {
+        "seed": 20261226,
+        "draws": 10000,
+        "trajectory_ci95": [
+          -4402.075,
+          5770.049999999999
+        ],
+        "orientation_cluster_ci95": [
+          -3406.0,
+          6625.0
+        ]
+      },
+      "multiple_comparisons": "all five seeds are reported; no multiplicity adjustment is used to claim superiority when the unadjusted intervals cross zero",
+      "by_trajectory": [
+        {
+          "trajectory": "FV1_0805",
+          "neural_minus_classical_iters": 192
+        },
+        {
+          "trajectory": "FV1_0806",
+          "neural_minus_classical_iters": -155
+        },
+        {
+          "trajectory": "FV1_0807",
+          "neural_minus_classical_iters": 345
+        },
+        {
+          "trajectory": "FV1_0808",
+          "neural_minus_classical_iters": 138
+        },
+        {
+          "trajectory": "FV1_0835",
+          "neural_minus_classical_iters": 240
+        },
+        {
+          "trajectory": "FV1_0836",
+          "neural_minus_classical_iters": 136
+        },
+        {
+          "trajectory": "FV1_0837",
+          "neural_minus_classical_iters": 574
+        },
+        {
+          "trajectory": "FV1_0838",
+          "neural_minus_classical_iters": 159
+        },
+        {
+          "trajectory": "FV1_0859",
+          "neural_minus_classical_iters": -1479
+        },
+        {
+          "trajectory": "FV1_0860",
+          "neural_minus_classical_iters": -1668
+        },
+        {
+          "trajectory": "FV1_0861",
+          "neural_minus_classical_iters": 390
+        },
+        {
+          "trajectory": "FV1_0862",
+          "neural_minus_classical_iters": 155
+        },
+        {
+          "trajectory": "FV1_0923",
+          "neural_minus_classical_iters": 160
+        },
+        {
+          "trajectory": "FV1_0924",
+          "neural_minus_classical_iters": 464
+        },
+        {
+          "trajectory": "FV1_0925",
+          "neural_minus_classical_iters": 656
+        },
+        {
+          "trajectory": "FV1_0926",
+          "neural_minus_classical_iters": 256
+        },
+        {
+          "trajectory": "FV1_0947",
+          "neural_minus_classical_iters": 540
+        },
+        {
+          "trajectory": "FV1_0948",
+          "neural_minus_classical_iters": -133
+        },
+        {
+          "trajectory": "FV1_0949",
+          "neural_minus_classical_iters": 359
+        },
+        {
+          "trajectory": "FV1_0950",
+          "neural_minus_classical_iters": -22
+        }
+      ]
+    }
+  ]
+}

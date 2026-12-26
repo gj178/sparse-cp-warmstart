@@ -1,0 +1,32 @@
+{
+  "version": "sparse_residual_smoke_v2",
+  "frozen_utc": "2026-12-26T11:36:19.248232+00:00",
+  "role": "technical parity smoke only; not inferential",
+  "study": "smoke_v2",
+  "n": 96,
+  "input_root": "experiments/boundary_method_2026/confirm_inputs/N96",
+  "trajectories": [
+    {
+      "trajectory_id": "FV1_0861",
+      "family": "C_symmetric",
+      "orientation_id": "OR060",
+      "input_sha256": "2ad1be70e8a652738d2a04e91fbd98630a9983f620d1226419f7cad3245d926a"
+    }
+  ],
+  "methods": {
+    "smoke_classic": {
+      "mode": "classic",
+      "beta": 0.5,
+      "rule": "fixed",
+      "short": "sc"
+    },
+    "smoke_hybrid_a1": {
+      "mode": "hybrid",
+      "beta": 0.5,
+      "rule": "fixed",
+      "scale": 1.0,
+      "cos_max": 0.99,
+      "short": "sh"
+    }
+  }
+}

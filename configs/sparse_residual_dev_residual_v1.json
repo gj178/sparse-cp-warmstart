@@ -1,0 +1,196 @@
+{
+  "version": "sparse_residual_dev_residual_v1",
+  "frozen_utc": "2026-12-26T11:49:51.688299+00:00",
+  "role": "development calibration of residual scale on old confirmatory cohort reused only for development",
+  "study": "dev_residual_v1",
+  "n": 96,
+  "input_root": "experiments/boundary_method_2026/confirm_inputs/N96",
+  "trajectories": [
+    {
+      "trajectory_id": "FV1_0805",
+      "family": "M_tension",
+      "orientation_id": "OR042",
+      "input_sha256": "f903d79d16816df33eb06bbdcd522950891b79ced6d4753e114839d6adaac31c"
+    },
+    {
+      "trajectory_id": "FV1_0806",
+      "family": "M_tension",
+      "orientation_id": "OR046",
+      "input_sha256": "65bd57843384a58829305572e141e8bbaf49cd70578b8e2ecf2c3e9cf37e817d"
+    },
+    {
+      "trajectory_id": "FV1_0807",
+      "family": "M_tension",
+      "orientation_id": "OR060",
+      "input_sha256": "fb1f3af3cea24738c77c33a973b1166b680e8026d064efcbc2d79a00b31102c7"
+    },
+    {
+      "trajectory_id": "FV1_0808",
+      "family": "M_tension",
+      "orientation_id": "OR063",
+      "input_sha256": "b7450d3e370b8514b851091481e5c1af7e3c0a4936fa1bcb93ae5eb33e4bd13c"
+    },
+    {
+      "trajectory_id": "FV1_0835",
+      "family": "M_compression",
+      "orientation_id": "OR042",
+      "input_sha256": "124f3c778076671f48717fb4a841fd98461be6a7a607c99c631b4e270d6067fe"
+    },
+    {
+      "trajectory_id": "FV1_0836",
+      "family": "M_compression",
+      "orientation_id": "OR046",
+      "input_sha256": "54a461e70db6dc28fec5ee1ed7b5e9ea550f061c4fddba0ab9fa21e20b970119"
+    },
+    {
+      "trajectory_id": "FV1_0837",
+      "family": "M_compression",
+      "orientation_id": "OR060",
+      "input_sha256": "d20ccf2391abddd30d0755cd30ea93d633050dda7edaddc16923029ca7d6b307"
+    },
+    {
+      "trajectory_id": "FV1_0838",
+      "family": "M_compression",
+      "orientation_id": "OR063",
+      "input_sha256": "550c6968df196f0cfd83011c22d375de3658f40e2407721bcc849d801c5036c7"
+    },
+    {
+      "trajectory_id": "FV1_0859",
+      "family": "C_symmetric",
+      "orientation_id": "OR042",
+      "input_sha256": "1259c3d95bea4718502f0c5a8b26ae1ed4d4fc39915a44f5af85bc7fee71df45"
+    },
+    {
+      "trajectory_id": "FV1_0860",
+      "family": "C_symmetric",
+      "orientation_id": "OR046",
+      "input_sha256": "d6287d3c4b6c8885b22a3fbf873aa21b1d804fcf7e779e8ff81517ee0f8afa0f"
+    },
+    {
+      "trajectory_id": "FV1_0861",
+      "family": "C_symmetric",
+      "orientation_id": "OR060",
+      "input_sha256": "2ad1be70e8a652738d2a04e91fbd98630a9983f620d1226419f7cad3245d926a"
+    },
+    {
+      "trajectory_id": "FV1_0862",
+      "family": "C_symmetric",
+      "orientation_id": "OR063",
+      "input_sha256": "b2b2f0635ef6a09cfe954721e37433afbc8f3298a0b9ab8cab212314dedbe971"
+    },
+    {
+      "trajectory_id": "FV1_0891",
+      "family": "B_variable",
+      "orientation_id": "OR042",
+      "input_sha256": "951bafd0a555b8568ac0679b346a1ac47cdc89f85f327886e5ae3a4a43fd8c8f"
+    },
+    {
+      "trajectory_id": "FV1_0892",
+      "family": "B_variable",
+      "orientation_id": "OR046",
+      "input_sha256": "79071344e58dc04a0d3dd44cb09e27fa75deea2e8c281cc7170b385811ed093f"
+    },
+    {
+      "trajectory_id": "FV1_0893",
+      "family": "B_variable",
+      "orientation_id": "OR060",
+      "input_sha256": "aa99174d0be3a8702957a61e7e089ea1a012bf74ef1502ba5d93265eb6a8e06b"
+    },
+    {
+      "trajectory_id": "FV1_0894",
+      "family": "B_variable",
+      "orientation_id": "OR063",
+      "input_sha256": "d859418132e1f4d7bdc97bead2a75501d2c53407b294681d1698b6b9d6ec3160"
+    },
+    {
+      "trajectory_id": "FV1_0923",
+      "family": "S_shear",
+      "orientation_id": "OR042",
+      "input_sha256": "999a748181f547eb774c302091282330ec243afa6b1d5bb361bf304a0672e0e8"
+    },
+    {
+      "trajectory_id": "FV1_0924",
+      "family": "S_shear",
+      "orientation_id": "OR046",
+      "input_sha256": "2a7789f07d1084aeddc791e9d442929035552dbea15b60391ac94bfea2b0ee36"
+    },
+    {
+      "trajectory_id": "FV1_0925",
+      "family": "S_shear",
+      "orientation_id": "OR060",
+      "input_sha256": "4a698be53986230c10663a22cd93f17ae65ee880368d62dbc5dd37c05d3095c0"
+    },
+    {
+      "trajectory_id": "FV1_0926",
+      "family": "S_shear",
+      "orientation_id": "OR063",
+      "input_sha256": "d98449a8124676be11d929f6360c79efeffe4e71600ec4fe9d61c6f18641b1fb"
+    },
+    {
+      "trajectory_id": "FV1_0947",
+      "family": "R_rate",
+      "orientation_id": "OR042",
+      "input_sha256": "e56a3e0dd90a72f50d41994b6aed68474191fed3927cf53072384b625af5484c"
+    },
+    {
+      "trajectory_id": "FV1_0948",
+      "family": "R_rate",
+      "orientation_id": "OR046",
+      "input_sha256": "b90d76b6a45e4b257181f6a3acb41e0e93e528db3a0e975025f4885caf87fe14"
+    },
+    {
+      "trajectory_id": "FV1_0949",
+      "family": "R_rate",
+      "orientation_id": "OR060",
+      "input_sha256": "ba4410d5bd9af929c6306889d266da8e614b7c0000bd0a80c3747daf80f15caa"
+    },
+    {
+      "trajectory_id": "FV1_0950",
+      "family": "R_rate",
+      "orientation_id": "OR063",
+      "input_sha256": "6bb51f237cd6f9d129e166f1649d6b156a6900348d36a8000d4082a5dda3146d"
+    }
+  ],
+  "methods": {
+    "res_step004_alpha025": {
+      "mode": "hybrid",
+      "beta": 0.5,
+      "rule": "step_size",
+      "step_scale": 0.004,
+      "scale": 0.25,
+      "cos_max": 0.99,
+      "max_norm": 60.0,
+      "short": "a025"
+    },
+    "res_step004_alpha050": {
+      "mode": "hybrid",
+      "beta": 0.5,
+      "rule": "step_size",
+      "step_scale": 0.004,
+      "scale": 0.5,
+      "cos_max": 0.99,
+      "max_norm": 60.0,
+      "short": "a050"
+    },
+    "res_step004_alpha075": {
+      "mode": "hybrid",
+      "beta": 0.5,
+      "rule": "step_size",
+      "step_scale": 0.004,
+      "scale": 0.75,
+      "cos_max": 0.99,
+      "max_norm": 60.0,
+      "short": "a075"
+    },
+    "res_step004_alpha100": {
+      "mode": "hybrid",
+      "beta": 0.5,
+      "rule": "step_size",
+      "step_scale": 0.004,
+      "scale": 1.0,
+      "cos_max": 0.99,
+      "max_norm": 60.0,
+      "short": "a100"
+    }
+  }
+}

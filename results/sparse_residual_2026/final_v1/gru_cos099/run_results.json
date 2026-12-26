@@ -1,0 +1,278 @@
+{
+  "config": "configs\\sparse_residual_final_v1.json",
+  "config_sha256": "eb414b5d3e90ba42931593f4f40c4006a434fec72870f4bbcaeb47eb50617973",
+  "method": {
+    "mode": "hybrid",
+    "predict_alpha": 1.0,
+    "short": "grg9",
+    "library": "experiments/online_consistent_v3/compiled_gated",
+    "assets": "experiments/online_consistent_v3/online_model",
+    "description": "original v3 seed 20261224; writes only at cosine<=0.99, full recurrence always computed"
+  },
+  "results": [
+    {
+      "trajectory_id": "FV1_0809",
+      "method": "gru_cos099",
+      "job": "sr_grg9_0809",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 23.566
+    },
+    {
+      "trajectory_id": "FV1_0839",
+      "method": "gru_cos099",
+      "job": "sr_grg9_0839",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 23.688
+    },
+    {
+      "trajectory_id": "FV1_0863",
+      "method": "gru_cos099",
+      "job": "sr_grg9_0863",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 20.522
+    },
+    {
+      "trajectory_id": "FV1_0895",
+      "method": "gru_cos099",
+      "job": "sr_grg9_0895",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 22.431
+    },
+    {
+      "trajectory_id": "FV1_0927",
+      "method": "gru_cos099",
+      "job": "sr_grg9_0927",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 22.791
+    },
+    {
+      "trajectory_id": "FV1_0951",
+      "method": "gru_cos099",
+      "job": "sr_grg9_0951",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 23.669
+    },
+    {
+      "trajectory_id": "FV1_0810",
+      "method": "gru_cos099",
+      "job": "sr_grg9_0810",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 23.765
+    },
+    {
+      "trajectory_id": "FV1_0840",
+      "method": "gru_cos099",
+      "job": "sr_grg9_0840",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 23.833
+    },
+    {
+      "trajectory_id": "FV1_0864",
+      "method": "gru_cos099",
+      "job": "sr_grg9_0864",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 19.451
+    },
+    {
+      "trajectory_id": "FV1_0896",
+      "method": "gru_cos099",
+      "job": "sr_grg9_0896",
+      "returncode": 1,
+      "completed": false,
+      "expected_states": 768,
+      "logged_states": 0,
+      "ok": false,
+      "wall_s": 21.729
+    },
+    {
+      "trajectory_id": "FV1_0928",
+      "method": "gru_cos099",
+      "job": "sr_grg9_0928",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 19.976
+    },
+    {
+      "trajectory_id": "FV1_0952",
+      "method": "gru_cos099",
+      "job": "sr_grg9_0952",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 20.927
+    },
+    {
+      "trajectory_id": "FV1_0811",
+      "method": "gru_cos099",
+      "job": "sr_grg9_0811",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 20.29
+    },
+    {
+      "trajectory_id": "FV1_0841",
+      "method": "gru_cos099",
+      "job": "sr_grg9_0841",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 20.382
+    },
+    {
+      "trajectory_id": "FV1_0865",
+      "method": "gru_cos099",
+      "job": "sr_grg9_0865",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 20.795
+    },
+    {
+      "trajectory_id": "FV1_0897",
+      "method": "gru_cos099",
+      "job": "sr_grg9_0897",
+      "returncode": 1,
+      "completed": false,
+      "expected_states": 768,
+      "logged_states": 0,
+      "ok": false,
+      "wall_s": 24.765
+    },
+    {
+      "trajectory_id": "FV1_0929",
+      "method": "gru_cos099",
+      "job": "sr_grg9_0929",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 19.291
+    },
+    {
+      "trajectory_id": "FV1_0953",
+      "method": "gru_cos099",
+      "job": "sr_grg9_0953",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 19.459
+    },
+    {
+      "trajectory_id": "FV1_0812",
+      "method": "gru_cos099",
+      "job": "sr_grg9_0812",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 20.002
+    },
+    {
+      "trajectory_id": "FV1_0842",
+      "method": "gru_cos099",
+      "job": "sr_grg9_0842",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 19.459
+    },
+    {
+      "trajectory_id": "FV1_0866",
+      "method": "gru_cos099",
+      "job": "sr_grg9_0866",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 19.66
+    },
+    {
+      "trajectory_id": "FV1_0898",
+      "method": "gru_cos099",
+      "job": "sr_grg9_0898",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 20.055
+    },
+    {
+      "trajectory_id": "FV1_0930",
+      "method": "gru_cos099",
+      "job": "sr_grg9_0930",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 19.794
+    },
+    {
+      "trajectory_id": "FV1_0954",
+      "method": "gru_cos099",
+      "job": "sr_grg9_0954",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 18.131
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "version": "independent_online_v3_calibration_v1",
+  "frozen_before_runs": true,
+  "selection_rule": "first four calibration-split trajectories of each family in frozen manifest order; one shared set of four unseen orientations OR005/OR020/OR039/OR040; OR008 development data never included",
+  "model": "models/online_consistent_v3/cubic_seed20261224/gru64.pt",
+  "model_sha256": "40fd704ac535947d24389bac6f9d3e5808541f81c1d8283bad29f851cb46f079",
+  "modes": [
+    "record",
+    "hybrid alpha=1 unconditional single model"
+  ],
+  "trajectories": [
+    {
+      "trajectory_id": "FV1_0801",
+      "family": "M_tension",
+      "orientation_id": "OR005"
+    },
+    {
+      "trajectory_id": "FV1_0802",
+      "family": "M_tension",
+      "orientation_id": "OR020"
+    },
+    {
+      "trajectory_id": "FV1_0803",
+      "family": "M_tension",
+      "orientation_id": "OR039"
+    },
+    {
+      "trajectory_id": "FV1_0804",
+      "family": "M_tension",
+      "orientation_id": "OR040"
+    },
+    {
+      "trajectory_id": "FV1_0831",
+      "family": "M_compression",
+      "orientation_id": "OR005"
+    },
+    {
+      "trajectory_id": "FV1_0832",
+      "family": "M_compression",
+      "orientation_id": "OR020"
+    },
+    {
+      "trajectory_id": "FV1_0833",
+      "family": "M_compression",
+      "orientation_id": "OR039"
+    },
+    {
+      "trajectory_id": "FV1_0834",
+      "family": "M_compression",
+      "orientation_id": "OR040"
+    },
+    {
+      "trajectory_id": "FV1_0855",
+      "family": "C_symmetric",
+      "orientation_id": "OR005"
+    },
+    {
+      "trajectory_id": "FV1_0856",
+      "family": "C_symmetric",
+      "orientation_id": "OR020"
+    },
+    {
+      "trajectory_id": "FV1_0857",
+      "family": "C_symmetric",
+      "orientation_id": "OR039"
+    },
+    {
+      "trajectory_id": "FV1_0858",
+      "family": "C_symmetric",
+      "orientation_id": "OR040"
+    },
+    {
+      "trajectory_id": "FV1_0887",
+      "family": "B_variable",
+      "orientation_id": "OR005"
+    },
+    {
+      "trajectory_id": "FV1_0888",
+      "family": "B_variable",
+      "orientation_id": "OR020"
+    },
+    {
+      "trajectory_id": "FV1_0889",
+      "family": "B_variable",
+      "orientation_id": "OR039"
+    },
+    {
+      "trajectory_id": "FV1_0890",
+      "family": "B_variable",
+      "orientation_id": "OR040"
+    },
+    {
+      "trajectory_id": "FV1_0919",
+      "family": "S_shear",
+      "orientation_id": "OR005"
+    },
+    {
+      "trajectory_id": "FV1_0920",
+      "family": "S_shear",
+      "orientation_id": "OR020"
+    },
+    {
+      "trajectory_id": "FV1_0921",
+      "family": "S_shear",
+      "orientation_id": "OR039"
+    },
+    {
+      "trajectory_id": "FV1_0922",
+      "family": "S_shear",
+      "orientation_id": "OR040"
+    },
+    {
+      "trajectory_id": "FV1_0943",
+      "family": "R_rate",
+      "orientation_id": "OR005"
+    },
+    {
+      "trajectory_id": "FV1_0944",
+      "family": "R_rate",
+      "orientation_id": "OR020"
+    },
+    {
+      "trajectory_id": "FV1_0945",
+      "family": "R_rate",
+      "orientation_id": "OR039"
+    },
+    {
+      "trajectory_id": "FV1_0946",
+      "family": "R_rate",
+      "orientation_id": "OR040"
+    }
+  ]
+}

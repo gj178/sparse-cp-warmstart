@@ -1,0 +1,276 @@
+{
+  "config": "configs\\sparse_residual_dev_base_v1.json",
+  "config_sha256": "82251eb5e94b41f2dc91f793c94e39c94a822c5d80b91a8b619e8f0be2b9102f",
+  "method": {
+    "mode": "classic",
+    "beta": 0.5,
+    "rule": "cos_power",
+    "short": "cpow"
+  },
+  "results": [
+    {
+      "trajectory_id": "FV1_0805",
+      "method": "classic_cos_power050",
+      "job": "sr_cpow_0805",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 23.3
+    },
+    {
+      "trajectory_id": "FV1_0806",
+      "method": "classic_cos_power050",
+      "job": "sr_cpow_0806",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 23.688
+    },
+    {
+      "trajectory_id": "FV1_0807",
+      "method": "classic_cos_power050",
+      "job": "sr_cpow_0807",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 23.879
+    },
+    {
+      "trajectory_id": "FV1_0808",
+      "method": "classic_cos_power050",
+      "job": "sr_cpow_0808",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 24.106
+    },
+    {
+      "trajectory_id": "FV1_0835",
+      "method": "classic_cos_power050",
+      "job": "sr_cpow_0835",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 23.57
+    },
+    {
+      "trajectory_id": "FV1_0836",
+      "method": "classic_cos_power050",
+      "job": "sr_cpow_0836",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 20.975
+    },
+    {
+      "trajectory_id": "FV1_0837",
+      "method": "classic_cos_power050",
+      "job": "sr_cpow_0837",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 24.168
+    },
+    {
+      "trajectory_id": "FV1_0838",
+      "method": "classic_cos_power050",
+      "job": "sr_cpow_0838",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 23.171
+    },
+    {
+      "trajectory_id": "FV1_0859",
+      "method": "classic_cos_power050",
+      "job": "sr_cpow_0859",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 20.074
+    },
+    {
+      "trajectory_id": "FV1_0860",
+      "method": "classic_cos_power050",
+      "job": "sr_cpow_0860",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 22.133
+    },
+    {
+      "trajectory_id": "FV1_0861",
+      "method": "classic_cos_power050",
+      "job": "sr_cpow_0861",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 21.578
+    },
+    {
+      "trajectory_id": "FV1_0862",
+      "method": "classic_cos_power050",
+      "job": "sr_cpow_0862",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 23.243
+    },
+    {
+      "trajectory_id": "FV1_0891",
+      "method": "classic_cos_power050",
+      "job": "sr_cpow_0891",
+      "returncode": 1,
+      "completed": false,
+      "expected_states": 768,
+      "logged_states": 0,
+      "ok": false,
+      "wall_s": 25.043
+    },
+    {
+      "trajectory_id": "FV1_0892",
+      "method": "classic_cos_power050",
+      "job": "sr_cpow_0892",
+      "returncode": 1,
+      "completed": false,
+      "expected_states": 768,
+      "logged_states": 384,
+      "ok": false,
+      "wall_s": 25.214
+    },
+    {
+      "trajectory_id": "FV1_0893",
+      "method": "classic_cos_power050",
+      "job": "sr_cpow_0893",
+      "returncode": 1,
+      "completed": false,
+      "expected_states": 768,
+      "logged_states": 560,
+      "ok": false,
+      "wall_s": 26.97
+    },
+    {
+      "trajectory_id": "FV1_0894",
+      "method": "classic_cos_power050",
+      "job": "sr_cpow_0894",
+      "returncode": 1,
+      "completed": false,
+      "expected_states": 768,
+      "logged_states": 0,
+      "ok": false,
+      "wall_s": 24.958
+    },
+    {
+      "trajectory_id": "FV1_0923",
+      "method": "classic_cos_power050",
+      "job": "sr_cpow_0923",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 18.125
+    },
+    {
+      "trajectory_id": "FV1_0924",
+      "method": "classic_cos_power050",
+      "job": "sr_cpow_0924",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 19.048
+    },
+    {
+      "trajectory_id": "FV1_0925",
+      "method": "classic_cos_power050",
+      "job": "sr_cpow_0925",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 19.391
+    },
+    {
+      "trajectory_id": "FV1_0926",
+      "method": "classic_cos_power050",
+      "job": "sr_cpow_0926",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 19.649
+    },
+    {
+      "trajectory_id": "FV1_0947",
+      "method": "classic_cos_power050",
+      "job": "sr_cpow_0947",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 20.394
+    },
+    {
+      "trajectory_id": "FV1_0948",
+      "method": "classic_cos_power050",
+      "job": "sr_cpow_0948",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 20.507
+    },
+    {
+      "trajectory_id": "FV1_0949",
+      "method": "classic_cos_power050",
+      "job": "sr_cpow_0949",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 20.176
+    },
+    {
+      "trajectory_id": "FV1_0950",
+      "method": "classic_cos_power050",
+      "job": "sr_cpow_0950",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 20.213
+    }
+  ]
+}

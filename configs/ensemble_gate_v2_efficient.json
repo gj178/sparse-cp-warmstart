@@ -1,0 +1,68 @@
+{
+  "version": "ensemble_gate_v2_efficient_3model",
+  "status": "provisional_for_shadow_abaqus_only",
+  "seeds": [
+    20261224,
+    20261226,
+    20261228
+  ],
+  "models": [
+    "adjustment_v2_corrected/gru64_residual.pt",
+    "ensemble_v2/seed_20261226/gru64_residual.pt",
+    "ensemble_v2/seed_20261228/gru64_residual.pt"
+  ],
+  "normalizer": "results/adjustment_v2_corrected/train_only_residual_normalizer.json",
+  "q": 1.9018354740120136,
+  "tolerance_MPa": 4.0,
+  "calibration_eval": {
+    "n": 107168,
+    "rmse": 3.3251024216015694,
+    "mae": 1.1120837853551366,
+    "mises_rmse": 6.357155149707474,
+    "p95_abs_component": 3.901649856567384,
+    "p99_abs_component": 13.885544052124168,
+    "max_abs_component": 128.64920806884766,
+    "mean_ensemble_max_std": 1.6954091787338257,
+    "spearman_uncertainty_error": 0.7817967840132981,
+    "benefit_over_persistence_fraction": 0.5188022544042998,
+    "threshold_MPa": 4,
+    "accepted_fraction": 0.8073772021498955,
+    "accepted_model_rmse": 0.9816455694356886,
+    "accepted_p95_abs": 1.5559911727905273,
+    "accepted_violation_rate": 0.024536261196186075,
+    "accepted_benefit_fraction": 0.5177578734469807
+  },
+  "validation_secondary": {
+    "n": 214368,
+    "rmse": 3.4929670998121893,
+    "mae": 1.1459890787058826,
+    "mises_rmse": 7.097021903438334,
+    "p95_abs_component": 4.084825706481931,
+    "p99_abs_component": 14.596860337257318,
+    "max_abs_component": 206.9828395843506,
+    "mean_ensemble_max_std": 1.8462492227554321,
+    "spearman_uncertainty_error": 0.7784729959825801,
+    "benefit_over_persistence_fraction": 0.5382426481564413,
+    "threshold_MPa": 4,
+    "accepted_fraction": 0.7776393864755934,
+    "accepted_model_rmse": 0.8924366053856425,
+    "accepted_p95_abs": 1.5660892128944397,
+    "accepted_violation_rate": 0.022777307874577837,
+    "accepted_benefit_fraction": 0.5352097467921608
+  },
+  "cpu_proxy_us": 264.8106,
+  "measured_3model_pytorch_cpu_proxy_us": 302.163579990156,
+  "reference_accuracy_5model": {
+    "rmse": 3.445544943211864,
+    "mae": 1.0760548804626686,
+    "mises_rmse": 7.086845875715834,
+    "cpu_proxy_us": 479.31443999987096
+  },
+  "reason": "near-five-model accuracy with about 37% lower PyTorch CPU proxy cost",
+  "constraints": [
+    "shadow mode first",
+    "match online UMAT features before production",
+    "exact fallback required",
+    "formal tests remain sealed"
+  ]
+}

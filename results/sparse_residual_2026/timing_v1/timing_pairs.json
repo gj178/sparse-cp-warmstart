@@ -1,0 +1,401 @@
+[
+  {
+    "trajectory_id": "FV1_0809",
+    "order": [
+      "classical_step004",
+      "sparse_gate090_alpha075"
+    ],
+    "classical_step004": {
+      "returncode": 0,
+      "completed": true,
+      "wall_s": 14.34456150000915,
+      "abaqus_cpu_s": 1.9
+    },
+    "sparse_gate090_alpha075": {
+      "returncode": 0,
+      "completed": true,
+      "wall_s": 14.398377100005746,
+      "abaqus_cpu_s": 2.0
+    }
+  },
+  {
+    "trajectory_id": "FV1_0839",
+    "order": [
+      "sparse_gate090_alpha075",
+      "classical_step004"
+    ],
+    "sparse_gate090_alpha075": {
+      "returncode": 0,
+      "completed": true,
+      "wall_s": 14.608585499925539,
+      "abaqus_cpu_s": 2.1
+    },
+    "classical_step004": {
+      "returncode": 0,
+      "completed": true,
+      "wall_s": 14.353965800022706,
+      "abaqus_cpu_s": 2.0
+    }
+  },
+  {
+    "trajectory_id": "FV1_0863",
+    "order": [
+      "classical_step004",
+      "sparse_gate090_alpha075"
+    ],
+    "classical_step004": {
+      "returncode": 0,
+      "completed": true,
+      "wall_s": 14.325474200071767,
+      "abaqus_cpu_s": 2.0
+    },
+    "sparse_gate090_alpha075": {
+      "returncode": 0,
+      "completed": true,
+      "wall_s": 14.206644599791616,
+      "abaqus_cpu_s": 1.9
+    }
+  },
+  {
+    "trajectory_id": "FV1_0927",
+    "order": [
+      "sparse_gate090_alpha075",
+      "classical_step004"
+    ],
+    "sparse_gate090_alpha075": {
+      "returncode": 0,
+      "completed": true,
+      "wall_s": 14.2375316999387,
+      "abaqus_cpu_s": 1.9
+    },
+    "classical_step004": {
+      "returncode": 0,
+      "completed": true,
+      "wall_s": 14.286089400062338,
+      "abaqus_cpu_s": 1.8
+    }
+  },
+  {
+    "trajectory_id": "FV1_0951",
+    "order": [
+      "classical_step004",
+      "sparse_gate090_alpha075"
+    ],
+    "classical_step004": {
+      "returncode": 0,
+      "completed": true,
+      "wall_s": 14.386685600038618,
+      "abaqus_cpu_s": 2.0
+    },
+    "sparse_gate090_alpha075": {
+      "returncode": 0,
+      "completed": true,
+      "wall_s": 14.257525000022724,
+      "abaqus_cpu_s": 1.9
+    }
+  },
+  {
+    "trajectory_id": "FV1_0810",
+    "order": [
+      "sparse_gate090_alpha075",
+      "classical_step004"
+    ],
+    "sparse_gate090_alpha075": {
+      "returncode": 0,
+      "completed": true,
+      "wall_s": 14.237613700097427,
+      "abaqus_cpu_s": 1.9
+    },
+    "classical_step004": {
+      "returncode": 0,
+      "completed": true,
+      "wall_s": 14.474963800050318,
+      "abaqus_cpu_s": 2.0
+    }
+  },
+  {
+    "trajectory_id": "FV1_0840",
+    "order": [
+      "classical_step004",
+      "sparse_gate090_alpha075"
+    ],
+    "classical_step004": {
+      "returncode": 0,
+      "completed": true,
+      "wall_s": 14.297521099913865,
+      "abaqus_cpu_s": 2.0
+    },
+    "sparse_gate090_alpha075": {
+      "returncode": 0,
+      "completed": true,
+      "wall_s": 14.40425379993394,
+      "abaqus_cpu_s": 1.8
+    }
+  },
+  {
+    "trajectory_id": "FV1_0864",
+    "order": [
+      "sparse_gate090_alpha075",
+      "classical_step004"
+    ],
+    "sparse_gate090_alpha075": {
+      "returncode": 0,
+      "completed": true,
+      "wall_s": 14.20760320010595,
+      "abaqus_cpu_s": 1.9
+    },
+    "classical_step004": {
+      "returncode": 0,
+      "completed": true,
+      "wall_s": 14.245663600042462,
+      "abaqus_cpu_s": 2.2
+    }
+  },
+  {
+    "trajectory_id": "FV1_0928",
+    "order": [
+      "classical_step004",
+      "sparse_gate090_alpha075"
+    ],
+    "classical_step004": {
+      "returncode": 0,
+      "completed": true,
+      "wall_s": 14.387886999873444,
+      "abaqus_cpu_s": 1.8
+    },
+    "sparse_gate090_alpha075": {
+      "returncode": 0,
+      "completed": true,
+      "wall_s": 14.293572899885476,
+      "abaqus_cpu_s": 1.9
+    }
+  },
+  {
+    "trajectory_id": "FV1_0952",
+    "order": [
+      "sparse_gate090_alpha075",
+      "classical_step004"
+    ],
+    "sparse_gate090_alpha075": {
+      "returncode": 0,
+      "completed": true,
+      "wall_s": 14.243351399898529,
+      "abaqus_cpu_s": 2.0
+    },
+    "classical_step004": {
+      "returncode": 0,
+      "completed": true,
+      "wall_s": 14.314775000093505,
+      "abaqus_cpu_s": 1.9
+    }
+  },
+  {
+    "trajectory_id": "FV1_0811",
+    "order": [
+      "classical_step004",
+      "sparse_gate090_alpha075"
+    ],
+    "classical_step004": {
+      "returncode": 0,
+      "completed": true,
+      "wall_s": 14.342853900045156,
+      "abaqus_cpu_s": 1.9
+    },
+    "sparse_gate090_alpha075": {
+      "returncode": 0,
+      "completed": true,
+      "wall_s": 14.306394500192255,
+      "abaqus_cpu_s": 1.9
+    }
+  },
+  {
+    "trajectory_id": "FV1_0841",
+    "order": [
+      "sparse_gate090_alpha075",
+      "classical_step004"
+    ],
+    "sparse_gate090_alpha075": {
+      "returncode": 0,
+      "completed": true,
+      "wall_s": 14.246706099947914,
+      "abaqus_cpu_s": 2.0
+    },
+    "classical_step004": {
+      "returncode": 0,
+      "completed": true,
+      "wall_s": 14.316202299902216,
+      "abaqus_cpu_s": 1.8
+    }
+  },
+  {
+    "trajectory_id": "FV1_0865",
+    "order": [
+      "classical_step004",
+      "sparse_gate090_alpha075"
+    ],
+    "classical_step004": {
+      "returncode": 0,
+      "completed": true,
+      "wall_s": 14.29605030012317,
+      "abaqus_cpu_s": 2.0
+    },
+    "sparse_gate090_alpha075": {
+      "returncode": 0,
+      "completed": true,
+      "wall_s": 14.501935900188982,
+      "abaqus_cpu_s": 1.9
+    }
+  },
+  {
+    "trajectory_id": "FV1_0929",
+    "order": [
+      "sparse_gate090_alpha075",
+      "classical_step004"
+    ],
+    "sparse_gate090_alpha075": {
+      "returncode": 0,
+      "completed": true,
+      "wall_s": 14.277956299949437,
+      "abaqus_cpu_s": 1.9
+    },
+    "classical_step004": {
+      "returncode": 0,
+      "completed": true,
+      "wall_s": 14.246544300112873,
+      "abaqus_cpu_s": 2.0
+    }
+  },
+  {
+    "trajectory_id": "FV1_0953",
+    "order": [
+      "classical_step004",
+      "sparse_gate090_alpha075"
+    ],
+    "classical_step004": {
+      "returncode": 0,
+      "completed": true,
+      "wall_s": 14.355259999865666,
+      "abaqus_cpu_s": 2.0
+    },
+    "sparse_gate090_alpha075": {
+      "returncode": 0,
+      "completed": true,
+      "wall_s": 14.182574100093916,
+      "abaqus_cpu_s": 1.8
+    }
+  },
+  {
+    "trajectory_id": "FV1_0812",
+    "order": [
+      "sparse_gate090_alpha075",
+      "classical_step004"
+    ],
+    "sparse_gate090_alpha075": {
+      "returncode": 0,
+      "completed": true,
+      "wall_s": 14.26862800004892,
+      "abaqus_cpu_s": 1.8
+    },
+    "classical_step004": {
+      "returncode": 0,
+      "completed": true,
+      "wall_s": 14.187725499970838,
+      "abaqus_cpu_s": 2.0
+    }
+  },
+  {
+    "trajectory_id": "FV1_0842",
+    "order": [
+      "classical_step004",
+      "sparse_gate090_alpha075"
+    ],
+    "classical_step004": {
+      "returncode": 0,
+      "completed": true,
+      "wall_s": 14.338538700016215,
+      "abaqus_cpu_s": 1.9
+    },
+    "sparse_gate090_alpha075": {
+      "returncode": 0,
+      "completed": true,
+      "wall_s": 14.221659999806434,
+      "abaqus_cpu_s": 1.9
+    }
+  },
+  {
+    "trajectory_id": "FV1_0866",
+    "order": [
+      "sparse_gate090_alpha075",
+      "classical_step004"
+    ],
+    "sparse_gate090_alpha075": {
+      "returncode": 0,
+      "completed": true,
+      "wall_s": 14.351298099849373,
+      "abaqus_cpu_s": 2.0
+    },
+    "classical_step004": {
+      "returncode": 0,
+      "completed": true,
+      "wall_s": 14.207785499980673,
+      "abaqus_cpu_s": 2.0
+    }
+  },
+  {
+    "trajectory_id": "FV1_0898",
+    "order": [
+      "classical_step004",
+      "sparse_gate090_alpha075"
+    ],
+    "classical_step004": {
+      "returncode": 0,
+      "completed": true,
+      "wall_s": 14.303530599921942,
+      "abaqus_cpu_s": 2.0
+    },
+    "sparse_gate090_alpha075": {
+      "returncode": 0,
+      "completed": true,
+      "wall_s": 14.238947599893436,
+      "abaqus_cpu_s": 2.1
+    }
+  },
+  {
+    "trajectory_id": "FV1_0930",
+    "order": [
+      "sparse_gate090_alpha075",
+      "classical_step004"
+    ],
+    "sparse_gate090_alpha075": {
+      "returncode": 0,
+      "completed": true,
+      "wall_s": 14.19718199991621,
+      "abaqus_cpu_s": 1.9
+    },
+    "classical_step004": {
+      "returncode": 0,
+      "completed": true,
+      "wall_s": 14.307371000060812,
+      "abaqus_cpu_s": 1.8
+    }
+  },
+  {
+    "trajectory_id": "FV1_0954",
+    "order": [
+      "classical_step004",
+      "sparse_gate090_alpha075"
+    ],
+    "classical_step004": {
+      "returncode": 0,
+      "completed": true,
+      "wall_s": 14.408655599923804,
+      "abaqus_cpu_s": 1.9
+    },
+    "sparse_gate090_alpha075": {
+      "returncode": 0,
+      "completed": true,
+      "wall_s": 14.162361699854955,
+      "abaqus_cpu_s": 1.8
+    }
+  }
+]

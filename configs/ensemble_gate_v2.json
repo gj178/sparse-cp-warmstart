@@ -1,0 +1,75 @@
+{
+  "version": "ensemble_gate_v2",
+  "status": "provisional_for_shadow_abaqus_only",
+  "seeds": [
+    20261224,
+    20261225,
+    20261226,
+    20261227,
+    20261228
+  ],
+  "models": [
+    "models/adjustment_v2_corrected/gru64_residual.pt",
+    "models/ensemble_v2/seed_20261225/gru64_residual.pt",
+    "models/ensemble_v2/seed_20261226/gru64_residual.pt",
+    "models/ensemble_v2/seed_20261227/gru64_residual.pt",
+    "models/ensemble_v2/seed_20261228/gru64_residual.pt"
+  ],
+  "normalizer": "results/adjustment_v2_corrected/train_only_residual_normalizer.json",
+  "input_order": [
+    "prev_committed_stress_crystal_norm6",
+    "current_log_strain_engineering_crystal_norm6",
+    "delta_log_strain_engineering_crystal_norm6",
+    "prev_committed_SDV_norm12"
+  ],
+  "output": "crystal_frame_stress_increment_norm6",
+  "ensemble_aggregate": "mean",
+  "uncertainty": "std_over_5_models_then_max_over_6_components",
+  "conformal_alpha": 0.1,
+  "conformal_q": 1.6275715660173689,
+  "conformal_score": "max_abs_component_error/(max_component_ensemble_std+1e-6)",
+  "decision": "accept if q*max_component_ensemble_std <= tolerance; otherwise exact fallback to committed stress",
+  "provisional_tolerance_MPa": 4.0,
+  "calibration_eval_at_tolerance": {
+    "n": 107168,
+    "rmse": 3.2068845647675728,
+    "mae": 1.0109401959444497,
+    "mises_rmse": 6.1178683857450435,
+    "p95_abs_component": 3.634897916018966,
+    "p99_abs_component": 13.397453441619913,
+    "max_abs_component": 132.38601684570312,
+    "mean_ensemble_max_std": 1.7653757333755493,
+    "spearman_uncertainty_error": 0.7851796638107714,
+    "benefit_over_persistence_fraction": 0.5834110928635413,
+    "threshold_MPa": 4,
+    "accepted_fraction": 0.8385618841445207,
+    "accepted_model_rmse": 0.920348865824481,
+    "accepted_p95_abs": 1.43336431980133,
+    "accepted_violation_rate": 0.023334483180700367,
+    "accepted_benefit_fraction": 0.5806803387227792
+  },
+  "validation_secondary_at_tolerance": {
+    "n": 214368,
+    "rmse": 3.445544943211864,
+    "mae": 1.0760548804626686,
+    "mises_rmse": 7.086845875715834,
+    "p95_abs_component": 3.875505161285388,
+    "p99_abs_component": 14.15323811531065,
+    "max_abs_component": 207.8863468170166,
+    "mean_ensemble_max_std": 1.8996312618255615,
+    "spearman_uncertainty_error": 0.8067956678026508,
+    "benefit_over_persistence_fraction": 0.5851619644723093,
+    "threshold_MPa": 4,
+    "accepted_fraction": 0.8091552843708016,
+    "accepted_model_rmse": 0.8992406914100525,
+    "accepted_p95_abs": 1.5005339860916136,
+    "accepted_violation_rate": 0.02341790760822567,
+    "accepted_benefit_fraction": 0.5808874822001995
+  },
+  "required_before_production": [
+    "online features matched to training inputs",
+    "actual local Newton iteration savings measured in Abaqus shadow mode",
+    "exact fallback tested on rejected and nonfinite cases",
+    "formal sealed tests evaluated once after freeze"
+  ]
+}

@@ -1,0 +1,888 @@
+{
+  "pilot_version": "v0",
+  "n_trajectories": 27,
+  "cases": [
+    {
+      "index": 1,
+      "id": "p01_M_tension_O000",
+      "job": "p01_M_tension_O000",
+      "family": "M_tension",
+      "orientation": "O000",
+      "euler_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "duration_s": 1.0,
+      "path": {
+        "type": "uniaxial",
+        "fraction": [
+          0.0,
+          1.0
+        ],
+        "ux_right": [
+          0.0,
+          0.1
+        ]
+      },
+      "input": "D:\\lunwen\\abaqus\\pilot_runs\\p01_M_tension_O000\\p01_M_tension_O000.inp",
+      "workdir": "D:\\lunwen\\abaqus\\pilot_runs\\p01_M_tension_O000",
+      "control": "traction-free uniaxial with axial displacement"
+    },
+    {
+      "index": 2,
+      "id": "p02_M_tension_O045",
+      "job": "p02_M_tension_O045",
+      "family": "M_tension",
+      "orientation": "O045",
+      "euler_deg": [
+        0.0,
+        45.0,
+        0.0
+      ],
+      "duration_s": 1.0,
+      "path": {
+        "type": "uniaxial",
+        "fraction": [
+          0.0,
+          1.0
+        ],
+        "ux_right": [
+          0.0,
+          0.1
+        ]
+      },
+      "input": "D:\\lunwen\\abaqus\\pilot_runs\\p02_M_tension_O045\\p02_M_tension_O045.inp",
+      "workdir": "D:\\lunwen\\abaqus\\pilot_runs\\p02_M_tension_O045",
+      "control": "traction-free uniaxial with axial displacement"
+    },
+    {
+      "index": 3,
+      "id": "p03_M_tension_O111",
+      "job": "p03_M_tension_O111",
+      "family": "M_tension",
+      "orientation": "O111",
+      "euler_deg": [
+        0.0,
+        54.7356,
+        45.0
+      ],
+      "duration_s": 1.0,
+      "path": {
+        "type": "uniaxial",
+        "fraction": [
+          0.0,
+          1.0
+        ],
+        "ux_right": [
+          0.0,
+          0.1
+        ]
+      },
+      "input": "D:\\lunwen\\abaqus\\pilot_runs\\p03_M_tension_O111\\p03_M_tension_O111.inp",
+      "workdir": "D:\\lunwen\\abaqus\\pilot_runs\\p03_M_tension_O111",
+      "control": "traction-free uniaxial with axial displacement"
+    },
+    {
+      "index": 4,
+      "id": "p04_M_tension_R1",
+      "job": "p04_M_tension_R1",
+      "family": "M_tension",
+      "orientation": "R1",
+      "euler_deg": [
+        131.57,
+        106.934,
+        219.914
+      ],
+      "duration_s": 1.0,
+      "path": {
+        "type": "uniaxial",
+        "fraction": [
+          0.0,
+          1.0
+        ],
+        "ux_right": [
+          0.0,
+          0.1
+        ]
+      },
+      "input": "D:\\lunwen\\abaqus\\pilot_runs\\p04_M_tension_R1\\p04_M_tension_R1.inp",
+      "workdir": "D:\\lunwen\\abaqus\\pilot_runs\\p04_M_tension_R1",
+      "control": "traction-free uniaxial with axial displacement"
+    },
+    {
+      "index": 5,
+      "id": "p05_M_tension_R2",
+      "job": "p05_M_tension_R2",
+      "family": "M_tension",
+      "orientation": "R2",
+      "euler_deg": [
+        207.046,
+        89.158,
+        335.024
+      ],
+      "duration_s": 1.0,
+      "path": {
+        "type": "uniaxial",
+        "fraction": [
+          0.0,
+          1.0
+        ],
+        "ux_right": [
+          0.0,
+          0.1
+        ]
+      },
+      "input": "D:\\lunwen\\abaqus\\pilot_runs\\p05_M_tension_R2\\p05_M_tension_R2.inp",
+      "workdir": "D:\\lunwen\\abaqus\\pilot_runs\\p05_M_tension_R2",
+      "control": "traction-free uniaxial with axial displacement"
+    },
+    {
+      "index": 6,
+      "id": "p06_M_tension_R3",
+      "job": "p06_M_tension_R3",
+      "family": "M_tension",
+      "orientation": "R3",
+      "euler_deg": [
+        178.061,
+        37.773,
+        321.494
+      ],
+      "duration_s": 1.0,
+      "path": {
+        "type": "uniaxial",
+        "fraction": [
+          0.0,
+          1.0
+        ],
+        "ux_right": [
+          0.0,
+          0.1
+        ]
+      },
+      "input": "D:\\lunwen\\abaqus\\pilot_runs\\p06_M_tension_R3\\p06_M_tension_R3.inp",
+      "workdir": "D:\\lunwen\\abaqus\\pilot_runs\\p06_M_tension_R3",
+      "control": "traction-free uniaxial with axial displacement"
+    },
+    {
+      "index": 7,
+      "id": "p07_MC_compression_O000",
+      "job": "p07_MC_compression_O000",
+      "family": "MC_compression",
+      "orientation": "O000",
+      "euler_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "duration_s": 1.0,
+      "path": {
+        "type": "uniaxial",
+        "fraction": [
+          0.0,
+          1.0
+        ],
+        "ux_right": [
+          0.0,
+          -0.08
+        ]
+      },
+      "input": "D:\\lunwen\\abaqus\\pilot_runs\\p07_MC_compression_O000\\p07_MC_compression_O000.inp",
+      "workdir": "D:\\lunwen\\abaqus\\pilot_runs\\p07_MC_compression_O000",
+      "control": "traction-free uniaxial with axial displacement"
+    },
+    {
+      "index": 8,
+      "id": "p08_MC_compression_O111",
+      "job": "p08_MC_compression_O111",
+      "family": "MC_compression",
+      "orientation": "O111",
+      "euler_deg": [
+        0.0,
+        54.7356,
+        45.0
+      ],
+      "duration_s": 1.0,
+      "path": {
+        "type": "uniaxial",
+        "fraction": [
+          0.0,
+          1.0
+        ],
+        "ux_right": [
+          0.0,
+          -0.08
+        ]
+      },
+      "input": "D:\\lunwen\\abaqus\\pilot_runs\\p08_MC_compression_O111\\p08_MC_compression_O111.inp",
+      "workdir": "D:\\lunwen\\abaqus\\pilot_runs\\p08_MC_compression_O111",
+      "control": "traction-free uniaxial with axial displacement"
+    },
+    {
+      "index": 9,
+      "id": "p09_MC_compression_R1",
+      "job": "p09_MC_compression_R1",
+      "family": "MC_compression",
+      "orientation": "R1",
+      "euler_deg": [
+        131.57,
+        106.934,
+        219.914
+      ],
+      "duration_s": 1.0,
+      "path": {
+        "type": "uniaxial",
+        "fraction": [
+          0.0,
+          1.0
+        ],
+        "ux_right": [
+          0.0,
+          -0.08
+        ]
+      },
+      "input": "D:\\lunwen\\abaqus\\pilot_runs\\p09_MC_compression_R1\\p09_MC_compression_R1.inp",
+      "workdir": "D:\\lunwen\\abaqus\\pilot_runs\\p09_MC_compression_R1",
+      "control": "traction-free uniaxial with axial displacement"
+    },
+    {
+      "index": 10,
+      "id": "p10_C_symmetric_O000",
+      "job": "p10_C_symmetric_O000",
+      "family": "C_symmetric",
+      "orientation": "O000",
+      "euler_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "duration_s": 4.0,
+      "path": {
+        "type": "uniaxial",
+        "fraction": [
+          0.0,
+          0.125,
+          0.25,
+          0.375,
+          0.5,
+          0.625,
+          0.75,
+          0.875,
+          1.0
+        ],
+        "ux_right": [
+          0.0,
+          0.02,
+          0.0,
+          -0.02,
+          0.0,
+          0.02,
+          0.0,
+          -0.02,
+          0.0
+        ]
+      },
+      "input": "D:\\lunwen\\abaqus\\pilot_runs\\p10_C_symmetric_O000\\p10_C_symmetric_O000.inp",
+      "workdir": "D:\\lunwen\\abaqus\\pilot_runs\\p10_C_symmetric_O000",
+      "control": "traction-free uniaxial with axial displacement"
+    },
+    {
+      "index": 11,
+      "id": "p11_C_symmetric_O045",
+      "job": "p11_C_symmetric_O045",
+      "family": "C_symmetric",
+      "orientation": "O045",
+      "euler_deg": [
+        0.0,
+        45.0,
+        0.0
+      ],
+      "duration_s": 4.0,
+      "path": {
+        "type": "uniaxial",
+        "fraction": [
+          0.0,
+          0.125,
+          0.25,
+          0.375,
+          0.5,
+          0.625,
+          0.75,
+          0.875,
+          1.0
+        ],
+        "ux_right": [
+          0.0,
+          0.02,
+          0.0,
+          -0.02,
+          0.0,
+          0.02,
+          0.0,
+          -0.02,
+          0.0
+        ]
+      },
+      "input": "D:\\lunwen\\abaqus\\pilot_runs\\p11_C_symmetric_O045\\p11_C_symmetric_O045.inp",
+      "workdir": "D:\\lunwen\\abaqus\\pilot_runs\\p11_C_symmetric_O045",
+      "control": "traction-free uniaxial with axial displacement"
+    },
+    {
+      "index": 12,
+      "id": "p12_C_symmetric_O111",
+      "job": "p12_C_symmetric_O111",
+      "family": "C_symmetric",
+      "orientation": "O111",
+      "euler_deg": [
+        0.0,
+        54.7356,
+        45.0
+      ],
+      "duration_s": 4.0,
+      "path": {
+        "type": "uniaxial",
+        "fraction": [
+          0.0,
+          0.125,
+          0.25,
+          0.375,
+          0.5,
+          0.625,
+          0.75,
+          0.875,
+          1.0
+        ],
+        "ux_right": [
+          0.0,
+          0.02,
+          0.0,
+          -0.02,
+          0.0,
+          0.02,
+          0.0,
+          -0.02,
+          0.0
+        ]
+      },
+      "input": "D:\\lunwen\\abaqus\\pilot_runs\\p12_C_symmetric_O111\\p12_C_symmetric_O111.inp",
+      "workdir": "D:\\lunwen\\abaqus\\pilot_runs\\p12_C_symmetric_O111",
+      "control": "traction-free uniaxial with axial displacement"
+    },
+    {
+      "index": 13,
+      "id": "p13_C_symmetric_R1",
+      "job": "p13_C_symmetric_R1",
+      "family": "C_symmetric",
+      "orientation": "R1",
+      "euler_deg": [
+        131.57,
+        106.934,
+        219.914
+      ],
+      "duration_s": 4.0,
+      "path": {
+        "type": "uniaxial",
+        "fraction": [
+          0.0,
+          0.125,
+          0.25,
+          0.375,
+          0.5,
+          0.625,
+          0.75,
+          0.875,
+          1.0
+        ],
+        "ux_right": [
+          0.0,
+          0.02,
+          0.0,
+          -0.02,
+          0.0,
+          0.02,
+          0.0,
+          -0.02,
+          0.0
+        ]
+      },
+      "input": "D:\\lunwen\\abaqus\\pilot_runs\\p13_C_symmetric_R1\\p13_C_symmetric_R1.inp",
+      "workdir": "D:\\lunwen\\abaqus\\pilot_runs\\p13_C_symmetric_R1",
+      "control": "traction-free uniaxial with axial displacement"
+    },
+    {
+      "index": 14,
+      "id": "p14_C_symmetric_R2",
+      "job": "p14_C_symmetric_R2",
+      "family": "C_symmetric",
+      "orientation": "R2",
+      "euler_deg": [
+        207.046,
+        89.158,
+        335.024
+      ],
+      "duration_s": 4.0,
+      "path": {
+        "type": "uniaxial",
+        "fraction": [
+          0.0,
+          0.125,
+          0.25,
+          0.375,
+          0.5,
+          0.625,
+          0.75,
+          0.875,
+          1.0
+        ],
+        "ux_right": [
+          0.0,
+          0.02,
+          0.0,
+          -0.02,
+          0.0,
+          0.02,
+          0.0,
+          -0.02,
+          0.0
+        ]
+      },
+      "input": "D:\\lunwen\\abaqus\\pilot_runs\\p14_C_symmetric_R2\\p14_C_symmetric_R2.inp",
+      "workdir": "D:\\lunwen\\abaqus\\pilot_runs\\p14_C_symmetric_R2",
+      "control": "traction-free uniaxial with axial displacement"
+    },
+    {
+      "index": 15,
+      "id": "p15_C_symmetric_R3",
+      "job": "p15_C_symmetric_R3",
+      "family": "C_symmetric",
+      "orientation": "R3",
+      "euler_deg": [
+        178.061,
+        37.773,
+        321.494
+      ],
+      "duration_s": 4.0,
+      "path": {
+        "type": "uniaxial",
+        "fraction": [
+          0.0,
+          0.125,
+          0.25,
+          0.375,
+          0.5,
+          0.625,
+          0.75,
+          0.875,
+          1.0
+        ],
+        "ux_right": [
+          0.0,
+          0.02,
+          0.0,
+          -0.02,
+          0.0,
+          0.02,
+          0.0,
+          -0.02,
+          0.0
+        ]
+      },
+      "input": "D:\\lunwen\\abaqus\\pilot_runs\\p15_C_symmetric_R3\\p15_C_symmetric_R3.inp",
+      "workdir": "D:\\lunwen\\abaqus\\pilot_runs\\p15_C_symmetric_R3",
+      "control": "traction-free uniaxial with axial displacement"
+    },
+    {
+      "index": 16,
+      "id": "p16_B_variable_O000",
+      "job": "p16_B_variable_O000",
+      "family": "B_variable",
+      "orientation": "O000",
+      "euler_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "duration_s": 5.0,
+      "path": {
+        "type": "uniaxial",
+        "fraction": [
+          0.0,
+          0.1,
+          0.2,
+          0.3,
+          0.4,
+          0.5,
+          0.6,
+          0.7,
+          0.8,
+          0.9,
+          1.0
+        ],
+        "ux_right": [
+          0.0,
+          0.03,
+          0.03,
+          0.005,
+          0.04,
+          0.04,
+          -0.01,
+          -0.02,
+          0.05,
+          0.05,
+          0.0
+        ]
+      },
+      "input": "D:\\lunwen\\abaqus\\pilot_runs\\p16_B_variable_O000\\p16_B_variable_O000.inp",
+      "workdir": "D:\\lunwen\\abaqus\\pilot_runs\\p16_B_variable_O000",
+      "control": "traction-free uniaxial with axial displacement"
+    },
+    {
+      "index": 17,
+      "id": "p17_B_variable_O111",
+      "job": "p17_B_variable_O111",
+      "family": "B_variable",
+      "orientation": "O111",
+      "euler_deg": [
+        0.0,
+        54.7356,
+        45.0
+      ],
+      "duration_s": 5.0,
+      "path": {
+        "type": "uniaxial",
+        "fraction": [
+          0.0,
+          0.1,
+          0.2,
+          0.3,
+          0.4,
+          0.5,
+          0.6,
+          0.7,
+          0.8,
+          0.9,
+          1.0
+        ],
+        "ux_right": [
+          0.0,
+          0.03,
+          0.03,
+          0.005,
+          0.04,
+          0.04,
+          -0.01,
+          -0.02,
+          0.05,
+          0.05,
+          0.0
+        ]
+      },
+      "input": "D:\\lunwen\\abaqus\\pilot_runs\\p17_B_variable_O111\\p17_B_variable_O111.inp",
+      "workdir": "D:\\lunwen\\abaqus\\pilot_runs\\p17_B_variable_O111",
+      "control": "traction-free uniaxial with axial displacement"
+    },
+    {
+      "index": 18,
+      "id": "p18_B_variable_R1",
+      "job": "p18_B_variable_R1",
+      "family": "B_variable",
+      "orientation": "R1",
+      "euler_deg": [
+        131.57,
+        106.934,
+        219.914
+      ],
+      "duration_s": 5.0,
+      "path": {
+        "type": "uniaxial",
+        "fraction": [
+          0.0,
+          0.1,
+          0.2,
+          0.3,
+          0.4,
+          0.5,
+          0.6,
+          0.7,
+          0.8,
+          0.9,
+          1.0
+        ],
+        "ux_right": [
+          0.0,
+          0.03,
+          0.03,
+          0.005,
+          0.04,
+          0.04,
+          -0.01,
+          -0.02,
+          0.05,
+          0.05,
+          0.0
+        ]
+      },
+      "input": "D:\\lunwen\\abaqus\\pilot_runs\\p18_B_variable_R1\\p18_B_variable_R1.inp",
+      "workdir": "D:\\lunwen\\abaqus\\pilot_runs\\p18_B_variable_R1",
+      "control": "traction-free uniaxial with axial displacement"
+    },
+    {
+      "index": 19,
+      "id": "p19_B_variable_R2",
+      "job": "p19_B_variable_R2",
+      "family": "B_variable",
+      "orientation": "R2",
+      "euler_deg": [
+        207.046,
+        89.158,
+        335.024
+      ],
+      "duration_s": 5.0,
+      "path": {
+        "type": "uniaxial",
+        "fraction": [
+          0.0,
+          0.1,
+          0.2,
+          0.3,
+          0.4,
+          0.5,
+          0.6,
+          0.7,
+          0.8,
+          0.9,
+          1.0
+        ],
+        "ux_right": [
+          0.0,
+          0.03,
+          0.03,
+          0.005,
+          0.04,
+          0.04,
+          -0.01,
+          -0.02,
+          0.05,
+          0.05,
+          0.0
+        ]
+      },
+      "input": "D:\\lunwen\\abaqus\\pilot_runs\\p19_B_variable_R2\\p19_B_variable_R2.inp",
+      "workdir": "D:\\lunwen\\abaqus\\pilot_runs\\p19_B_variable_R2",
+      "control": "traction-free uniaxial with axial displacement"
+    },
+    {
+      "index": 20,
+      "id": "p20_R_fast_O111",
+      "job": "p20_R_fast_O111",
+      "family": "R_fast",
+      "orientation": "O111",
+      "euler_deg": [
+        0.0,
+        54.7356,
+        45.0
+      ],
+      "duration_s": 0.2,
+      "path": {
+        "type": "uniaxial",
+        "fraction": [
+          0.0,
+          1.0
+        ],
+        "ux_right": [
+          0.0,
+          0.08
+        ]
+      },
+      "input": "D:\\lunwen\\abaqus\\pilot_runs\\p20_R_fast_O111\\p20_R_fast_O111.inp",
+      "workdir": "D:\\lunwen\\abaqus\\pilot_runs\\p20_R_fast_O111",
+      "control": "traction-free uniaxial with axial displacement"
+    },
+    {
+      "index": 21,
+      "id": "p21_R_slow_O111",
+      "job": "p21_R_slow_O111",
+      "family": "R_slow",
+      "orientation": "O111",
+      "euler_deg": [
+        0.0,
+        54.7356,
+        45.0
+      ],
+      "duration_s": 5.0,
+      "path": {
+        "type": "uniaxial",
+        "fraction": [
+          0.0,
+          1.0
+        ],
+        "ux_right": [
+          0.0,
+          0.08
+        ]
+      },
+      "input": "D:\\lunwen\\abaqus\\pilot_runs\\p21_R_slow_O111\\p21_R_slow_O111.inp",
+      "workdir": "D:\\lunwen\\abaqus\\pilot_runs\\p21_R_slow_O111",
+      "control": "traction-free uniaxial with axial displacement"
+    },
+    {
+      "index": 22,
+      "id": "p22_S_shear_O000",
+      "job": "p22_S_shear_O000",
+      "family": "S_shear",
+      "orientation": "O000",
+      "euler_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "duration_s": 2.0,
+      "path": {
+        "type": "simple_shear",
+        "gamma_end": 0.08
+      },
+      "input": "D:\\lunwen\\abaqus\\pilot_runs\\p22_S_shear_O000\\p22_S_shear_O000.inp",
+      "workdir": "D:\\lunwen\\abaqus\\pilot_runs\\p22_S_shear_O000",
+      "control": "fully prescribed homogeneous affine deformation"
+    },
+    {
+      "index": 23,
+      "id": "p23_S_shear_O111",
+      "job": "p23_S_shear_O111",
+      "family": "S_shear",
+      "orientation": "O111",
+      "euler_deg": [
+        0.0,
+        54.7356,
+        45.0
+      ],
+      "duration_s": 2.0,
+      "path": {
+        "type": "simple_shear",
+        "gamma_end": 0.08
+      },
+      "input": "D:\\lunwen\\abaqus\\pilot_runs\\p23_S_shear_O111\\p23_S_shear_O111.inp",
+      "workdir": "D:\\lunwen\\abaqus\\pilot_runs\\p23_S_shear_O111",
+      "control": "fully prescribed homogeneous affine deformation"
+    },
+    {
+      "index": 24,
+      "id": "p24_S_shear_R1",
+      "job": "p24_S_shear_R1",
+      "family": "S_shear",
+      "orientation": "R1",
+      "euler_deg": [
+        131.57,
+        106.934,
+        219.914
+      ],
+      "duration_s": 2.0,
+      "path": {
+        "type": "simple_shear",
+        "gamma_end": 0.08
+      },
+      "input": "D:\\lunwen\\abaqus\\pilot_runs\\p24_S_shear_R1\\p24_S_shear_R1.inp",
+      "workdir": "D:\\lunwen\\abaqus\\pilot_runs\\p24_S_shear_R1",
+      "control": "fully prescribed homogeneous affine deformation"
+    },
+    {
+      "index": 25,
+      "id": "p25_N_nonprop_O000",
+      "job": "p25_N_nonprop_O000",
+      "family": "N_nonprop",
+      "orientation": "O000",
+      "euler_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "duration_s": 4.0,
+      "path": {
+        "type": "affine_nonprop",
+        "lambda_x": [
+          1.0,
+          1.04,
+          1.03,
+          1.07,
+          1.05
+        ],
+        "gamma": [
+          0.0,
+          0.0,
+          0.04,
+          0.04,
+          0.08
+        ]
+      },
+      "input": "D:\\lunwen\\abaqus\\pilot_runs\\p25_N_nonprop_O000\\p25_N_nonprop_O000.inp",
+      "workdir": "D:\\lunwen\\abaqus\\pilot_runs\\p25_N_nonprop_O000",
+      "control": "fully prescribed homogeneous affine deformation"
+    },
+    {
+      "index": 26,
+      "id": "p26_N_nonprop_O111",
+      "job": "p26_N_nonprop_O111",
+      "family": "N_nonprop",
+      "orientation": "O111",
+      "euler_deg": [
+        0.0,
+        54.7356,
+        45.0
+      ],
+      "duration_s": 4.0,
+      "path": {
+        "type": "affine_nonprop",
+        "lambda_x": [
+          1.0,
+          1.04,
+          1.03,
+          1.07,
+          1.05
+        ],
+        "gamma": [
+          0.0,
+          0.0,
+          0.04,
+          0.04,
+          0.08
+        ]
+      },
+      "input": "D:\\lunwen\\abaqus\\pilot_runs\\p26_N_nonprop_O111\\p26_N_nonprop_O111.inp",
+      "workdir": "D:\\lunwen\\abaqus\\pilot_runs\\p26_N_nonprop_O111",
+      "control": "fully prescribed homogeneous affine deformation"
+    },
+    {
+      "index": 27,
+      "id": "p27_N_nonprop_R2",
+      "job": "p27_N_nonprop_R2",
+      "family": "N_nonprop",
+      "orientation": "R2",
+      "euler_deg": [
+        207.046,
+        89.158,
+        335.024
+      ],
+      "duration_s": 4.0,
+      "path": {
+        "type": "affine_nonprop",
+        "lambda_x": [
+          1.0,
+          1.04,
+          1.03,
+          1.07,
+          1.05
+        ],
+        "gamma": [
+          0.0,
+          0.0,
+          0.04,
+          0.04,
+          0.08
+        ]
+      },
+      "input": "D:\\lunwen\\abaqus\\pilot_runs\\p27_N_nonprop_R2\\p27_N_nonprop_R2.inp",
+      "workdir": "D:\\lunwen\\abaqus\\pilot_runs\\p27_N_nonprop_R2",
+      "control": "fully prescribed homogeneous affine deformation"
+    }
+  ]
+}

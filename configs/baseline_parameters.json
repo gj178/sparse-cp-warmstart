@@ -1,0 +1,43 @@
+{
+  "baseline_id": "oxford_fcc_cu_material_id_11",
+  "source_note": "Values read from the copied source used for both successful baselines; upstream numerical starting parameters, not experimentally calibrated for this project.",
+  "userinputs": {
+    "stateupdate": 0,
+    "predictor": 0,
+    "phi": 0.0,
+    "maxxcr": 0.0,
+    "tolerance_MPa": 1e-8,
+    "tauctolerance": 1e-4,
+    "maxniter": 200,
+    "cutback": 0.5,
+    "pastefront": 0.0,
+    "inversebackup": 0,
+    "SVDinversion": 0,
+    "gndmodel": 0,
+    "backstressmodel": 0,
+    "constanttemperature": 1,
+    "temperature_K": 298.0,
+    "maxnslip": 12,
+    "maxnloop": 3
+  },
+  "material_id_11": {
+    "crystal_structure": "FCC",
+    "slip_systems": 12,
+    "slipmodel": 3,
+    "slip_law": "powerslip",
+    "gamma_dot_0_per_s": 0.001,
+    "rate_exponent_n": 20.0,
+    "hardeningmodel": 5,
+    "hardening_law": "Kocks-Mecking total dislocation density",
+    "k1": 0.06,
+    "k2": 35.0,
+    "q1": 1.35,
+    "q2": 1.2
+  },
+  "exposed_abaqus_state": {
+    "STATEV1_to_STATEV12": "cumulative slip on slip systems 1 to 12",
+    "PE": "not populated by current UMAT output mapping",
+    "PEEQ": "not populated by current UMAT output mapping"
+  },
+  "warm_start_hook": "cpsolver.f: after default sigma0 is formed and before tau0 is recomputed and CP_Dunne is called"
+}

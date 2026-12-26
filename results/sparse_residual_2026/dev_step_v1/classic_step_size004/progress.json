@@ -1,0 +1,9 @@
+{
+  "study": "dev_step_v1",
+  "method": "classic_step_size004",
+  "finished": 24,
+  "total": 24,
+  "ok": 20,
+  "failed_or_incomplete": 4,
+  "elapsed_s": 68.3
+}

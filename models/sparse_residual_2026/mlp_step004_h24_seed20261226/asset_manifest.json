@@ -1,0 +1,31 @@
+{
+  "format": "sparse_residual_mlp_v1",
+  "architecture": "30-24-6 tanh",
+  "float_count": 967,
+  "prediction_norm_cap_mpa": 60.0,
+  "model_sha256": "1978068d0234f4a46f4020a495ada094664d7e248c5388c20b8e17bcbf014e1e",
+  "asset_sha256": "7d4abee17dbbb4dc6f4ede1d2b67fb515af6bcaee2e9ccd5e5cac967edebaeeb",
+  "metrics": {
+    "train_events": 28334,
+    "validation_events": 6945,
+    "base_component_rmse_mpa": 35.769775390625,
+    "corrected_component_rmse_mpa": 15.405409812927246,
+    "component_rmse_reduction_percent": 56.93177032470703,
+    "base_vector_norm_rmse_mpa": 87.6176986694336,
+    "corrected_vector_norm_rmse_mpa": 37.73539352416992,
+    "vector_norm_reduction_percent": 56.93177032470703,
+    "base_vector_norm_median_mpa": 25.2412052154541,
+    "corrected_vector_norm_median_mpa": 19.893400192260742,
+    "base_vector_norm_p99_mpa": 326.94500732421875,
+    "corrected_vector_norm_p99_mpa": 124.08074951171875,
+    "corrected_worse_fraction": 0.3759539236861051,
+    "corrected_beneficial_fraction": 0.6240460763138949,
+    "best_epoch": 219,
+    "best_validation_loss": 0.09160693734884262,
+    "train_residual_norm_p99_mpa": 330.27716064453125,
+    "train_residual_norm_p999_mpa": 508.7178955078125,
+    "train_residual_norm_max_mpa": 706.2115478515625,
+    "predicted_residual_norm_p99_mpa": 290.1999206542969,
+    "predicted_residual_norm_max_mpa": 369.46142578125
+  }
+}

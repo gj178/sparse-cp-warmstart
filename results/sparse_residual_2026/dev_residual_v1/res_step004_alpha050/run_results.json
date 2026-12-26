@@ -1,0 +1,280 @@
+{
+  "config": "configs\\sparse_residual_dev_residual_v1.json",
+  "config_sha256": "5e70bd5e6b69fc66d167fe780d049649d5d2396613655014d131378ac5f97bce",
+  "method": {
+    "mode": "hybrid",
+    "beta": 0.5,
+    "rule": "step_size",
+    "step_scale": 0.004,
+    "scale": 0.5,
+    "cos_max": 0.99,
+    "max_norm": 60.0,
+    "short": "a050"
+  },
+  "results": [
+    {
+      "trajectory_id": "FV1_0805",
+      "method": "res_step004_alpha050",
+      "job": "sr_a050_0805",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 22.384
+    },
+    {
+      "trajectory_id": "FV1_0806",
+      "method": "res_step004_alpha050",
+      "job": "sr_a050_0806",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 22.559
+    },
+    {
+      "trajectory_id": "FV1_0807",
+      "method": "res_step004_alpha050",
+      "job": "sr_a050_0807",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 22.561
+    },
+    {
+      "trajectory_id": "FV1_0808",
+      "method": "res_step004_alpha050",
+      "job": "sr_a050_0808",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 22.806
+    },
+    {
+      "trajectory_id": "FV1_0835",
+      "method": "res_step004_alpha050",
+      "job": "sr_a050_0835",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 23.598
+    },
+    {
+      "trajectory_id": "FV1_0836",
+      "method": "res_step004_alpha050",
+      "job": "sr_a050_0836",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 23.53
+    },
+    {
+      "trajectory_id": "FV1_0837",
+      "method": "res_step004_alpha050",
+      "job": "sr_a050_0837",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 23.009
+    },
+    {
+      "trajectory_id": "FV1_0838",
+      "method": "res_step004_alpha050",
+      "job": "sr_a050_0838",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 23.38
+    },
+    {
+      "trajectory_id": "FV1_0859",
+      "method": "res_step004_alpha050",
+      "job": "sr_a050_0859",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 21.904
+    },
+    {
+      "trajectory_id": "FV1_0860",
+      "method": "res_step004_alpha050",
+      "job": "sr_a050_0860",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 21.98
+    },
+    {
+      "trajectory_id": "FV1_0861",
+      "method": "res_step004_alpha050",
+      "job": "sr_a050_0861",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 20.535
+    },
+    {
+      "trajectory_id": "FV1_0862",
+      "method": "res_step004_alpha050",
+      "job": "sr_a050_0862",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 20.672
+    },
+    {
+      "trajectory_id": "FV1_0891",
+      "method": "res_step004_alpha050",
+      "job": "sr_a050_0891",
+      "returncode": 1,
+      "completed": false,
+      "expected_states": 768,
+      "logged_states": 0,
+      "ok": false,
+      "wall_s": 22.244
+    },
+    {
+      "trajectory_id": "FV1_0892",
+      "method": "res_step004_alpha050",
+      "job": "sr_a050_0892",
+      "returncode": 1,
+      "completed": false,
+      "expected_states": 768,
+      "logged_states": 384,
+      "ok": false,
+      "wall_s": 24.797
+    },
+    {
+      "trajectory_id": "FV1_0893",
+      "method": "res_step004_alpha050",
+      "job": "sr_a050_0893",
+      "returncode": 1,
+      "completed": false,
+      "expected_states": 768,
+      "logged_states": 560,
+      "ok": false,
+      "wall_s": 26.782
+    },
+    {
+      "trajectory_id": "FV1_0894",
+      "method": "res_step004_alpha050",
+      "job": "sr_a050_0894",
+      "returncode": 1,
+      "completed": false,
+      "expected_states": 768,
+      "logged_states": 0,
+      "ok": false,
+      "wall_s": 22.645
+    },
+    {
+      "trajectory_id": "FV1_0923",
+      "method": "res_step004_alpha050",
+      "job": "sr_a050_0923",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 18.663
+    },
+    {
+      "trajectory_id": "FV1_0924",
+      "method": "res_step004_alpha050",
+      "job": "sr_a050_0924",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 19.103
+    },
+    {
+      "trajectory_id": "FV1_0925",
+      "method": "res_step004_alpha050",
+      "job": "sr_a050_0925",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 19.449
+    },
+    {
+      "trajectory_id": "FV1_0926",
+      "method": "res_step004_alpha050",
+      "job": "sr_a050_0926",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 19.163
+    },
+    {
+      "trajectory_id": "FV1_0947",
+      "method": "res_step004_alpha050",
+      "job": "sr_a050_0947",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 19.873
+    },
+    {
+      "trajectory_id": "FV1_0948",
+      "method": "res_step004_alpha050",
+      "job": "sr_a050_0948",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 19.845
+    },
+    {
+      "trajectory_id": "FV1_0949",
+      "method": "res_step004_alpha050",
+      "job": "sr_a050_0949",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 20.166
+    },
+    {
+      "trajectory_id": "FV1_0950",
+      "method": "res_step004_alpha050",
+      "job": "sr_a050_0950",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 18.076
+    }
+  ]
+}

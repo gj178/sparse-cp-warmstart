@@ -1,0 +1,96 @@
+{
+  "version": "online_predictor_FV1_0641_experimental_v1",
+  "status": "validation_diagnostic_only_not_final_deployment",
+  "validated_on": "FV1_0641 (formal validation trajectory; no formal test used)",
+  "models_in_order": [
+    "adjustment_v2_corrected/gru64_residual.pt",
+    "ensemble_v2/seed_20261226/gru64_residual.pt",
+    "ensemble_v2/seed_20261228/gru64_residual.pt"
+  ],
+  "normalizer": "results/adjustment_v2_corrected/train_only_residual_normalizer.json",
+  "fortran": {
+    "source": "abaqus/online_predictor/online_predict.f",
+    "weight_precision": "float64 copy of float32 PyTorch weights",
+    "input_DIM": 30,
+    "hidden_DIM": 64,
+    "initial_hidden": "GRU advance on the zero accepted state",
+    "hencky_definition": "0.5*log(DFGRD1*DFGRD1^T)",
+    "max_elements": 1000,
+    "integration_points": 8
+  },
+  "gate": {
+    "conformal_q": 1.9018354740120136,
+    "tolerance_MPa": 4.0,
+    "component_std_max_MPa": 0.45,
+    "initial_guess_alpha": 1.0,
+    "reason_for_extra_std_limit": "exploratory low-disagreement band on FV1_0641; the original risk gate alone accepts 979/984 states and worsens local iterations"
+  },
+  "measured_FV1_0641": {
+    "states": 984,
+    "fortran_vs_pytorch_delta_RMSE_MPa": 4.7689692956514e-06,
+    "fortran_vs_pytorch_delta_max_abs_MPa": 2.054385615540832e-05,
+    "risk_gate_accepted": 979,
+    "operational_gate_accepted": 328,
+    "baseline_local_iterations": 8135,
+    "gated_local_iterations": 7934,
+    "local_iteration_delta_percent": -2.47080516287646,
+    "abaqus_global_iterations_both": 127,
+    "single_run_standard_wall_s_off": 4.363393545150757,
+    "single_run_standard_wall_s_gated": 4.557631969451904,
+    "end_to_end_speedup_demonstrated": false
+  },
+  "crosspath_validation_same_orientation_OR008": {
+    "trajectories": 6,
+    "states": 7800,
+    "accepted_by_operational_gate": 721,
+    "coverage_percent": 9.243589743589743,
+    "record_local_iterations": 71833,
+    "gated_local_iterations": 71335,
+    "local_iteration_delta": -498,
+    "local_iteration_delta_percent": -0.693274678768811,
+    "global_iterations_changed": 0,
+    "formal_tests_used": false,
+    "interpretation": "net local iter savings are consistent in sign across paths but sparse and path-dependent; no end-to-end speedup follows because all three models still run at every state"
+  },
+  "counterfactual_benefit_mapping_same_orientation_OR008": {
+    "full_hybrid_accepting_every_state": {
+      "local_iteration_delta": 4307,
+      "delta_percent": 5.995851488870018,
+      "conclusion": "unsafe as a default; large harm on tension, shear and rate paths"
+    },
+    "perfect_benefit_oracle": {
+      "beneficial_states": 1121,
+      "maximum_local_iteration_saving": 3658,
+      "delta_percent": -5.092367017944399,
+      "interpretation": "even perfect selection of all improving states has only about 5% inner-iteration headroom on these six paths"
+    },
+    "exploratory_two_band_gain_gate": {
+      "rule": "accept stdmax <= 0.45 MPa or stdmax >= 3.0 MPa; reject the middle band",
+      "status": "post_hoc_exploratory_not_independent_validation",
+      "actual_accepted": 1294,
+      "coverage_percent": 16.58974358974359,
+      "actual_local_iteration_delta": -1965,
+      "actual_delta_percent": -2.735511533696212,
+      "improved": 628,
+      "unchanged": 6999,
+      "worsened": 173,
+      "per_path_local_iteration_delta": {
+        "M_tension": -183,
+        "M_compression": 32,
+        "C_symmetric": -696,
+        "B_variable": -896,
+        "S_shear": 0,
+        "R_rate": -222
+      },
+      "single_run_FV1_0727_standard_wall_s_off": 7.120368480682373,
+      "single_run_FV1_0727_standard_wall_s_ugate": 7.694380283355713,
+      "end_to_end_speedup_demonstrated": false
+    }
+  },
+  "required_before_deployment": [
+    "select any extra uncertainty threshold without using FV1_0641 solver-iteration outcomes",
+    "repeat timing measurements and compare matched worker pools",
+    "test looping, variable-amplitude, shear and multi-element trajectories",
+    "keep formal test splits sealed until predictor and gate are frozen"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": "gain_predictor_experimental_v1",
+  "status": "offline_train_cv_and_secondary_validation_diagnostic",
+  "training_data": {
+    "split": "formal train only",
+    "trajectories": 12,
+    "orientations_per_path_family": 2,
+    "rows": 15600,
+    "manifest": "configs/gain_training_trajectories.json",
+    "labels": "results/gain_predictor/train_gain_labels.csv"
+  },
+  "features": 30,
+  "excluded_from_features": ["trajectory_id", "orientation_id", "path_family", "local_iters", "record_iters", "target_delta"],
+  "offline_accuracy_candidate": {
+    "model": "ExtraTreesRegressor",
+    "artifact": "results/gain_predictor/gain_predictor.joblib",
+    "train_group_cv_selected_by_rmse": true,
+    "single_row_python_latency_us_measured": 27835.6,
+    "suitable_for_online_fortran": false
+  },
+  "lightweight_linear_candidate": {
+    "model": "StandardScaler + Ridge(alpha=100)",
+    "artifact": "results/gain_predictor/ridge_gain_predictor.joblib",
+    "fitted_numeric_values": 91,
+    "single_row_python_latency_us_measured": 88.0,
+    "decision_threshold": -0.5,
+    "threshold_basis": "conservative train-OOF tradeoff; external validation only secondary",
+    "external_secondary_predicted_local_iteration_delta": -2782,
+    "external_secondary_accepted": 1800,
+    "external_secondary_worsened": 182,
+    "external_secondary_shear_delta": 28,
+    "not_yet_embedded_in_UMAT": true
+  },
+  "sealed_splits": ["test_interpolation", "test_unseen_orientation", "test_unseen_path", "test_combined_ood"]
+}

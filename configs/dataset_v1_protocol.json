@@ -1,0 +1,127 @@
+{
+  "dataset_version": "formal_v1.0",
+  "status": "frozen_protocol_not_yet_generated",
+  "seed": 20261224,
+  "created": "2026-12-24",
+  "orientation_registry": {
+    "n": 144,
+    "method": "2 fixed high-symmetry anchors + 142 scrambled Sobol samples; x-z-x Haar-measure Bunge parameterization",
+    "symmetry_reduction": "not reduced to cubic fundamental zone; cubic-equivalent duplicates are allowed and must be handled by symmetry augmentation/canonicalization rather than treated as independent material evidence"
+  },
+  "orientation_pools": {
+    "train": 80,
+    "validation": 20,
+    "calibration": 20,
+    "test": 24
+  },
+  "splits": {
+    "train": {
+      "count": 640,
+      "role": "training only",
+      "orientation_pool": "train",
+      "families": {
+        "M_tension": 120,
+        "M_compression": 96,
+        "C_symmetric": 128,
+        "B_variable": 128,
+        "S_shear": 96,
+        "R_rate": 72
+      }
+    },
+    "validation": {
+      "count": 160,
+      "role": "hyperparameter and early-stopping selection",
+      "orientation_pool": "validation",
+      "families": {
+        "M_tension": 30,
+        "M_compression": 24,
+        "C_symmetric": 32,
+        "B_variable": 32,
+        "S_shear": 24,
+        "R_rate": 18
+      }
+    },
+    "calibration": {
+      "count": 160,
+      "role": "uncertainty/gate calibration only",
+      "orientation_pool": "calibration",
+      "families": {
+        "M_tension": 30,
+        "M_compression": 24,
+        "C_symmetric": 32,
+        "B_variable": 32,
+        "S_shear": 24,
+        "R_rate": 18
+      }
+    },
+    "test_interpolation": {
+      "count": 120,
+      "role": "test: new trajectories on training orientation pool and seen family distribution",
+      "orientation_pool": "train",
+      "families": {
+        "M_tension": 24,
+        "M_compression": 18,
+        "C_symmetric": 24,
+        "B_variable": 24,
+        "S_shear": 18,
+        "R_rate": 12
+      }
+    },
+    "test_unseen_orientation": {
+      "count": 120,
+      "role": "test: four held-out orientation pools not used in training",
+      "orientation_pool": "test",
+      "families": {
+        "M_tension": 24,
+        "M_compression": 18,
+        "C_symmetric": 24,
+        "B_variable": 24,
+        "S_shear": 18,
+        "R_rate": 12
+      }
+    },
+    "test_unseen_path": {
+      "count": 120,
+      "role": "test: held-out non-proportional family on training orientations",
+      "orientation_pool": "train",
+      "families": {
+        "N_nonprop": 120
+      }
+    },
+    "test_combined_ood": {
+      "count": 120,
+      "role": "test: held-out orientation pool plus held-out non-proportional family",
+      "orientation_pool": "test",
+      "families": {
+        "N_nonprop": 120
+      }
+    }
+  },
+  "seen_families": [
+    "B_variable",
+    "C_symmetric",
+    "M_compression",
+    "M_tension",
+    "R_rate",
+    "S_shear"
+  ],
+  "held_out_path_family": "N_nonprop",
+  "excluded_from_formal_splits": [
+    "all 27 week-3 pilot trajectories: engineering smoke tests only"
+  ],
+  "sampling_density": {
+    "target_accepted_increments": {
+      "M_tension": 120,
+      "M_compression": 120,
+      "C_symmetric": 200,
+      "B_variable": 220,
+      "R_rate": 120,
+      "S_shear": 180,
+      "N_nonprop": 180
+    },
+    "note": "target values set max increment; actual accepted frames are recorded from ODB and must not be assumed equal to target"
+  },
+  "normalization_policy": "fit feature scale/statistics on split=train only; validation selects hyperparameters; calibration sets uncertainty/gate thresholds; no test or pilot statistics",
+  "extraction_policy": "only Abaqus-accepted ODB frames; SDV1-12 cumulative slip; PE/PEEQ not used; failed/rejected increments excluded from physical state history",
+  "total_planned_trajectories": 1440
+}

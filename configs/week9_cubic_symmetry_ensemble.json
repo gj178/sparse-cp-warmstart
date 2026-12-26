@@ -1,0 +1,39 @@
+{
+  "version": "week9_cubic_symmetry_ensemble_v1",
+  "status": "validation_selected_candidate_for_next_calibration_and_online_work",
+  "architecture": "crystal-frame residual GRU64 + Mises increment residual",
+  "training_augmentation": {
+    "group": "cubic rotational symmetry",
+    "elements": 24,
+    "tensor_fields": ["previous crystal stress", "current crystal log strain", "strain increment", "stress increment target"],
+    "state_permutation": "12 FCC {111}<110> accumulated slip systems permuted consistently with each cubic rotation",
+    "normalization": "un normalize frozen train statistics -> physical cubic rotation -> renormalize with same train statistics",
+    "canonical_fraction_per_batch": 0.5
+  },
+  "seeds": [20261224, 20261225, 20261226, 20261227, 20261228],
+  "models": {
+    "20261224": "models/week9/cubic_symmetry.pt",
+    "20261225": "models/week9/symmetry_seed_20261225/cubic_symmetry.pt",
+    "20261226": "models/week9/symmetry_seed_20261226/cubic_symmetry.pt",
+    "20261227": "models/week9/symmetry_seed_20261227/cubic_symmetry.pt",
+    "20261228": "models/week9/symmetry_seed_20261228/cubic_symmetry.pt"
+  },
+  "normalizer": "results/adjustment_v2_corrected/train_only_residual_normalizer.json",
+  "validation_diagnostic_only": {
+    "component_RMSE_MPa": 2.8863461017608643,
+    "MAE_MPa": 0.8352774977684021,
+    "Mises_RMSE_MPa": 6.052494525909424,
+    "P95_abs_component_error_MPa": 3.258129119873047,
+    "P99_abs_component_error_MPa": 12.187625885009766,
+    "late_third_RMSE_MPa": 3.4113197326660156,
+    "mean_max_component_ensemble_std_MPa": 1.1242687702178955,
+    "uncertainty_abs_error_spearman": 0.780362149238052
+  },
+  "not_yet_done": [
+    "calibration split conformal fit",
+    "export of five symmetry-augmented models to fixed-size Fortran",
+    "online feature parity validation for symmetry-trained weights",
+    "actual UMAT iteration and timing validation"
+  ],
+  "calibration_or_test_loaded_for_training": false
+}

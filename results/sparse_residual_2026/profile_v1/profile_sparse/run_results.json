@@ -1,0 +1,248 @@
+{
+  "config": "configs\\sparse_residual_profile_v1.json",
+  "config_sha256": "e6e89b07dd7efa41aac80d0bac404c5f836b65a71b45fe1372beaeffa59755e2",
+  "method": {
+    "mode": "hybrid",
+    "beta": 0.5,
+    "rule": "step_size",
+    "step_scale": 0.004,
+    "scale": 0.75,
+    "cos_max": 0.9,
+    "max_norm": 60.0,
+    "short": "prof",
+    "library": "experiments/sparse_residual_2026/profile_model"
+  },
+  "results": [
+    {
+      "trajectory_id": "FV1_0809",
+      "method": "profile_sparse",
+      "job": "sr_prof_0809",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 23.023
+    },
+    {
+      "trajectory_id": "FV1_0839",
+      "method": "profile_sparse",
+      "job": "sr_prof_0839",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 24.027
+    },
+    {
+      "trajectory_id": "FV1_0863",
+      "method": "profile_sparse",
+      "job": "sr_prof_0863",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 22.41
+    },
+    {
+      "trajectory_id": "FV1_0927",
+      "method": "profile_sparse",
+      "job": "sr_prof_0927",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 22.521
+    },
+    {
+      "trajectory_id": "FV1_0951",
+      "method": "profile_sparse",
+      "job": "sr_prof_0951",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 22.772
+    },
+    {
+      "trajectory_id": "FV1_0810",
+      "method": "profile_sparse",
+      "job": "sr_prof_0810",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 23.301
+    },
+    {
+      "trajectory_id": "FV1_0840",
+      "method": "profile_sparse",
+      "job": "sr_prof_0840",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 23.658
+    },
+    {
+      "trajectory_id": "FV1_0864",
+      "method": "profile_sparse",
+      "job": "sr_prof_0864",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 23.937
+    },
+    {
+      "trajectory_id": "FV1_0928",
+      "method": "profile_sparse",
+      "job": "sr_prof_0928",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 21.769
+    },
+    {
+      "trajectory_id": "FV1_0952",
+      "method": "profile_sparse",
+      "job": "sr_prof_0952",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 21.766
+    },
+    {
+      "trajectory_id": "FV1_0811",
+      "method": "profile_sparse",
+      "job": "sr_prof_0811",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 22.225
+    },
+    {
+      "trajectory_id": "FV1_0841",
+      "method": "profile_sparse",
+      "job": "sr_prof_0841",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 20.644
+    },
+    {
+      "trajectory_id": "FV1_0865",
+      "method": "profile_sparse",
+      "job": "sr_prof_0865",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 22.696
+    },
+    {
+      "trajectory_id": "FV1_0929",
+      "method": "profile_sparse",
+      "job": "sr_prof_0929",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 22.283
+    },
+    {
+      "trajectory_id": "FV1_0953",
+      "method": "profile_sparse",
+      "job": "sr_prof_0953",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 22.668
+    },
+    {
+      "trajectory_id": "FV1_0812",
+      "method": "profile_sparse",
+      "job": "sr_prof_0812",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 22.482
+    },
+    {
+      "trajectory_id": "FV1_0842",
+      "method": "profile_sparse",
+      "job": "sr_prof_0842",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 18.076
+    },
+    {
+      "trajectory_id": "FV1_0866",
+      "method": "profile_sparse",
+      "job": "sr_prof_0866",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 18.256
+    },
+    {
+      "trajectory_id": "FV1_0898",
+      "method": "profile_sparse",
+      "job": "sr_prof_0898",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 17.796
+    },
+    {
+      "trajectory_id": "FV1_0930",
+      "method": "profile_sparse",
+      "job": "sr_prof_0930",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 16.04
+    },
+    {
+      "trajectory_id": "FV1_0954",
+      "method": "profile_sparse",
+      "job": "sr_prof_0954",
+      "returncode": 0,
+      "completed": true,
+      "expected_states": 768,
+      "logged_states": 768,
+      "ok": true,
+      "wall_s": 17.882
+    }
+  ]
+}

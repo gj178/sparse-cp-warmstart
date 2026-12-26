@@ -1,0 +1,237 @@
+{
+  "version": "sparse_residual_profile_v1",
+  "frozen_utc": "2026-12-26T12:19:55.406189+00:00",
+  "role": "post hoc component-time profiling; numerical method identical to frozen sparse method",
+  "study": "profile_v1",
+  "n": 96,
+  "input_root": "experiments/sparse_residual_2026/final_inputs/N96",
+  "selection": {
+    "source_split": "calibration",
+    "available_orientations": [
+      "OR080",
+      "OR082",
+      "OR097",
+      "OR114",
+      "OR117",
+      "OR120",
+      "OR124",
+      "OR127",
+      "OR132",
+      "OR140",
+      "OR142",
+      "OR143"
+    ],
+    "selected_orientations": [
+      "OR080",
+      "OR082",
+      "OR097",
+      "OR114"
+    ],
+    "families": [
+      "M_tension",
+      "M_compression",
+      "C_symmetric",
+      "B_variable",
+      "S_shear",
+      "R_rate"
+    ],
+    "rule": "first four remaining metadata-only orientation IDs; first manifest trajectory per orientation-family cell",
+    "overlap_with_old_gate": [],
+    "overlap_with_old_confirm": [],
+    "overlap_with_train_validation": []
+  },
+  "frozen_choices": {
+    "classical_rule": "beta/(1+dstrain_tensor_norm/0.004), beta=0.5",
+    "event_detector": "successive DSTRAN tensor cosine<=0.99",
+    "utility_gate": "activate only at cosine<=0.90; calibrated from actual paired Newton labels on development cohort",
+    "residual_scale": 0.75,
+    "prediction_norm_cap_mpa": 60.0,
+    "model": "models/sparse_residual_2026/mlp_step004_h24_seed20261226",
+    "model_sha256": "1978068d0234f4a46f4020a495ada094664d7e248c5388c20b8e17bcbf014e1e",
+    "asset_sha256": "7d4abee17dbbb4dc6f4ede1d2b67fb515af6bcaee2e9ccd5e5cac967edebaeeb"
+  },
+  "manifest_sha256": "11ed2c52404e2ea2f3fc79a456b2965030fdfb293c80134fb22d1af57c016527",
+  "trajectories": [
+    {
+      "trajectory_id": "FV1_0809",
+      "family": "M_tension",
+      "orientation_id": "OR080",
+      "input_sha256": "f5377a226a5a80adafcaa43f14ae122f6334424d9c1c36fd372aee3d2de16c34",
+      "duration_s": 1.21786283164,
+      "requested_dt": 0.012686071162916666
+    },
+    {
+      "trajectory_id": "FV1_0839",
+      "family": "M_compression",
+      "orientation_id": "OR080",
+      "input_sha256": "f42028b4b21a39a6b5406dea81d5e5d4387ca8adf6edebeffff30960a855974d",
+      "duration_s": 0.631977476636,
+      "requested_dt": 0.006583098714958334
+    },
+    {
+      "trajectory_id": "FV1_0863",
+      "family": "C_symmetric",
+      "orientation_id": "OR080",
+      "input_sha256": "5972d4ec97cddcb8c9b7eb906811d3d68cfca003d7d9016e818d0190e677e5c1",
+      "duration_s": 1.72525948306,
+      "requested_dt": 0.017971452948541668
+    },
+    {
+      "trajectory_id": "FV1_0927",
+      "family": "S_shear",
+      "orientation_id": "OR080",
+      "input_sha256": "ac9ea89dc5249f00f15b4550b2661fe7b4dab241d13bb31bb30076073be42f3d",
+      "duration_s": 2.26687324744,
+      "requested_dt": 0.023613262994166665
+    },
+    {
+      "trajectory_id": "FV1_0951",
+      "family": "R_rate",
+      "orientation_id": "OR080",
+      "input_sha256": "721b9fdf69f3d30c2ed557b4a806b3e9d071292ed87262f9e2c0c4462ec83eb7",
+      "duration_s": 2.23640972657,
+      "requested_dt": 0.023295934651770833
+    },
+    {
+      "trajectory_id": "FV1_0810",
+      "family": "M_tension",
+      "orientation_id": "OR082",
+      "input_sha256": "4ba4e975476b70833f0944ae24e19779c13901b49f94acd324fb0fc2378c5dd9",
+      "duration_s": 1.44869928323,
+      "requested_dt": 0.015090617533645835
+    },
+    {
+      "trajectory_id": "FV1_0840",
+      "family": "M_compression",
+      "orientation_id": "OR082",
+      "input_sha256": "83305281890306c7a01ed7dafda539020d9e13946cf8d26a985cdd94c25c0f71",
+      "duration_s": 0.977768033315,
+      "requested_dt": 0.010185083680364583
+    },
+    {
+      "trajectory_id": "FV1_0864",
+      "family": "C_symmetric",
+      "orientation_id": "OR082",
+      "input_sha256": "c0741c1c5dd3f209946db6292863009085f051a3227cbc5cdd691703f1b0c6e7",
+      "duration_s": 4.62959485947,
+      "requested_dt": 0.0482249464528125
+    },
+    {
+      "trajectory_id": "FV1_0928",
+      "family": "S_shear",
+      "orientation_id": "OR082",
+      "input_sha256": "8734d9a92ce4825a87c679e335b19b7e1527836a6cb521ad50ff1705a382aa78",
+      "duration_s": 2.27718144688,
+      "requested_dt": 0.023720640071666663
+    },
+    {
+      "trajectory_id": "FV1_0952",
+      "family": "R_rate",
+      "orientation_id": "OR082",
+      "input_sha256": "4fd2a1ce77dc8c0c1c0cc9c8c54c6442e054091a151488abb4a81e875504d87f",
+      "duration_s": 1.9933785632,
+      "requested_dt": 0.020764360033333335
+    },
+    {
+      "trajectory_id": "FV1_0811",
+      "family": "M_tension",
+      "orientation_id": "OR097",
+      "input_sha256": "59ddc052aced83acec60b0f444b36ae059829514221d63a1c4a7ce0b20ec07d7",
+      "duration_s": 1.18249790636,
+      "requested_dt": 0.012317686524583335
+    },
+    {
+      "trajectory_id": "FV1_0841",
+      "family": "M_compression",
+      "orientation_id": "OR097",
+      "input_sha256": "486c3d4fe1fb2300a4b2ccba4b2dc824ebdac124a15e86b6390f4ed74075f48e",
+      "duration_s": 1.37794537968,
+      "requested_dt": 0.014353597705
+    },
+    {
+      "trajectory_id": "FV1_0865",
+      "family": "C_symmetric",
+      "orientation_id": "OR097",
+      "input_sha256": "e89780d50a713009e6af0e83d95fdc6d137b14678bf3b4548b464c1a82fce53f",
+      "duration_s": 2.48318521654,
+      "requested_dt": 0.025866512672291665
+    },
+    {
+      "trajectory_id": "FV1_0929",
+      "family": "S_shear",
+      "orientation_id": "OR097",
+      "input_sha256": "5387db6db14df3bd84aaa929aacf1fefaa70575c6db764ed7db37fcbfec1dbfc",
+      "duration_s": 2.85902357313,
+      "requested_dt": 0.0297814955534375
+    },
+    {
+      "trajectory_id": "FV1_0953",
+      "family": "R_rate",
+      "orientation_id": "OR097",
+      "input_sha256": "357f72e46f9aed61bb34643bd298bb9a5c6932b494749c3c9547a9b53016bf6f",
+      "duration_s": 0.523417353857,
+      "requested_dt": 0.005452264102677083
+    },
+    {
+      "trajectory_id": "FV1_0812",
+      "family": "M_tension",
+      "orientation_id": "OR114",
+      "input_sha256": "c8c4a90eb800f543a5de2380bee3113578c44334b1f05ef338529c4903607ef9",
+      "duration_s": 1.53267110398,
+      "requested_dt": 0.015965323999791666
+    },
+    {
+      "trajectory_id": "FV1_0842",
+      "family": "M_compression",
+      "orientation_id": "OR114",
+      "input_sha256": "ac3891a199703dde020f495a82d5a39e6967c731a4ef13570a66963a236e8a81",
+      "duration_s": 1.45922115943,
+      "requested_dt": 0.015200220410729166
+    },
+    {
+      "trajectory_id": "FV1_0866",
+      "family": "C_symmetric",
+      "orientation_id": "OR114",
+      "input_sha256": "bbe1a6ef04bf05661e9594cf8272617c915a701ad69caa0056e25cd66e0a5d70",
+      "duration_s": 4.60415326586,
+      "requested_dt": 0.04795992985270833
+    },
+    {
+      "trajectory_id": "FV1_0898",
+      "family": "B_variable",
+      "orientation_id": "OR114",
+      "input_sha256": "ca373484426750930c84446763621a2615f9eac927f863097ee935b2dd7d91af",
+      "duration_s": 5.55849224667,
+      "requested_dt": 0.0579009609028125
+    },
+    {
+      "trajectory_id": "FV1_0930",
+      "family": "S_shear",
+      "orientation_id": "OR114",
+      "input_sha256": "5bbee6f09731583a9924f74ce8b732a8afc96268e1fe7e34c2f01a3db3aa26c8",
+      "duration_s": 1.49643432435,
+      "requested_dt": 0.0155878575453125
+    },
+    {
+      "trajectory_id": "FV1_0954",
+      "family": "R_rate",
+      "orientation_id": "OR114",
+      "input_sha256": "6b3dfcb801d76d41d213580c54498f4d13746cae9f4ad46c76a49e725aadd745",
+      "duration_s": 4.42164019544,
+      "requested_dt": 0.04605875203583334
+    }
+  ],
+  "methods": {
+    "profile_sparse": {
+      "mode": "hybrid",
+      "beta": 0.5,
+      "rule": "step_size",
+      "step_scale": 0.004,
+      "scale": 0.75,
+      "cos_max": 0.9,
+      "max_norm": 60.0,
+      "short": "prof",
+      "library": "experiments/sparse_residual_2026/profile_model"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "trajectory": "FV1_0890",
+  "setting": "constant N=96 grid; OR040 variable-amplitude calibration path; alternating off vs hybrid, 8 pairs",
+  "n_per_mode": 8,
+  "all_jobs_successful": true,
+  "local_iterations_baseline": 14612,
+  "local_iterations_gated": 13060,
+  "local_saved": 1552,
+  "local_percent": -10.621407062688201,
+  "gated_states_used": 164,
+  "metrics": {
+    "process_wall_s": {
+      "off_mean": 14.654843750000001,
+      "off_sd": 0.10760717699876193,
+      "off_median": 14.667933000000001,
+      "hybrid_mean": 14.59169225,
+      "hybrid_sd": 0.15100785095176783,
+      "hybrid_median": 14.5853255,
+      "paired_difference_mean": -0.06315150000000003,
+      "paired_difference_sd": 0.0935836874781063,
+      "difference_percent": -0.43092578179144214,
+      "welch_p": 0.3534514776741039,
+      "paired_p": 0.09795049970263565
+    },
+    "standard_os_cpu_s": {
+      "off_mean": 3.99609375,
+      "off_sd": 0.08341467384399462,
+      "off_median": 3.9921875,
+      "hybrid_mean": 4.0703125,
+      "hybrid_sd": 0.08878206161317563,
+      "hybrid_median": 4.0703125,
+      "paired_difference_mean": 0.07421875,
+      "paired_difference_sd": 0.15841139014220448,
+      "difference_percent": 1.8572825024437927,
+      "welch_p": 0.10693950483674937,
+      "paired_p": 0.22672961650159035
+    },
+    "abaqus_cpu_reported_s": {
+      "off_mean": 2.2,
+      "off_sd": 0.09258200997725509,
+      "off_median": 2.2,
+      "hybrid_mean": 2.2874999999999996,
+      "hybrid_sd": 0.06408699444616546,
+      "hybrid_median": 2.3,
+      "paired_difference_mean": 0.08749999999999986,
+      "paired_difference_sd": 0.06408699444616558,
+      "difference_percent": 3.9772727272727026,
+      "welch_p": 0.04753233693958524,
+      "paired_p": 0.006197520580834345
+    }
+  }
+}

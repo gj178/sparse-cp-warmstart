@@ -1,0 +1,380 @@
+{
+  "version": "boundary_confirmatory_fixed96_v1",
+  "frozen_utc": "2026-12-26T10:47:46.542013+00:00",
+  "frozen_before_confirmatory_runs": true,
+  "purpose": "Untouched confirmatory evaluation of classical extrapolation and cosine-gated neural warm starts on a constant aggressive increment grid",
+  "source_manifest": "configs/formal_manifest_v1.json",
+  "source_manifest_sha256": "11ed2c52404e2ea2f3fc79a456b2965030fdfb293c80134fb22d1af57c016527",
+  "selection_rule": {
+    "split": "calibration (never used for v3 gradient updates or early stopping)",
+    "orientations": [
+      "OR042",
+      "OR046",
+      "OR060",
+      "OR063"
+    ],
+    "families": [
+      "M_tension",
+      "M_compression",
+      "C_symmetric",
+      "B_variable",
+      "S_shear",
+      "R_rate"
+    ],
+    "exclude": "IDs in configs/independent_online_v3_calibration.json, which generated gate-fitting counterfactuals",
+    "rule": "within each family-orientation cell, first eligible trajectory in frozen formal manifest order",
+    "outcome_blind": true,
+    "note": "Only split/orientation/family/path duration metadata were inspected before this file was written; no confirmatory ODB labels or solver outcomes were read."
+  },
+  "grid": {
+    "requested_increments": 96,
+    "abaqus_step": "*Static initial=maximum=minimum=duration/96",
+    "states_per_completed_trajectory": 768
+  },
+  "methods": {
+    "persistence": {
+      "mode": "record",
+      "library": "experiments/online_consistent_v3/compiled_online",
+      "description": "previous converged stress sigma0=sigma_t, no predictor override"
+    },
+    "linear_extrapolation_beta1": {
+      "mode": "linear",
+      "beta": 1.0,
+      "library": "D:/lunwen/classical_bin",
+      "formula": "sigma_t + beta*(sigma_t-sigma_{t-1}), persistence for first two increments"
+    },
+    "damped_extrapolation_beta05": {
+      "mode": "linear",
+      "beta": 0.5,
+      "library": "D:/lunwen/classical_bin",
+      "formula": "sigma_t + beta*(sigma_t-sigma_{t-1}), persistence for first two increments"
+    },
+    "neural_cosine_gate": {
+      "seeds": [
+        20261224,
+        20261225,
+        20261226,
+        20261227,
+        20261228
+      ],
+      "mode": "hybrid",
+      "rule": "live DSTRAN tensor cosine <= 0.99",
+      "library": "experiments/online_consistent_v3/compiled_gated",
+      "assets_pattern": "experiments/online_consistent_v3/assets_models/cubic_seed{seed}"
+    }
+  },
+  "outcomes_primary": [
+    "completion status",
+    "exact accepted-state alignment",
+    "total local Newton iterations",
+    "paired state delta hybrid-baseline",
+    "improved/worsened/unchanged trajectory counts"
+  ],
+  "outcomes_tail": [
+    "accepted state count and coverage",
+    "accepted beneficial/harmful/unchanged states",
+    "worst trajectory and orientation",
+    "leave-one-trajectory-out total delta",
+    "orientation-cluster bootstrap"
+  ],
+  "uncertainty": {
+    "trajectory_bootstrap_seed": 20261226,
+    "draws": 10000,
+    "interval": "two-sided 95% percentile"
+  },
+  "analysis_set": {
+    "primary": "complete baseline-intervention pairs with exact (kinc,npt) alignment",
+    "safety": "all 24 trajectories; completion and failure classes reported without exclusion"
+  },
+  "multiple_comparisons": "All five interventions and both classical/damped controls are reported; no confirmatory result may change threshold, beta, grid, or cohort.",
+  "trajectories": [
+    {
+      "trajectory_id": "FV1_0805",
+      "family": "M_tension",
+      "orientation_id": "OR042",
+      "euler_deg": [
+        107.69711047410965,
+        22.988323524532845,
+        9.7050204500556
+      ],
+      "duration_s": 1.4826211570475247,
+      "formal_manifest_order": 804
+    },
+    {
+      "trajectory_id": "FV1_0806",
+      "family": "M_tension",
+      "orientation_id": "OR046",
+      "euler_deg": [
+        87.79464282095432,
+        54.7330389539765,
+        104.50108341872692
+      ],
+      "duration_s": 1.8004086117932585,
+      "formal_manifest_order": 805
+    },
+    {
+      "trajectory_id": "FV1_0807",
+      "family": "M_tension",
+      "orientation_id": "OR060",
+      "euler_deg": [
+        320.68420708179474,
+        10.598533442821816,
+        137.58143205195665
+      ],
+      "duration_s": 0.6953060063340036,
+      "formal_manifest_order": 806
+    },
+    {
+      "trajectory_id": "FV1_0808",
+      "family": "M_tension",
+      "orientation_id": "OR063",
+      "euler_deg": [
+        9.562379568815231,
+        125.97075525744911,
+        119.80312574654818
+      ],
+      "duration_s": 0.8396867794625436,
+      "formal_manifest_order": 807
+    },
+    {
+      "trajectory_id": "FV1_0835",
+      "family": "M_compression",
+      "orientation_id": "OR042",
+      "euler_deg": [
+        107.69711047410965,
+        22.988323524532845,
+        9.7050204500556
+      ],
+      "duration_s": 0.5068472855485935,
+      "formal_manifest_order": 834
+    },
+    {
+      "trajectory_id": "FV1_0836",
+      "family": "M_compression",
+      "orientation_id": "OR046",
+      "euler_deg": [
+        87.79464282095432,
+        54.7330389539765,
+        104.50108341872692
+      ],
+      "duration_s": 0.7511871394808958,
+      "formal_manifest_order": 835
+    },
+    {
+      "trajectory_id": "FV1_0837",
+      "family": "M_compression",
+      "orientation_id": "OR060",
+      "euler_deg": [
+        320.68420708179474,
+        10.598533442821816,
+        137.58143205195665
+      ],
+      "duration_s": 1.6786317387141187,
+      "formal_manifest_order": 836
+    },
+    {
+      "trajectory_id": "FV1_0838",
+      "family": "M_compression",
+      "orientation_id": "OR063",
+      "euler_deg": [
+        9.562379568815231,
+        125.97075525744911,
+        119.80312574654818
+      ],
+      "duration_s": 1.8642188785769571,
+      "formal_manifest_order": 837
+    },
+    {
+      "trajectory_id": "FV1_0859",
+      "family": "C_symmetric",
+      "orientation_id": "OR042",
+      "euler_deg": [
+        107.69711047410965,
+        22.988323524532845,
+        9.7050204500556
+      ],
+      "duration_s": 5.666981568993689,
+      "formal_manifest_order": 858
+    },
+    {
+      "trajectory_id": "FV1_0860",
+      "family": "C_symmetric",
+      "orientation_id": "OR046",
+      "euler_deg": [
+        87.79464282095432,
+        54.7330389539765,
+        104.50108341872692
+      ],
+      "duration_s": 4.705386171462616,
+      "formal_manifest_order": 859
+    },
+    {
+      "trajectory_id": "FV1_0861",
+      "family": "C_symmetric",
+      "orientation_id": "OR060",
+      "euler_deg": [
+        320.68420708179474,
+        10.598533442821816,
+        137.58143205195665
+      ],
+      "duration_s": 6.9465671548438435,
+      "formal_manifest_order": 860
+    },
+    {
+      "trajectory_id": "FV1_0862",
+      "family": "C_symmetric",
+      "orientation_id": "OR063",
+      "euler_deg": [
+        9.562379568815231,
+        125.97075525744911,
+        119.80312574654818
+      ],
+      "duration_s": 2.45010179219254,
+      "formal_manifest_order": 861
+    },
+    {
+      "trajectory_id": "FV1_0891",
+      "family": "B_variable",
+      "orientation_id": "OR042",
+      "euler_deg": [
+        107.69711047410965,
+        22.988323524532845,
+        9.7050204500556
+      ],
+      "duration_s": 3.6391781787739035,
+      "formal_manifest_order": 890
+    },
+    {
+      "trajectory_id": "FV1_0892",
+      "family": "B_variable",
+      "orientation_id": "OR046",
+      "euler_deg": [
+        87.79464282095432,
+        54.7330389539765,
+        104.50108341872692
+      ],
+      "duration_s": 4.837183829997121,
+      "formal_manifest_order": 891
+    },
+    {
+      "trajectory_id": "FV1_0893",
+      "family": "B_variable",
+      "orientation_id": "OR060",
+      "euler_deg": [
+        320.68420708179474,
+        10.598533442821816,
+        137.58143205195665
+      ],
+      "duration_s": 3.450566776989911,
+      "formal_manifest_order": 892
+    },
+    {
+      "trajectory_id": "FV1_0894",
+      "family": "B_variable",
+      "orientation_id": "OR063",
+      "euler_deg": [
+        9.562379568815231,
+        125.97075525744911,
+        119.80312574654818
+      ],
+      "duration_s": 3.2109381787269635,
+      "formal_manifest_order": 893
+    },
+    {
+      "trajectory_id": "FV1_0923",
+      "family": "S_shear",
+      "orientation_id": "OR042",
+      "euler_deg": [
+        107.69711047410965,
+        22.988323524532845,
+        9.7050204500556
+      ],
+      "duration_s": 1.0189120124956987,
+      "formal_manifest_order": 922
+    },
+    {
+      "trajectory_id": "FV1_0924",
+      "family": "S_shear",
+      "orientation_id": "OR046",
+      "euler_deg": [
+        87.79464282095432,
+        54.7330389539765,
+        104.50108341872692
+      ],
+      "duration_s": 1.8508675749370191,
+      "formal_manifest_order": 923
+    },
+    {
+      "trajectory_id": "FV1_0925",
+      "family": "S_shear",
+      "orientation_id": "OR060",
+      "euler_deg": [
+        320.68420708179474,
+        10.598533442821816,
+        137.58143205195665
+      ],
+      "duration_s": 1.7193463232848838,
+      "formal_manifest_order": 924
+    },
+    {
+      "trajectory_id": "FV1_0926",
+      "family": "S_shear",
+      "orientation_id": "OR063",
+      "euler_deg": [
+        9.562379568815231,
+        125.97075525744911,
+        119.80312574654818
+      ],
+      "duration_s": 1.2796753164284178,
+      "formal_manifest_order": 925
+    },
+    {
+      "trajectory_id": "FV1_0947",
+      "family": "R_rate",
+      "orientation_id": "OR042",
+      "euler_deg": [
+        107.69711047410965,
+        22.988323524532845,
+        9.7050204500556
+      ],
+      "duration_s": 2.7718531620917073,
+      "formal_manifest_order": 946
+    },
+    {
+      "trajectory_id": "FV1_0948",
+      "family": "R_rate",
+      "orientation_id": "OR046",
+      "euler_deg": [
+        87.79464282095432,
+        54.7330389539765,
+        104.50108341872692
+      ],
+      "duration_s": 1.2395674918361268,
+      "formal_manifest_order": 947
+    },
+    {
+      "trajectory_id": "FV1_0949",
+      "family": "R_rate",
+      "orientation_id": "OR060",
+      "euler_deg": [
+        320.68420708179474,
+        10.598533442821816,
+        137.58143205195665
+      ],
+      "duration_s": 2.3806911017026584,
+      "formal_manifest_order": 948
+    },
+    {
+      "trajectory_id": "FV1_0950",
+      "family": "R_rate",
+      "orientation_id": "OR063",
+      "euler_deg": [
+        9.562379568815231,
+        125.97075525744911,
+        119.80312574654818
+      ],
+      "duration_s": 0.4802387493766597,
+      "formal_manifest_order": 949
+    }
+  ]
+}
