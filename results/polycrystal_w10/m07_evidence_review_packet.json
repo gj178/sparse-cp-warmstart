@@ -1,0 +1,102 @@
+{
+  "schema_version": "polycrystal_w10_m07_review_packet_v1",
+  "status": "internal_evidence_review_complete_independent_signatures_pending",
+  "review_roles": [
+    "R2_mechanics",
+    "R3_statistics_ML",
+    "R4_scope_resources"
+  ],
+  "claim_boundary": {
+    "supported": [
+      "poly train-only normalization and poly retraining improve accepted-increment accuracy on five A-uniform RVE uniaxial pilot",
+      "real inner crystal-plasticity Newton work reduced in paired W8 and W9 runs",
+      "compact GRU32 plus once-per-increment cache plus silent mode removes most inference overhead"
+    ],
+    "not_supported": [
+      "universal or multi-path acceleration",
+      "robust end-to-end CPU/wall gain on untouched A002 (26 vs25 s CPU, single run)",
+      "five-seed compact student stability yet (D08 running)",
+      "thread/rejection/restart safety signed by R2"
+    ],
+    "exploratory_only": [
+      "W8/W9 results",
+      "FINAL-A-001 and FINAL-A-002 consumed for method development/confirmation of one chosen variant; never recycled as untouched"
+    ]
+  },
+  "reviews": [
+    {
+      "task": "M01-M04 scope and RVE/BC",
+      "R2_status": "pending_signature",
+      "evidence": [
+        "docs/polycrystal_w5/patch_and_uniaxial_macro_stress_zh.md",
+        "results/polycrystal_w5/patch_test_result.json"
+      ],
+      "finding": "elastic periodic patch passed all checks; full coarse uniaxial tension/compression periodic solves complete"
+    },
+    {
+      "task": "M05 mesh/RVE convergence",
+      "R2_status": "pending_signature",
+      "evidence": [
+        "results/polycrystal_w6/r2_uniaxial_gate_review_packet.json",
+        "results/polycrystal_w6/uniaxial_validation_analysis.json"
+      ],
+      "finding": "W6 medium/fine/I1-I3 runs complete; proposed path-specific gate remains unsigned; no blanket old-gate claim"
+    },
+    {
+      "task": "M06/D03 split",
+      "R3_status": "pending_signature",
+      "evidence": [
+        "results/polycrystal_w6/m06_candidate_pool_manifest.json",
+        "results/polycrystal_w8/d03_frozen_split.json"
+      ],
+      "finding": "60 candidate slots and 5 activated pilot RVE disjoint; A001/A002 already opened and excluded from future confirmatory count"
+    },
+    {
+      "task": "S04 parity",
+      "R2_status": "pending_signature",
+      "evidence": [
+        "results/polycrystal_w7/s04_online_parity.json",
+        "results/polycrystal_w8/fortran_poly_parity.json"
+      ],
+      "finding": "record parity max abs 6.71e-5 single model and <=5.33e-5 five-model; passes 1e-4 MPa engineering parity"
+    },
+    {
+      "task": "D04/D05/D06 method evidence",
+      "R3_status": "pending_signature",
+      "evidence": [
+        "results/polycrystal_w8/evaluation/increment_metrics.json",
+        "results/polycrystal_w9/optimization_summary.json"
+      ],
+      "finding": "five GRU64 reproduce; pointwise sparse MLP rejected; GRU32+once cache+silent selected on calibration, final002 single run near CPU parity"
+    }
+  ],
+  "go_forward_rules": [
+    "freeze W8/W9 models/cache/silent choices for W10-W11 inference comparison",
+    "cancel further pointwise MLP width/depth and damping/gate search",
+    "complete D08 five compact seeds, S06 state/counter checks, D09 multipath capture, D07 power before any new final outcomes",
+    "positive engineering claim requires repeated paired CPU/wall CI excluding zero; otherwise boundary/method report"
+  ],
+  "signatures": {
+    "R2_mechanics": {
+      "reviewer": null,
+      "decision": "pending",
+      "date": null
+    },
+    "R3_statistics_ML": {
+      "reviewer": null,
+      "decision": "pending",
+      "date": null
+    },
+    "R4_scope_resources": {
+      "reviewer": null,
+      "decision": "pending",
+      "date": null
+    }
+  },
+  "source_lineage": {
+    "results/polycrystal_w8/d03_frozen_split.json": "d1665bfca98d1df2d132d33b73dcce45a268b15a4782f5e3676c8ee36e594598",
+    "results/polycrystal_w9/optimization_summary.json": "b69b5facc6e7d5f99d3dcb161dd95e0753f3d5fd4579dc31863f1cfdb7f7c2e2",
+    "results/polycrystal_w6/r3_pilot_variance_design.json": "ff15dddbf61c8ba127973835ac1e82430c917e0d416ae25501462f78f405c972",
+    "docs/polycrystal_task_tracker.csv": "51dcb308f7f928dde74706ad1a1762f8cf4ee32762d0af996da84543006bdcd0"
+  }
+}

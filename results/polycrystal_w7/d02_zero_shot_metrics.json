@@ -1,0 +1,91 @@
+{
+  "schema_version": "polycrystal_w7_d02_zero_shot_v1",
+  "status": "evaluated_frozen_pretrained_v3_models_no_tuning",
+  "trajectory": "DEV-R0-UNIAXIAL",
+  "role": "development_zero_shot_not_final_test",
+  "rows_sequences": 13824,
+  "time_increments": 25,
+  "per_model": {
+    "cubic_seed20261224": {
+      "model_sha256": "40fd704ac535947d24389bac6f9d3e5808541f81c1d8283bad29f851cb46f079",
+      "best_epoch": 154,
+      "component_RMSE_MPa": 1.8027016769097683,
+      "component_MAE_MPa": 1.0774164144681897,
+      "vector_L2_RMSE_MPa": 4.415699266888512,
+      "mises_of_error_RMSE_MPa": 6.391198583100965,
+      "max_abs_component_error_MPa": 19.665357686579227,
+      "prediction_max_abs_MPa": 42.136287689208984,
+      "all_finite": true
+    },
+    "cubic_seed20261225": {
+      "model_sha256": "6d9698d32be4a98c5d48314b40e7b22659635dab24c776a9cb863f229a7a32e6",
+      "best_epoch": 232,
+      "component_RMSE_MPa": 1.7461632887605372,
+      "component_MAE_MPa": 1.0373997419913374,
+      "vector_L2_RMSE_MPa": 4.277209065043478,
+      "mises_of_error_RMSE_MPa": 6.241859283221503,
+      "max_abs_component_error_MPa": 16.65300464630127,
+      "prediction_max_abs_MPa": 41.412662506103516,
+      "all_finite": true
+    },
+    "cubic_seed20261226": {
+      "model_sha256": "8c94a53c3f02b271649455dbb63b4345fe21746301cdb174a2cfe710d938984e",
+      "best_epoch": 213,
+      "component_RMSE_MPa": 1.7133813052812912,
+      "component_MAE_MPa": 0.9921110072779274,
+      "vector_L2_RMSE_MPa": 4.196909932762976,
+      "mises_of_error_RMSE_MPa": 6.0605403954090535,
+      "max_abs_component_error_MPa": 17.00103521347046,
+      "prediction_max_abs_MPa": 41.57932662963867,
+      "all_finite": true
+    },
+    "cubic_seed20261227": {
+      "model_sha256": "bd058f7d024be45dfff1c19ffba05c716a35bee817a7f37d050f6656ba1c3679",
+      "best_epoch": 160,
+      "component_RMSE_MPa": 1.8080601818108166,
+      "component_MAE_MPa": 1.106266886120701,
+      "vector_L2_RMSE_MPa": 4.428824869680283,
+      "mises_of_error_RMSE_MPa": 6.275981626735832,
+      "max_abs_component_error_MPa": 16.710898876190186,
+      "prediction_max_abs_MPa": 43.16145706176758,
+      "all_finite": true
+    },
+    "cubic_seed20261228": {
+      "model_sha256": "6be519233d66c24ef2d81823cd0f7ea36624b5a323c06add38c57c5ca6f7d6a2",
+      "best_epoch": 216,
+      "component_RMSE_MPa": 1.6794714076162285,
+      "component_MAE_MPa": 0.9876996835456235,
+      "vector_L2_RMSE_MPa": 4.113847986253579,
+      "mises_of_error_RMSE_MPa": 5.965602461313192,
+      "max_abs_component_error_MPa": 16.47402286529541,
+      "prediction_max_abs_MPa": 40.71245193481445,
+      "all_finite": true
+    }
+  },
+  "ensemble_mean_five": {
+    "model_names": [
+      "cubic_seed20261224",
+      "cubic_seed20261225",
+      "cubic_seed20261226",
+      "cubic_seed20261227",
+      "cubic_seed20261228"
+    ],
+    "component_RMSE_MPa": 1.633505846361667,
+    "component_MAE_MPa": 0.8930504069263389,
+    "vector_L2_RMSE_MPa": 4.001255815439257,
+    "mises_of_error_RMSE_MPa": 5.815571364733675,
+    "max_abs_component_error_MPa": 16.51614236831665,
+    "prediction_max_abs_MPa": 41.800437927246094,
+    "all_finite": true
+  },
+  "persistence_zero_increment": {
+    "component_RMSE_MPa": 4.838825384394223,
+    "component_MAE_MPa": 2.6698253420625964,
+    "vector_L2_RMSE_MPa": 11.852653146192518,
+    "mises_of_error_RMSE_MPa": 13.761703770145031,
+    "max_abs_component_error_MPa": 47.0468635559082,
+    "prediction_max_abs_MPa": 0.0,
+    "all_finite": true
+  },
+  "interpretation": "Frozen five cubic GRU v3 models trained only on single-cell data are applied unchanged to accepted polycrystal trajectories. Zero-shot accuracy is descriptive on one development RVE; no retraining/tuning or final-test claim."
+}

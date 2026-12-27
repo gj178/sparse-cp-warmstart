@@ -1,0 +1,118 @@
+{
+  "schema_version": "polycrystal_w16_optimization_summary_v1",
+  "status": "calibration_and_validation_only_no_final",
+  "per_path_validation": {
+    "mean_sd": {
+      "tension": {
+        "mean": 1.526550555229187,
+        "sd": 0.07170115772165421
+      },
+      "compression": {
+        "mean": 1.553706908226013,
+        "sd": 0.034256814755797116
+      },
+      "shear": {
+        "mean": 1.2729291915893555,
+        "sd": 0.03266601952503051
+      }
+    },
+    "five_seed_ensemble": {
+      "tension": 1.4349952213920434,
+      "compression": 1.465090423365195,
+      "shear": 1.1841715400237962
+    },
+    "inherited_five_reference": {
+      "tension": 1.646812672079721,
+      "compression": 1.6669960222253448,
+      "shear": 1.396456646522835
+    }
+  },
+  "real_newton_calibration_routed": [
+    {
+      "path": "tension",
+      "expert": "W16 path-specific compact GRU32 best validation seed",
+      "local_change_percent": -9.954251014498118,
+      "off_cpu_s": 26.0,
+      "hybrid_cpu_s": 33.0,
+      "off_wall_s": 31.0,
+      "hybrid_wall_s": 37.0,
+      "global_iters": 42
+    },
+    {
+      "path": "compression",
+      "expert": "W16 path-specific compact GRU32 best validation seed",
+      "local_change_percent": -9.953054648977638,
+      "off_cpu_s": 26.0,
+      "hybrid_cpu_s": 33.0,
+      "off_wall_s": 30.0,
+      "hybrid_wall_s": 37.0,
+      "global_iters": 42
+    },
+    {
+      "path": "shear",
+      "expert": "W16 path-specific compact GRU32 best validation seed",
+      "local_change_percent": -7.096283744451336,
+      "off_cpu_s": 22.0,
+      "hybrid_cpu_s": 30.0,
+      "off_wall_s": 25.0,
+      "hybrid_wall_s": 33.0,
+      "global_iters": 35
+    },
+    {
+      "path": "nonprop",
+      "expert": "W14 five-student ensemble alpha0.25 + pre-inference mean-abs-SDV gate",
+      "local_change_percent": -0.872259028661084,
+      "off_cpu_s": 50.0,
+      "hybrid_cpu_s": 64.0,
+      "off_wall_s": 59.0,
+      "hybrid_wall_s": 72.0,
+      "global_iters": 83
+    }
+  ],
+  "alternating_silent_timing_calibration_tension": {
+    "historical_candidate_actual": "W9 distilled GRU32 seed20261224 cached asset loaded by W10; not the W16 path expert",
+    "superseded_for_w16_claims_by": "results/polycrystal_w19/tension_matched_timing_report.json",
+    "pairs": 3,
+    "optimized_cpu_s": [
+      26.0,
+      26.0,
+      25.0
+    ],
+    "off_cpu_s": [
+      25.0,
+      26.0,
+      25.0
+    ],
+    "mean_optimized_cpu_s": 25.666666666666668,
+    "mean_off_cpu_s": 25.333333333333332,
+    "mean_cpu_overhead_s": 0.3333333333333333,
+    "optimized_wall_s": [
+      30.0,
+      30.0,
+      30.0
+    ],
+    "off_wall_s": [
+      29.0,
+      29.0,
+      29.0
+    ],
+    "mean_wall_overhead_s": 1.0,
+    "fixed_counters_identical_all_runs": true,
+    "fixed_counters": {
+      "accepted_states": 345600,
+      "accepted_local_newton_work": 3846334,
+      "cache_hits": 552960,
+      "cache_misses": 345600,
+      "predictor_calls": 898560
+    }
+  },
+  "conclusions": {
+    "path_specific_compact_experts_validation_improve_inherited_all_three": true,
+    "calibration_local_newton_positive_all_four_paths": true,
+    "engineering_cpu_gain_calibration_all_paths": false,
+    "repeated_silent_fixed_counter_timing_net_gain": false,
+    "E01_final_freeze": false,
+    "E02_final_run": false
+  },
+  "scope": "Nonfinal validation/calibration only. Known path label routes experts. No production grid, final RVE or general speed claim."
+}

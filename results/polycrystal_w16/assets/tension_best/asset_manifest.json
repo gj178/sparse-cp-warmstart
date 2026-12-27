@@ -1,0 +1,10 @@
+{
+  "schema_version": "polycrystal_w16_asset_v1",
+  "kind": "path_compact_gru32",
+  "path_key": "tension",
+  "selected_seed": 20261224,
+  "selection": "lowest validation component RMSE among five seeds",
+  "model_sha256": "f7d3dc95314c25700ea72cc25acb7921ffbaa883d832efef607568a193ff4475",
+  "gru_model_0_bin_sha256": "d3b9ed239c7da6f82a44d7974522e33736a9737775d266077a23a2da99cdcbfb",
+  "residual_normalizer_bin_sha256": "d34dbfe5c3019fd8305f9a33a06f54f5eff9498cada10b4ed34cce3e28857103"
+}

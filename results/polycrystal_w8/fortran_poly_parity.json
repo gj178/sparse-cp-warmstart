@@ -1,0 +1,35 @@
+{
+  "schema_version": "polycrystal_w8_fortran_parity_v1",
+  "status": "compared_real_abaqus_record_to_python_ensemble_replay",
+  "model": "five polycrystal-trained GRUs + D03 train-only normalizer exported through streaming ABI",
+  "frame_conversion": "Python crystal-frame ensemble increment rotated to global with G^T d G, matching Fortran log",
+  "cases": [
+    {
+      "label": "cal_rec",
+      "rve_id": "PC-RVE-CALIBRATION-A-001",
+      "log_sha256": "0cced734a0742871b99ff162bbaab1e96047cb5ada953a8e3be4effbb0fbdbfd",
+      "rows": 345600,
+      "components": 2073600,
+      "max_abs_component_difference_MPa": 5.332925023804336e-05,
+      "RMSE_component_difference_MPa": 5.102455936636731e-06,
+      "mean_abs_component_difference_MPa": 3.692955695661097e-06,
+      "pearson": 0.999999999999528,
+      "all_finite": true,
+      "passes_1e_minus_4_MPa": true
+    },
+    {
+      "label": "final_rec",
+      "rve_id": "PC-RVE-FINAL-A-001",
+      "log_sha256": "eb4035120d5ea40581b1ab0724de91fad0c24724da5ed64776bff46bc277b357",
+      "rows": 345600,
+      "components": 2073600,
+      "max_abs_component_difference_MPa": 5.073987286274839e-05,
+      "RMSE_component_difference_MPa": 5.182824093243549e-06,
+      "mean_abs_component_difference_MPa": 3.7210036985759385e-06,
+      "pearson": 0.9999999999994503,
+      "all_finite": true,
+      "passes_1e_minus_4_MPa": true
+    }
+  ],
+  "interpretation": "Checks asset export/normalizer/multi-member ABI before interpreting real Newton iterations. This is numerical parity, not accuracy or speed."
+}

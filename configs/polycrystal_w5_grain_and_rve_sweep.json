@@ -1,0 +1,15 @@
+{
+  "schema_version": "polycrystal_w5_grain_independent_rve_sweep_v1",
+  "study_id": "PC-W5-GRAIN-RVE-SENSITIVITY-V1",
+  "status": "coarse_mesh_fixed_protocol_sensitivity_and_independent_replicate",
+  "protocol": "Same W45_PBC_TENSION periodic macro-strain ramp as M05: Hxx=0.02*t, Hyy=Hzz=-0.006*t, others zero; N=12, C3D8, 298 K, offline Oxford material 11.",
+  "purpose": "Probe grain-count sensitivity (30/60/100 at fixed coarse discretization) and one independent 30-grain morphology/orientation replicate. These are not final evaluation pools or enough replicates for RVE representativeness.",
+  "cases": [
+    {"case_id": "GC-RVE030-C12", "role": "original_30_reference", "grain_count": 30, "seed_relation": "W2 fixed master seed 20261227 and orientation seed 2026122701; result already W45 coarse periodic tension", "reuse_existing": true},
+    {"case_id": "GC-RVE060-C12", "role": "grain_count_60", "grain_count": 60, "seed_relation": "same master seed; 30 sites are prefix, additional 30 sites refine morphology", "base_deck": "experiments/polycrystal_w2/candidates/PC-W2-RVE060-C12_C3D8.inp", "base_deck_sha256": "464a99bff25fb50d889ec69238f34f5d4b2583df0b574796114d4c5cc029e31d"},
+    {"case_id": "GC-RVE100-C12", "role": "grain_count_100", "grain_count": 100, "seed_relation": "same master seed; nested nucleation sites", "base_deck": "experiments/polycrystal_w2/candidates/PC-W2-RVE100-C12_C3D8.inp", "base_deck_sha256": "32b26f4039b50211e7f192e9041eb0f25195960e92240b2a5d53981aedc30d0c"},
+    {"case_id": "IND-RVE030-I1-C12", "role": "independent_30_replicate", "grain_count": 30, "morphology_seed": 20269901, "orientation_seed": 20269902, "seed_relation": "fresh seeds outside W1-W45 and M06 reserved lists; not used for any fitting or earlier result", "base_deck": "experiments/polycrystal_w5/independent/PC-W5-IND-RVE030-I1_C3D8.inp"}
+  ],
+  "metrics": ["completed/errors/cutbacks", "final axial generalized reaction and mean S11", "final mean/p95/p99/max Mises", "mean/max abs SDV", "relative difference from original 30-grain reference"],
+  "limits": ["one realization per grain count", "grain-count sites nested for 30/60/100, so not independent sampling variance across counts", "independent replicate is only one alternate 30-grain realization", "coarse mesh sensitivity itself unresolved for extreme stats"]
+}

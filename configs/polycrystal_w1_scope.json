@@ -1,0 +1,102 @@
+{
+  "schema_version": "polycrystal_scope_v1",
+  "scope_id": "PC-CU-W1-M01",
+  "title": "Three-dimensional FCC copper polycrystal neural warm-start study",
+  "status": "artifact_frozen_for_independent_W1_review",
+  "research_questions": [
+    "Can the existing single-cell GRU, gated GRU, and sparse residual predictors transfer zero-shot to live three-dimensional polycrystal UMAT trajectories?",
+    "After leak-free retraining on polycrystal live trajectories, do neural initial guesses reduce local Newton work relative to a strong classical initial-guess baseline?",
+    "When local work changes, does it translate into global Newton convergence, completion rate, end-to-end wall/CPU time, or parallel scaling?"
+  ],
+  "material_and_model": {
+    "name": "commercial pure copper",
+    "phase": "single-phase FCC",
+    "solver": "Abaqus/Standard 2024 with licensed Oxford CrystalPlasticity UMAT",
+    "native_material_id": 11,
+    "abaqus_props_order": [
+      "phi1_deg",
+      "Phi_deg",
+      "phi2_deg",
+      "feature_grain_id",
+      "native_oxford_material_id",
+      "read_from_props_flag"
+    ],
+    "slip_systems": 12,
+    "slip_family": "{111}<110>",
+    "elastic_constants_MPa": {
+      "C11": 170000.0,
+      "C12": 124000.0,
+      "C44": 75000.0
+    },
+    "slip_law": {
+      "model_id": 3,
+      "name": "power law",
+      "gamma_dot_0_per_s": 0.001,
+      "rate_sensitivity_exponent_n": 20.0,
+      "geometric_factor_gf": 0.2,
+      "initial_crss_MPa": 1.0,
+      "burgers_vector_um": 0.000256
+    },
+    "hardening": {
+      "model_id": 5,
+      "name": "Kocks-Mecking total dislocation density",
+      "k1": 0.06,
+      "k2": 35.0,
+      "q1": 1.35,
+      "q2": 1.2,
+      "initial_ssd_density_code_value": 14.98
+    },
+    "numerics": {
+      "stateupdate": 0,
+      "predictor": 0,
+      "phi": 0.0,
+      "maxxcr": 0.0,
+      "local_stress_tolerance_MPa": 1e-8,
+      "outer_tau_c_tolerance": 0.0001,
+      "max_local_iterations": 200,
+      "requested_cutback_factor": 0.5,
+      "pastefront": 0.0,
+      "openmp_or_gnd_backstress_models_enabled": false
+    },
+    "parameter_provenance": "Copied upstream numerical starting values for Oxford material id 11; they are not laboratory-calibrated to a new copper batch."
+  },
+  "thermal_and_kinematic_scope": {
+    "temperature_K": 298.0,
+    "constant_temperature": true,
+    "thermal_expansion_coefficients": [0.0, 0.0, 0.0],
+    "creep_model": 0,
+    "irradiation_model": 0,
+    "backstress_model": 0,
+    "strain_gradient_gnd_model": 0,
+    "geometric_nonlinearity": true
+  },
+  "frozen_texture_hypotheses": {
+    "measurement_status": "No EBSD texture of a physical specimen is supplied; these are predeclared statistical candidates, not a claim about a measured batch.",
+    "candidate_A": "statistically isotropic i.i.d. Haar-uniform SO(3) orientations",
+    "candidate_B": "weak cube-modulated mixture: 30 percent cube-near via isotropic Gaussian rotation vectors with standard deviation 0.20 rad in each axis, 70 percent Haar background",
+    "decision_rule": "Both candidates share one morphology and are frozen before any mechanical outcome. Candidate A is the reference texture assumption; candidate B is the texture-sensitivity candidate. Replace only with a documented pre-outcome revision if measured EBSD becomes available."
+  },
+  "scientific_boundary": {
+    "in_scope": [
+      "three-dimensional periodic single-phase FCC RVEs with grain-scale orientation heterogeneity",
+      "isothermal quasi-static monotonic and non-proportional cyclic crystal plasticity within the Oxford power-law/Kocks-Mecking model",
+      "zero-shot evaluation followed by retraining on separate polycrystal RVE pools",
+      "local Newton, global Newton, completion, end-to-end cost, and thread-scaling endpoints"
+    ],
+    "excluded": [
+      "damage, fracture, void growth, or failure-induced softening",
+      "twinning, martensitic transformation, precipitation, or multiphase interfaces",
+      "temperature changes, creep, irradiation, or thermo-mechanical coupling",
+      "strain-gradient/GND and backstress extensions",
+      "grain growth, recrystallization, or microstructure evolution",
+      "claims about a physical copper product, component scale, or unmeasured texture"
+    ],
+    "claim_limit": "No positive transfer, retraining, convergence, or speed claim is made in W1; these documents freeze scope and inputs only."
+  },
+  "review": {
+    "prepared_by_role": "R1",
+    "required_reviewers": ["R2 mechanics", "R3 machine learning/statistics", "R4 project lead"],
+    "independent_review_status": "pending",
+    "note": "Machine checks verify file consistency only and do not substitute for the required human sign-offs."
+  }
+}

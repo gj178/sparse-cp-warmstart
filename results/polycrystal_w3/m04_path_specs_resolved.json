@@ -1,0 +1,712 @@
+{
+  "schema_version": "polycrystal_m04_paths_resolved_v1",
+  "protocol_id": "PC-W3-M04-DISP-V1",
+  "status": "w3_provisional_displacement_paths_for_implementation_validation_not_frozen_final_protocol",
+  "config": "configs/polycrystal_w3_m04_displacement_paths.json",
+  "config_sha256": "a2afebaff064b44cdcead40d90f5308d57183c99a0476602f13498088efa8b0e",
+  "base_deck": "experiments/polycrystal_w2/candidates/PC-W2-RVE030-C12_C3D8.inp",
+  "base_deck_sha256": "6817c817fd3bf0e12d3f61f79e2e7e262e699c80ca4637e932b6210949192b1b",
+  "amplitudes": {
+    "W3_RAMP": {
+      "name": "W3_RAMP",
+      "definition": {
+        "name": "W3_RAMP",
+        "kind": "tabular",
+        "points": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.1,
+            0.1
+          ],
+          [
+            0.2,
+            0.2
+          ],
+          [
+            0.3,
+            0.3
+          ],
+          [
+            0.4,
+            0.4
+          ],
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0.6,
+            0.6
+          ],
+          [
+            0.7,
+            0.7
+          ],
+          [
+            0.8,
+            0.8
+          ],
+          [
+            0.9,
+            0.9
+          ],
+          [
+            1.0,
+            1.0
+          ]
+        ]
+      },
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.1
+        ],
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.3,
+          0.3
+        ],
+        [
+          0.4,
+          0.4
+        ],
+        [
+          0.5,
+          0.5
+        ],
+        [
+          0.6,
+          0.6
+        ],
+        [
+          0.7,
+          0.7
+        ],
+        [
+          0.8,
+          0.8
+        ],
+        [
+          0.9,
+          0.9
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    "W3_AX_COS": {
+      "name": "W3_AX_COS",
+      "definition": {
+        "name": "W3_AX_COS",
+        "kind": "one_minus_cos",
+        "time_period": 1.0,
+        "meaning": "normalized (1-cos(2*pi*t)); ranges 0 to 2"
+      },
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.05,
+          0.04894348370484647
+        ],
+        [
+          0.1,
+          0.19098300562505255
+        ],
+        [
+          0.15000000000000002,
+          0.412214747707527
+        ],
+        [
+          0.2,
+          0.6909830056250525
+        ],
+        [
+          0.25,
+          0.9999999999999999
+        ],
+        [
+          0.30000000000000004,
+          1.3090169943749475
+        ],
+        [
+          0.35000000000000003,
+          1.587785252292473
+        ],
+        [
+          0.4,
+          1.8090169943749475
+        ],
+        [
+          0.45,
+          1.9510565162951536
+        ],
+        [
+          0.5,
+          2.0
+        ],
+        [
+          0.55,
+          1.9510565162951536
+        ],
+        [
+          0.6000000000000001,
+          1.8090169943749472
+        ],
+        [
+          0.65,
+          1.5877852522924734
+        ],
+        [
+          0.7000000000000001,
+          1.3090169943749475
+        ],
+        [
+          0.75,
+          1.0000000000000002
+        ],
+        [
+          0.8,
+          0.6909830056250528
+        ],
+        [
+          0.8500000000000001,
+          0.4122147477075263
+        ],
+        [
+          0.9,
+          0.19098300562505266
+        ],
+        [
+          0.9500000000000001,
+          0.04894348370484647
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    "W3_LAT_SIN": {
+      "name": "W3_LAT_SIN",
+      "definition": {
+        "name": "W3_LAT_SIN",
+        "kind": "sine",
+        "time_period": 1.0,
+        "meaning": "normalized sin(2*pi*t); ranges -1 to 1"
+      },
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.05,
+          0.3090169943749474
+        ],
+        [
+          0.1,
+          0.5877852522924731
+        ],
+        [
+          0.15000000000000002,
+          0.8090169943749475
+        ],
+        [
+          0.2,
+          0.9510565162951535
+        ],
+        [
+          0.25,
+          1.0
+        ],
+        [
+          0.30000000000000004,
+          0.9510565162951535
+        ],
+        [
+          0.35000000000000003,
+          0.8090169943749475
+        ],
+        [
+          0.4,
+          0.5877852522924732
+        ],
+        [
+          0.45,
+          0.3090169943749475
+        ],
+        [
+          0.5,
+          0.0
+        ],
+        [
+          0.55,
+          -0.30901699437494773
+        ],
+        [
+          0.6000000000000001,
+          -0.5877852522924734
+        ],
+        [
+          0.65,
+          -0.8090169943749473
+        ],
+        [
+          0.7000000000000001,
+          -0.9510565162951535
+        ],
+        [
+          0.75,
+          -1.0
+        ],
+        [
+          0.8,
+          -0.9510565162951536
+        ],
+        [
+          0.8500000000000001,
+          -0.809016994374947
+        ],
+        [
+          0.9,
+          -0.5877852522924734
+        ],
+        [
+          0.9500000000000001,
+          -0.3090169943749477
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ]
+    }
+  },
+  "paths": [
+    {
+      "id": "W3_TENSION",
+      "family": "tension",
+      "step_name": "W3_TENSION",
+      "description": "Monotonic displacement-controlled uniaxial-stress-intended tension on the x faces with three lower symmetry planes.",
+      "time_period": 1.0,
+      "resolution": 12,
+      "common_step": {
+        "max_increments": 10000,
+        "initial_increment": 0.01,
+        "minimum_increment": 1e-08,
+        "maximum_increment": 0.05
+      },
+      "prescriptions": [
+        {
+          "set": "W3_XMIN",
+          "dof": 1,
+          "value": 0.0,
+          "amplitude": null
+        },
+        {
+          "set": "W3_XMAX",
+          "dof": 1,
+          "value": 0.02,
+          "amplitude": "W3_RAMP"
+        },
+        {
+          "set": "W3_YMIN",
+          "dof": 2,
+          "value": 0.0,
+          "amplitude": null
+        },
+        {
+          "set": "W3_ZMIN",
+          "dof": 3,
+          "value": 0.0,
+          "amplitude": null
+        }
+      ],
+      "expected_endpoint_displacements": {
+        "W3_XMIN:1": 0.0,
+        "W3_XMAX:1": 0.02,
+        "W3_YMIN:2": 0.0,
+        "W3_ZMIN:3": 0.0
+      },
+      "history_sets": [
+        {
+          "set": "W3_XMAX",
+          "components": "RF1, U1"
+        }
+      ],
+      "mechanics_target": {
+        "nominal_axial_strain_end": 0.02,
+        "loaded_face": "W3_XMAX",
+        "direction": 1,
+        "sign": "positive"
+      }
+    },
+    {
+      "id": "W3_COMPRESSION",
+      "family": "compression",
+      "step_name": "W3_COMPRESSION",
+      "description": "Monotonic displacement-controlled uniaxial-stress-intended compression on the x faces with three lower symmetry planes.",
+      "time_period": 1.0,
+      "resolution": 12,
+      "common_step": {
+        "max_increments": 10000,
+        "initial_increment": 0.01,
+        "minimum_increment": 1e-08,
+        "maximum_increment": 0.05
+      },
+      "prescriptions": [
+        {
+          "set": "W3_XMIN",
+          "dof": 1,
+          "value": 0.0,
+          "amplitude": null
+        },
+        {
+          "set": "W3_XMAX",
+          "dof": 1,
+          "value": -0.02,
+          "amplitude": "W3_RAMP"
+        },
+        {
+          "set": "W3_YMIN",
+          "dof": 2,
+          "value": 0.0,
+          "amplitude": null
+        },
+        {
+          "set": "W3_ZMIN",
+          "dof": 3,
+          "value": 0.0,
+          "amplitude": null
+        }
+      ],
+      "expected_endpoint_displacements": {
+        "W3_XMIN:1": 0.0,
+        "W3_XMAX:1": -0.02,
+        "W3_YMIN:2": 0.0,
+        "W3_ZMIN:3": 0.0
+      },
+      "history_sets": [
+        {
+          "set": "W3_XMAX",
+          "components": "RF1, U1"
+        }
+      ],
+      "mechanics_target": {
+        "nominal_axial_strain_end": -0.02,
+        "loaded_face": "W3_XMAX",
+        "direction": 1,
+        "sign": "negative"
+      }
+    },
+    {
+      "id": "W3_SHEAR",
+      "family": "shear",
+      "step_name": "W3_SHEAR",
+      "description": "Monotonic displacement-controlled simple shear of the y=1 plane in +x relative to the fixed y=0 plane.",
+      "time_period": 1.0,
+      "resolution": 12,
+      "common_step": {
+        "max_increments": 10000,
+        "initial_increment": 0.01,
+        "minimum_increment": 1e-08,
+        "maximum_increment": 0.05
+      },
+      "prescriptions": [
+        {
+          "set": "W3_YMIN",
+          "dof": 1,
+          "value": 0.0,
+          "amplitude": null
+        },
+        {
+          "set": "W3_YMIN",
+          "dof": 2,
+          "value": 0.0,
+          "amplitude": null
+        },
+        {
+          "set": "W3_YMIN",
+          "dof": 3,
+          "value": 0.0,
+          "amplitude": null
+        },
+        {
+          "set": "W3_YMAX",
+          "dof": 1,
+          "value": 0.02,
+          "amplitude": "W3_RAMP"
+        },
+        {
+          "set": "W3_YMAX",
+          "dof": 2,
+          "value": 0.0,
+          "amplitude": null
+        },
+        {
+          "set": "W3_YMAX",
+          "dof": 3,
+          "value": 0.0,
+          "amplitude": null
+        }
+      ],
+      "expected_endpoint_displacements": {
+        "W3_YMIN:1": 0.0,
+        "W3_YMIN:2": 0.0,
+        "W3_YMIN:3": 0.0,
+        "W3_YMAX:1": 0.02,
+        "W3_YMAX:2": 0.0,
+        "W3_YMAX:3": 0.0
+      },
+      "history_sets": [
+        {
+          "set": "W3_YMAX",
+          "components": "RF1, U1, U2, U3"
+        }
+      ],
+      "mechanics_target": {
+        "engineering_shear_gamma_end": 0.02,
+        "loaded_face": "W3_YMAX",
+        "direction": 1,
+        "sign": "positive"
+      }
+    },
+    {
+      "id": "W3_NONPROP_CYCLE",
+      "family": "nonproportional_cyclic",
+      "step_name": "W3_NONPROP_CYCLE",
+      "description": "One closed biaxial strain loop from zero: axial x strain follows A*(1-cos(2*pi*t)), lateral y strain follows B*sin(2*pi*t); z=1 face is free and z=0 is symmetry.",
+      "time_period": 1.0,
+      "resolution": 12,
+      "common_step": {
+        "max_increments": 10000,
+        "initial_increment": 0.005,
+        "minimum_increment": 1e-08,
+        "maximum_increment": 0.025
+      },
+      "prescriptions": [
+        {
+          "set": "W3_XMIN",
+          "dof": 1,
+          "value": 0.0,
+          "amplitude": null
+        },
+        {
+          "set": "W3_XMAX",
+          "dof": 1,
+          "value": 0.006,
+          "amplitude": "W3_AX_COS"
+        },
+        {
+          "set": "W3_YMIN",
+          "dof": 2,
+          "value": 0.0,
+          "amplitude": null
+        },
+        {
+          "set": "W3_YMAX",
+          "dof": 2,
+          "value": 0.008,
+          "amplitude": "W3_LAT_SIN"
+        },
+        {
+          "set": "W3_ZMIN",
+          "dof": 3,
+          "value": 0.0,
+          "amplitude": null
+        }
+      ],
+      "expected_endpoint_displacements": {
+        "W3_XMIN:1": 0.0,
+        "W3_XMAX:1": 0.0,
+        "W3_YMIN:2": 0.0,
+        "W3_YMAX:2": 0.0,
+        "W3_ZMIN:3": 0.0
+      },
+      "history_sets": [
+        {
+          "set": "W3_XMAX",
+          "components": "RF1, U1"
+        },
+        {
+          "set": "W3_YMAX",
+          "components": "RF2, U2"
+        }
+      ],
+      "mechanics_target": {
+        "axial_strain_amplitude": 0.006,
+        "lateral_strain_amplitude": 0.008,
+        "extrema": {
+          "t0": [
+            0.0,
+            0.0
+          ],
+          "t0.25": [
+            0.006,
+            0.008
+          ],
+          "t0.5": [
+            0.012,
+            0.0
+          ],
+          "t0.75": [
+            0.006,
+            -0.008
+          ],
+          "t1": [
+            0.0,
+            0.0
+          ]
+        },
+        "phase_relation": "cosine-offset axial and sine lateral, ratio varies through loop"
+      }
+    }
+  ],
+  "termination_policy": {
+    "target_step_time": 1.0,
+    "target_time_absolute_tolerance": 1e-08,
+    "success_criteria": [
+      "Abaqus reports JOB COMPLETED and COMPLETED SUCCESSFULLY for the single path step",
+      "the final accepted step time reaches 1.0 within target_time_absolute_tolerance",
+      "all requested output fields on accepted frames are finite",
+      "the loaded-face displacement history matches the prescribed amplitude within output interpolation tolerance"
+    ],
+    "failure_criteria": [
+      "input processor, user subroutine, or solver exits unsuccessfully",
+      "step terminates before time 1.0 without reaching a defined step end",
+      "NaN or infinity occurs in stress, strain, state variables, reaction, or displacement",
+      "prescribed face displacement departs from the requested path beyond the recorded tolerance",
+      "an attempted run is missing from the ledger or its accepted/rejected increment counts cannot be reconciled"
+    ],
+    "note": "These are path-completion rules for implementation validation. Scientific convergence and outcome analysis use separately frozen protocols."
+  },
+  "scope": {
+    "length_unit_cube": true,
+    "large_deformation_nlgeom": true,
+    "temperature_K": 298.0,
+    "boundary_interpretation": "homogeneous displacement constraints on selected boundary faces; tangential tractions on unconstrained opposite faces remain natural unless a tangential dof is explicitly prescribed",
+    "not_claimed": [
+      "periodic fluctuation constraints (planned under the same M04 framework)",
+      "final loading amplitudes, durations, or evaluation thresholds",
+      "mesh or RVE convergence",
+      "production wall-clock estimates"
+    ]
+  },
+  "solver_inputs": [
+    {
+      "path_id": "W3_TENSION",
+      "family": "tension",
+      "unique_prescriptions": 4,
+      "constrained_boundary_dofs_including_shared_nodes": 676,
+      "rigid_body_rank": 6,
+      "initial_displacements_all_zero": true,
+      "endpoint_displacements": {
+        "W3_XMIN:1": 0.0,
+        "W3_XMAX:1": 0.02,
+        "W3_YMIN:2": 0.0,
+        "W3_ZMIN:3": 0.0
+      },
+      "endpoint_matches_spec": true,
+      "base_text_sha256": "6817c817fd3bf0e12d3f61f79e2e7e262e699c80ca4637e932b6210949192b1b",
+      "time_period": 1.0,
+      "amplitude_names": [
+        "W3_RAMP"
+      ],
+      "boundary_prescription_count": 4,
+      "deck_path": "experiments/polycrystal_w3/displacement/W3_TENSION_RVE030_C12.inp",
+      "deck_sha256": "b268a56e4df58df7f2b2c5fba3af6769038cf18cab217eb3ad1964ad020f6fb5",
+      "deck_bytes": 276168
+    },
+    {
+      "path_id": "W3_COMPRESSION",
+      "family": "compression",
+      "unique_prescriptions": 4,
+      "constrained_boundary_dofs_including_shared_nodes": 676,
+      "rigid_body_rank": 6,
+      "initial_displacements_all_zero": true,
+      "endpoint_displacements": {
+        "W3_XMIN:1": 0.0,
+        "W3_XMAX:1": -0.02,
+        "W3_YMIN:2": 0.0,
+        "W3_ZMIN:3": 0.0
+      },
+      "endpoint_matches_spec": true,
+      "base_text_sha256": "6817c817fd3bf0e12d3f61f79e2e7e262e699c80ca4637e932b6210949192b1b",
+      "time_period": 1.0,
+      "amplitude_names": [
+        "W3_RAMP"
+      ],
+      "boundary_prescription_count": 4,
+      "deck_path": "experiments/polycrystal_w3/displacement/W3_COMPRESSION_RVE030_C12.inp",
+      "deck_sha256": "24f563ba66552723af67c06d206e0fd7601a574a81e032cbfce9562ee256528d",
+      "deck_bytes": 276185
+    },
+    {
+      "path_id": "W3_SHEAR",
+      "family": "shear",
+      "unique_prescriptions": 6,
+      "constrained_boundary_dofs_including_shared_nodes": 1014,
+      "rigid_body_rank": 6,
+      "initial_displacements_all_zero": true,
+      "endpoint_displacements": {
+        "W3_YMIN:1": 0.0,
+        "W3_YMIN:2": 0.0,
+        "W3_YMIN:3": 0.0,
+        "W3_YMAX:1": 0.02,
+        "W3_YMAX:2": 0.0,
+        "W3_YMAX:3": 0.0
+      },
+      "endpoint_matches_spec": true,
+      "base_text_sha256": "6817c817fd3bf0e12d3f61f79e2e7e262e699c80ca4637e932b6210949192b1b",
+      "time_period": 1.0,
+      "amplitude_names": [
+        "W3_RAMP"
+      ],
+      "boundary_prescription_count": 6,
+      "deck_path": "experiments/polycrystal_w3/displacement/W3_SHEAR_RVE030_C12.inp",
+      "deck_sha256": "798a7e08fbe327e1281ce21260b16187caa149c417e902f56e347c562972e028",
+      "deck_bytes": 276211
+    },
+    {
+      "path_id": "W3_NONPROP_CYCLE",
+      "family": "nonproportional_cyclic",
+      "unique_prescriptions": 5,
+      "constrained_boundary_dofs_including_shared_nodes": 845,
+      "rigid_body_rank": 6,
+      "initial_displacements_all_zero": true,
+      "endpoint_displacements": {
+        "W3_XMIN:1": 0.0,
+        "W3_XMAX:1": 0.0,
+        "W3_YMIN:2": 0.0,
+        "W3_YMAX:2": -1.959434878635765e-18,
+        "W3_ZMIN:3": 0.0
+      },
+      "endpoint_matches_spec": true,
+      "base_text_sha256": "6817c817fd3bf0e12d3f61f79e2e7e262e699c80ca4637e932b6210949192b1b",
+      "time_period": 1.0,
+      "amplitude_names": [
+        "W3_AX_COS",
+        "W3_LAT_SIN"
+      ],
+      "boundary_prescription_count": 5,
+      "deck_path": "experiments/polycrystal_w3/displacement/W3_NONPROP_CYCLE_RVE030_C12.inp",
+      "deck_sha256": "5cc3a6ffac6ed6615936de2db79dc960940de1ff5fa55a77a2d08236ad937bfa",
+      "deck_bytes": 277154
+    }
+  ]
+}

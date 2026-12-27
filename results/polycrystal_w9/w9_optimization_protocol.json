@@ -1,0 +1,64 @@
+{
+  "schema_version": "polycrystal_w9_optimization_protocol_v1",
+  "frozen_at_utc": "2026-12-27T09:44:18.240133+00:00",
+  "status": "frozen_before_final_A002_data_generation",
+  "round": "W9 inference-cost optimization after W8 real Newton result",
+  "evidence_used_before_freeze": [
+    "W8 calibration/final001 real Newton showed poly-GRU local work reduction but high CPU inference cost",
+    "W8 sparse pointwise MLP was inaccurate and increased local Newton work"
+  ],
+  "frozen_roles": {
+    "fit": [
+      "PC-RVE-TRAIN-A-001",
+      "PC-RVE-TRAIN-A-002"
+    ],
+    "validation_and_selection": "PC-RVE-TRAIN-A-003",
+    "calibration_and_real_newton_tuning": "PC-RVE-CALIBRATION-A-001",
+    "retrospective_optimization_development": "PC-RVE-FINAL-A-001 (already opened in W8, never again called untouched)",
+    "untouched_confirmation": "PC-RVE-FINAL-A-002"
+  },
+  "new_confirmation_rve": {
+    "rve_id": "PC-RVE-FINAL-A-002",
+    "morphology_seed": 1972649428,
+    "orientation_seed": 611595240,
+    "reserved_d03_role": "final",
+    "data_generated_before_protocol": false
+  },
+  "source_lineage": {
+    "d03_sha256": "d1665bfca98d1df2d132d33b73dcce45a268b15a4782f5e3676c8ee36e594598",
+    "m06_sha256": "1d2e8498c63dc4376cde7079631dc74a873ed62197be3f2e4a0ac3ecfec98c68"
+  },
+  "candidate_order": [
+    {
+      "id": "O1_single_gru",
+      "idea": "one poly-trained GRU instead of five; choose lowest validation RMSE seed before looking at final Newton effect"
+    },
+    {
+      "id": "O2_repeat_cache",
+      "idea": "within each element/IP/increment reuse exact prediction+GRU trial state when normalized 30-input vector repeats; cache never crosses committed increments"
+    },
+    {
+      "id": "O3_skip_warmup",
+      "idea": "skip predictor on first two increments where calibration accepted-state inner work reduction was exactly zero; retain only if real calibration shows no lost local saving"
+    },
+    {
+      "id": "O4_compact_student_or_early_gate",
+      "idea": "only if O1-O3 cannot approach CPU-off baseline; tune on calibration, validation-disjoint"
+    }
+  ],
+  "decision_metrics": {
+    "primary": "Abaqus analysis total CPU seconds versus predictor-off same RVE",
+    "safety": [
+      "25 increments complete",
+      "global Newton iterations and cutbacks nonincreasing versus predictor-off",
+      "final stress agreement with original Abaqus capture"
+    ],
+    "mechanism": [
+      "inner local Newton work sum from Fortran UMAT calls",
+      "model inference/cache/coverage counters"
+    ],
+    "success_rule": "A chosen optimized hybrid has lower analysis CPU than predictor-off with unchanged convergence and no material accuracy degradation; otherwise report no net benefit."
+  },
+  "final_A002_policy": "Original cold capture is generated before optimization jobs for truth establishment only. No model, threshold, alpha, cache rule or code variant may be changed after any optimized A002 solve; only the calibration-chosen variant is run once there.",
+  "scope_limit": "Same one-path 30-grain uniaxial tension engineering pilot; no universal speed or multi-path claim."
+}

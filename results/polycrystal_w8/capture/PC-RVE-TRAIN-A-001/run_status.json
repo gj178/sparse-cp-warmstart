@@ -1,0 +1,9 @@
+{
+  "rve_id": "PC-RVE-TRAIN-A-001",
+  "job": "w8_train_001",
+  "elapsed_wall_s": 113.21131467819214,
+  "returncode": 0,
+  "raw_capture": "D:\\lunwen\\results\\polycrystal_w8\\raw\\PC-RVE-TRAIN-A-001.csv",
+  "raw_capture_bytes": 574387655,
+  "sta_sha256": "00f362bcfce52201c69fd8b9cabd629eca35f6e3994b41ff1b9acdc76e188702"
+}

@@ -1,0 +1,154 @@
+{
+  "schema_version": "polycrystal_w5_convergence_gate_evaluation_v1",
+  "gate_id": "GRID30-PBCTEN-GATE-PROPOSAL-V1",
+  "official_status": "pending_R2_signature_no_official_pass_or_fail",
+  "config": "configs/polycrystal_w5_convergence_gate_proposal.json",
+  "config_sha256": "ec2c7a857223110922d4a766f8eff4b179ba3f90491ca6f7c1c16549bc23e746",
+  "evidence": "results/polycrystal_w45/m05_mesh_analysis.json",
+  "evidence_sha256": "c430ebda43497d60bb5bb8878d20edefae7fce7e465842193c52b8084967b596",
+  "provenance_warning": "Thresholds were formulated after viewing the W45 three-grid raw differences. They are a calibration proposal for R2, not a pre-registered confirmatory gate. If R2 approves them unchanged before any new confirmation data, record signature/hash/time; until then no pass is official.",
+  "sign_consistency_pass": true,
+  "medium_candidate_would_pass_if_signed_unchanged": true,
+  "medium_failed_metrics": [],
+  "coarse_example_would_pass": false,
+  "coarse_failed_metrics": [
+    "mean_pointwise_mises_MPa",
+    "p95_pointwise_mises",
+    "mean_abs_sdv",
+    "max_pointwise_mises",
+    "max_abs_sdv"
+  ],
+  "evaluations": {
+    "coarse": {
+      "requirements": [
+        {
+          "metric": "final_axial_reaction",
+          "observed_abs_metric": 0.002166641677345575,
+          "threshold": 0.0025,
+          "pass": true,
+          "rationale": "global endpoint consistency within 0.25% of fine reaction"
+        },
+        {
+          "metric": "global_curve_RMSE_over_fine_final_reaction",
+          "observed_abs_metric": 0.001482065192346947,
+          "threshold": 0.0025,
+          "pass": true,
+          "rationale": "full-path shape consistency within 0.25% normalized reaction"
+        },
+        {
+          "metric": "mean_pointwise_mises_MPa",
+          "observed_abs_metric": 0.028272992678827172,
+          "threshold": 0.02,
+          "pass": false,
+          "rationale": "local central tendency within 2% of fine"
+        },
+        {
+          "metric": "p95_pointwise_mises",
+          "observed_abs_metric": 0.023508547508431402,
+          "threshold": 0.02,
+          "pass": false,
+          "rationale": "upper bulk tail within 2% of fine"
+        },
+        {
+          "metric": "p99_pointwise_mises",
+          "observed_abs_metric": 0.0033884390572343098,
+          "threshold": 0.0075,
+          "pass": true,
+          "rationale": "far tail within 0.75% of fine"
+        },
+        {
+          "metric": "mean_abs_sdv",
+          "observed_abs_metric": 0.014116473347888913,
+          "threshold": 0.01,
+          "pass": false,
+          "rationale": "average slip activity within 1% of fine"
+        },
+        {
+          "metric": "max_pointwise_mises",
+          "observed_abs_metric": 0.11155024706338007,
+          "threshold": 0.08,
+          "pass": false,
+          "rationale": "extreme diagnostic guard within 8% of fine; not a standalone convergence endpoint"
+        },
+        {
+          "metric": "max_abs_sdv",
+          "observed_abs_metric": 0.22382371639373477,
+          "threshold": 0.15,
+          "pass": false,
+          "rationale": "extreme slip diagnostic guard within 15% of fine; not a standalone convergence endpoint"
+        }
+      ],
+      "all_metric_thresholds_pass": false,
+      "failed_metrics": [
+        "mean_pointwise_mises_MPa",
+        "p95_pointwise_mises",
+        "mean_abs_sdv",
+        "max_pointwise_mises",
+        "max_abs_sdv"
+      ]
+    },
+    "medium": {
+      "requirements": [
+        {
+          "metric": "final_axial_reaction",
+          "observed_abs_metric": 0.0009162404714575715,
+          "threshold": 0.0025,
+          "pass": true,
+          "rationale": "global endpoint consistency within 0.25% of fine reaction"
+        },
+        {
+          "metric": "global_curve_RMSE_over_fine_final_reaction",
+          "observed_abs_metric": 0.0006266476643475432,
+          "threshold": 0.0025,
+          "pass": true,
+          "rationale": "full-path shape consistency within 0.25% normalized reaction"
+        },
+        {
+          "metric": "mean_pointwise_mises_MPa",
+          "observed_abs_metric": 0.01271415552245491,
+          "threshold": 0.02,
+          "pass": true,
+          "rationale": "local central tendency within 2% of fine"
+        },
+        {
+          "metric": "p95_pointwise_mises",
+          "observed_abs_metric": 0.012276051029306703,
+          "threshold": 0.02,
+          "pass": true,
+          "rationale": "upper bulk tail within 2% of fine"
+        },
+        {
+          "metric": "p99_pointwise_mises",
+          "observed_abs_metric": 0.001074277495570214,
+          "threshold": 0.0075,
+          "pass": true,
+          "rationale": "far tail within 0.75% of fine"
+        },
+        {
+          "metric": "mean_abs_sdv",
+          "observed_abs_metric": 0.0059840477469200945,
+          "threshold": 0.01,
+          "pass": true,
+          "rationale": "average slip activity within 1% of fine"
+        },
+        {
+          "metric": "max_pointwise_mises",
+          "observed_abs_metric": 0.055894775122685605,
+          "threshold": 0.08,
+          "pass": true,
+          "rationale": "extreme diagnostic guard within 8% of fine; not a standalone convergence endpoint"
+        },
+        {
+          "metric": "max_abs_sdv",
+          "observed_abs_metric": 0.11939958774184085,
+          "threshold": 0.15,
+          "pass": true,
+          "rationale": "extreme slip diagnostic guard within 15% of fine; not a standalone convergence endpoint"
+        }
+      ],
+      "all_metric_thresholds_pass": true,
+      "failed_metrics": []
+    }
+  },
+  "interpretation": "This executable evaluation shows what the proposed thresholds would decide on the already-observed same data. It cannot substitute for R2 signature or pre-registration and does not validate other paths/grain counts/RVEs."
+}

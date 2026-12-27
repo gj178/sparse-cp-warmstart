@@ -1,0 +1,56 @@
+{
+  "schema_version": "polycrystal_m05_mesh_input_checks_v1",
+  "study_id": "PC-W45-M05-GRID30-PBCTEN-V1",
+  "config": "configs/polycrystal_w45_m05_mesh_study.json",
+  "config_sha256": "1c0c73070f7c32a694bc15ab5b06860ee59685e4e4350ee4597a07f94c52165e",
+  "checks": [
+    {
+      "level": "coarse",
+      "resolution": 12,
+      "elements": 1728,
+      "regular_nodes": 2197,
+      "nodes_including_macro_reference": 2200,
+      "integration_points": 13824,
+      "boundary_nodes": 866,
+      "periodic_orbits": 397,
+      "forest_edges": 469,
+      "equations": 1407,
+      "macro_reference_dofs_prescribed": 9,
+      "deck_path": "experiments/polycrystal_w45/periodic/W45_PBC_TENSION_RVE030_C12.inp",
+      "deck_sha256": "9b4852ff3bd7c65edbfa9cbc8a79ca33b60fbdff2328484861f7553cd92c6919",
+      "deck_bytes": 347015
+    },
+    {
+      "level": "medium",
+      "resolution": 18,
+      "elements": 5832,
+      "regular_nodes": 6859,
+      "nodes_including_macro_reference": 6862,
+      "integration_points": 46656,
+      "boundary_nodes": 1946,
+      "periodic_orbits": 919,
+      "forest_edges": 1027,
+      "equations": 3081,
+      "macro_reference_dofs_prescribed": 9,
+      "deck_path": "experiments/polycrystal_w45/mesh/PC-W45-M05-RVE030-M18_PBC_TENSION.inp",
+      "deck_sha256": "e977a2ac5df8266193375e039b1e5adc0130fb0263c14199bfa49361cce3c173",
+      "deck_bytes": 1083562
+    },
+    {
+      "level": "fine",
+      "resolution": 24,
+      "elements": 13824,
+      "regular_nodes": 15625,
+      "nodes_including_macro_reference": 15628,
+      "integration_points": 110592,
+      "boundary_nodes": 3458,
+      "periodic_orbits": 1657,
+      "forest_edges": 1801,
+      "equations": 5403,
+      "macro_reference_dofs_prescribed": 9,
+      "deck_path": "experiments/polycrystal_w45/mesh/PC-W45-M05-RVE030-F24_PBC_TENSION.inp",
+      "deck_sha256": "1c86c61942786324b1634c4519071e4dcd0e23acf84537f84e1c5b78e3210b16",
+      "deck_bytes": 2351007
+    }
+  ]
+}

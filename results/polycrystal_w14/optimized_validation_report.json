@@ -1,0 +1,318 @@
+{
+  "schema_version": "polycrystal_w14_optimized_validation_v1",
+  "status": "five_seeds_complete_validation_only",
+  "seeds": [
+    {
+      "seed": 20261224,
+      "best_epoch": 80,
+      "elapsed_s": 58.44895529747009,
+      "model": "models/polycrystal_w14/distill_gru32_seed20261224/student.pt",
+      "model_sha256": "167210ec08f4564fc47e2b8852be79126f0017c35aee20a4d85ecb8de4e956d7",
+      "paths": {
+        "tension": {
+          "component_RMSE_MPa": 2.875349998474121,
+          "component_MAE_MPa": 1.6338205337524414,
+          "max_abs_component_MPa": 26.10879898071289
+        },
+        "compression": {
+          "component_RMSE_MPa": 2.9087562561035156,
+          "component_MAE_MPa": 1.64607834815979,
+          "max_abs_component_MPa": 26.960342407226562
+        },
+        "shear": {
+          "component_RMSE_MPa": 2.286264181137085,
+          "component_MAE_MPa": 1.269404649734497,
+          "max_abs_component_MPa": 26.94687271118164
+        },
+        "nonprop": {
+          "component_RMSE_MPa": 7.328507900238037,
+          "component_MAE_MPa": 4.992151260375977,
+          "max_abs_component_MPa": 67.24375915527344
+        }
+      }
+    },
+    {
+      "seed": 20261225,
+      "best_epoch": 80,
+      "elapsed_s": 60.40097999572754,
+      "model": "models/polycrystal_w14/distill_gru32_seed20261225/student.pt",
+      "model_sha256": "a72684e7cad1ffaeeb3d8515740a16f8cd6d8b09d7f723d9d3777097d811c9f7",
+      "paths": {
+        "tension": {
+          "component_RMSE_MPa": 2.899425506591797,
+          "component_MAE_MPa": 1.663029432296753,
+          "max_abs_component_MPa": 26.43770408630371
+        },
+        "compression": {
+          "component_RMSE_MPa": 2.897228479385376,
+          "component_MAE_MPa": 1.640541911125183,
+          "max_abs_component_MPa": 26.029176712036133
+        },
+        "shear": {
+          "component_RMSE_MPa": 2.254915237426758,
+          "component_MAE_MPa": 1.234883427619934,
+          "max_abs_component_MPa": 23.73346519470215
+        },
+        "nonprop": {
+          "component_RMSE_MPa": 7.3687028884887695,
+          "component_MAE_MPa": 5.005654335021973,
+          "max_abs_component_MPa": 84.33128356933594
+        }
+      }
+    },
+    {
+      "seed": 20261226,
+      "best_epoch": 80,
+      "elapsed_s": 63.97652769088745,
+      "model": "models/polycrystal_w14/distill_gru32_seed20261226/student.pt",
+      "model_sha256": "23e527db09ba96c3583e9ab49c3ba7a30b6334c920476e3ef95c9f2f1be1e4e1",
+      "paths": {
+        "tension": {
+          "component_RMSE_MPa": 2.9565272331237793,
+          "component_MAE_MPa": 1.6766911745071411,
+          "max_abs_component_MPa": 28.720619201660156
+        },
+        "compression": {
+          "component_RMSE_MPa": 2.912881851196289,
+          "component_MAE_MPa": 1.6634289026260376,
+          "max_abs_component_MPa": 26.47096061706543
+        },
+        "shear": {
+          "component_RMSE_MPa": 2.274125099182129,
+          "component_MAE_MPa": 1.2730815410614014,
+          "max_abs_component_MPa": 22.76679801940918
+        },
+        "nonprop": {
+          "component_RMSE_MPa": 7.181453227996826,
+          "component_MAE_MPa": 4.869414329528809,
+          "max_abs_component_MPa": 59.95196533203125
+        }
+      }
+    },
+    {
+      "seed": 20261227,
+      "best_epoch": 80,
+      "elapsed_s": 62.49801278114319,
+      "model": "models/polycrystal_w14/distill_gru32_seed20261227/student.pt",
+      "model_sha256": "83633cbe7d236b27d048b7d9bffe42e53352321e0ce93d90012e24eb3c7e0cc2",
+      "paths": {
+        "tension": {
+          "component_RMSE_MPa": 2.779754638671875,
+          "component_MAE_MPa": 1.6085290908813477,
+          "max_abs_component_MPa": 25.078996658325195
+        },
+        "compression": {
+          "component_RMSE_MPa": 2.818737745285034,
+          "component_MAE_MPa": 1.6465857028961182,
+          "max_abs_component_MPa": 25.170867919921875
+        },
+        "shear": {
+          "component_RMSE_MPa": 2.222038984298706,
+          "component_MAE_MPa": 1.2312263250350952,
+          "max_abs_component_MPa": 23.139665603637695
+        },
+        "nonprop": {
+          "component_RMSE_MPa": 7.2282514572143555,
+          "component_MAE_MPa": 4.919897556304932,
+          "max_abs_component_MPa": 60.8653564453125
+        }
+      }
+    },
+    {
+      "seed": 20261228,
+      "best_epoch": 78,
+      "elapsed_s": 65.00952363014221,
+      "model": "models/polycrystal_w14/distill_gru32_seed20261228/student.pt",
+      "model_sha256": "17760f023ccf835932cd3f83a976ea59735a22d20d07141000c674c5625e3772",
+      "paths": {
+        "tension": {
+          "component_RMSE_MPa": 2.8939261436462402,
+          "component_MAE_MPa": 1.6231751441955566,
+          "max_abs_component_MPa": 25.436037063598633
+        },
+        "compression": {
+          "component_RMSE_MPa": 2.8833024501800537,
+          "component_MAE_MPa": 1.6119248867034912,
+          "max_abs_component_MPa": 25.59528923034668
+        },
+        "shear": {
+          "component_RMSE_MPa": 2.249194622039795,
+          "component_MAE_MPa": 1.2237385511398315,
+          "max_abs_component_MPa": 22.79185676574707
+        },
+        "nonprop": {
+          "component_RMSE_MPa": 7.231741905212402,
+          "component_MAE_MPa": 4.917751312255859,
+          "max_abs_component_MPa": 76.77920532226562
+        }
+      }
+    }
+  ],
+  "student_mean_sd_by_path": {
+    "tension": {
+      "mean": 2.8809967041015625,
+      "sample_sd_ddof1": 0.06421349756759007,
+      "min": 2.779754638671875,
+      "max": 2.9565272331237793,
+      "individual_max_abs_worst": 28.720619201660156
+    },
+    "compression": {
+      "mean": 2.884181356430054,
+      "sample_sd_ddof1": 0.038345502432148196,
+      "min": 2.818737745285034,
+      "max": 2.912881851196289,
+      "individual_max_abs_worst": 26.960342407226562
+    },
+    "shear": {
+      "mean": 2.2573076248168946,
+      "sample_sd_ddof1": 0.024681627445513964,
+      "min": 2.222038984298706,
+      "max": 2.286264181137085,
+      "individual_max_abs_worst": 26.94687271118164
+    },
+    "nonprop": {
+      "mean": 7.267731475830078,
+      "sample_sd_ddof1": 0.07776062154205467,
+      "min": 7.181453227996826,
+      "max": 7.3687028884887695,
+      "individual_max_abs_worst": 84.33128356933594
+    }
+  },
+  "student_ensemble": {
+    "tension": {
+      "component_RMSE_MPa": 2.767743104427983,
+      "component_MAE_MPa": 1.5150590784236244,
+      "max_abs_component_MPa": 25.45153437557112
+    },
+    "compression": {
+      "component_RMSE_MPa": 2.779179081871827,
+      "component_MAE_MPa": 1.5217738284848847,
+      "max_abs_component_MPa": 25.59718497940535
+    },
+    "shear": {
+      "component_RMSE_MPa": 2.1956251919239893,
+      "component_MAE_MPa": 1.1634591507454832,
+      "max_abs_component_MPa": 24.548622103105835
+    },
+    "nonprop": {
+      "component_RMSE_MPa": 6.389839259669714,
+      "component_MAE_MPa": 4.33135757680618,
+      "max_abs_component_MPa": 66.79804270972127
+    }
+  },
+  "inherited_reference": {
+    "tension": {
+      "inherited_singlecell_five_ensemble": {
+        "component_RMSE_MPa": 1.646812672079721,
+        "component_MAE_MPa": 0.8966968589269583,
+        "max_abs_component_MPa": 17.50270547866821
+      },
+      "W13_five_student_ensemble": {
+        "component_RMSE_MPa": 3.5559876445716645,
+        "component_MAE_MPa": 1.6475846168715873,
+        "max_abs_component_MPa": 39.81613878280554
+      },
+      "persistence_zero": {
+        "component_RMSE_MPa": 4.822661191717324,
+        "component_MAE_MPa": 2.567599705755557,
+        "max_abs_component_MPa": 49.58643341064453
+      }
+    },
+    "compression": {
+      "inherited_singlecell_five_ensemble": {
+        "component_RMSE_MPa": 1.6669960222253448,
+        "component_MAE_MPa": 0.9067964557189269,
+        "max_abs_component_MPa": 17.407098909467457
+      },
+      "W13_five_student_ensemble": {
+        "component_RMSE_MPa": 3.50039718831422,
+        "component_MAE_MPa": 1.6794035562415481,
+        "max_abs_component_MPa": 40.740653173923455
+      },
+      "persistence_zero": {
+        "component_RMSE_MPa": 4.826230110885278,
+        "component_MAE_MPa": 2.575649278175991,
+        "max_abs_component_MPa": 49.52377700805664
+      }
+    },
+    "shear": {
+      "inherited_singlecell_five_ensemble": {
+        "component_RMSE_MPa": 1.396456646522835,
+        "component_MAE_MPa": 0.7296142176825914,
+        "max_abs_component_MPa": 21.369810390472413
+      },
+      "W13_five_student_ensemble": {
+        "component_RMSE_MPa": 3.295490862654855,
+        "component_MAE_MPa": 1.5250452701317225,
+        "max_abs_component_MPa": 37.04456305714638
+      },
+      "persistence_zero": {
+        "component_RMSE_MPa": 3.5333121193816326,
+        "component_MAE_MPa": 2.0510788669053475,
+        "max_abs_component_MPa": 36.07316589355469
+      }
+    },
+    "nonprop": {
+      "inherited_singlecell_five_ensemble": {
+        "component_RMSE_MPa": 69.1040155164679,
+        "component_MAE_MPa": 38.52000709946112,
+        "max_abs_component_MPa": 254.69230556488037
+      },
+      "W13_five_student_ensemble": {
+        "component_RMSE_MPa": 6.936959979802138,
+        "component_MAE_MPa": 4.567972250317015,
+        "max_abs_component_MPa": 72.49886846286464
+      },
+      "persistence_zero": {
+        "component_RMSE_MPa": 100.11126849090235,
+        "component_MAE_MPa": 64.60014357853608,
+        "max_abs_component_MPa": 259.9465026855469
+      }
+    }
+  },
+  "relative_change_vs_W13_student_mean": {
+    "tension": -0.2756955483605421,
+    "compression": -0.25956202937383027,
+    "shear": -0.37591665327909324,
+    "nonprop": -0.14584925737852392
+  },
+  "path_routed_validation_mixture": {
+    "tension": {
+      "source": "inherited_singlecell_five_ensemble",
+      "inherited_singlecell_five_ensemble": {
+        "component_RMSE_MPa": 1.646812672079721,
+        "component_MAE_MPa": 0.8966968589269583,
+        "max_abs_component_MPa": 17.50270547866821
+      }
+    },
+    "compression": {
+      "source": "inherited_singlecell_five_ensemble",
+      "inherited_singlecell_five_ensemble": {
+        "component_RMSE_MPa": 1.6669960222253448,
+        "component_MAE_MPa": 0.9067964557189269,
+        "max_abs_component_MPa": 17.407098909467457
+      }
+    },
+    "shear": {
+      "source": "inherited_singlecell_five_ensemble",
+      "inherited_singlecell_five_ensemble": {
+        "component_RMSE_MPa": 1.396456646522835,
+        "component_MAE_MPa": 0.7296142176825914,
+        "max_abs_component_MPa": 21.369810390472413
+      }
+    },
+    "nonprop": {
+      "source": "W14_five_student_ensemble",
+      "component_RMSE_MPa": 6.389839259669714,
+      "component_MAE_MPa": 4.33135757680618,
+      "max_abs_component_MPa": 66.79804270972127
+    }
+  },
+  "assessment": {
+    "recipe_improved": true,
+    "student_beats_inherited_on_ordinary_three": false,
+    "routed_mixture_uses_path_label": true,
+    "enters_final_or_real_Newton": false
+  },
+  "interpretation": "Path-balanced teacher distillation plus inverse target-energy weights improves every path over W13 students, especially ordinary tension/compression/shear. It still does not beat inherited single-cell ensemble on those three paths. Best validation-only construction is an explicit path-routed mixture: inherited ensemble for ordinary paths and W14 students for nonprop. Routing uses the known loading prescription; a deployable autonomous router is not validated. Nonprop tails remain large; no calibration/final/engineering acceleration claim."
+}

@@ -1,0 +1,121 @@
+{
+  "schema_version": "polycrystal_w17_cost_decomposition_v2",
+  "measurement_mode": "non-silent predictor jobs with per-state diagnostic logs",
+  "rows": [
+    {
+      "path": "tension",
+      "expert": "W16 path-specific compact GRU32 best validation seed",
+      "off_cpu_s": 26.0,
+      "record_cpu_s": 34.0,
+      "hybrid_cpu_s": 33.0,
+      "record_overhead_s": 8.0,
+      "record_to_hybrid_delta_s": -1.0,
+      "net_hybrid_over_off_s": 7.0,
+      "local_newton_change_percent": -9.954251014498118,
+      "global_iterations_record": 42,
+      "global_iterations_hybrid": 42,
+      "note": "record-to-hybrid delta is a total CPU delta; nonprop also changes damping/gating and skips inference, so it is not purely local-Newton saving"
+    },
+    {
+      "path": "compression",
+      "expert": "W16 path-specific compact GRU32 best validation seed",
+      "off_cpu_s": 26.0,
+      "record_cpu_s": 34.0,
+      "hybrid_cpu_s": 33.0,
+      "record_overhead_s": 8.0,
+      "record_to_hybrid_delta_s": -1.0,
+      "net_hybrid_over_off_s": 7.0,
+      "local_newton_change_percent": -9.953054648977638,
+      "global_iterations_record": 42,
+      "global_iterations_hybrid": 42,
+      "note": "record-to-hybrid delta is a total CPU delta; nonprop also changes damping/gating and skips inference, so it is not purely local-Newton saving"
+    },
+    {
+      "path": "shear",
+      "expert": "W16 path-specific compact GRU32 best validation seed",
+      "off_cpu_s": 22.0,
+      "record_cpu_s": 31.0,
+      "hybrid_cpu_s": 30.0,
+      "record_overhead_s": 9.0,
+      "record_to_hybrid_delta_s": -1.0,
+      "net_hybrid_over_off_s": 8.0,
+      "local_newton_change_percent": -7.096283744451336,
+      "global_iterations_record": 35,
+      "global_iterations_hybrid": 35,
+      "note": "record-to-hybrid delta is a total CPU delta; nonprop also changes damping/gating and skips inference, so it is not purely local-Newton saving"
+    },
+    {
+      "path": "nonprop",
+      "expert": "W14 five-student ensemble alpha0.25 + pre-inference mean-abs-SDV gate",
+      "off_cpu_s": 50.0,
+      "record_cpu_s": 80.0,
+      "hybrid_cpu_s": 64.0,
+      "record_overhead_s": 30.0,
+      "record_to_hybrid_delta_s": -16.0,
+      "net_hybrid_over_off_s": 14.0,
+      "local_newton_change_percent": -0.872259028661084,
+      "global_iterations_record": 83,
+      "global_iterations_hybrid": 83,
+      "note": "record-to-hybrid delta is a total CPU delta; nonprop also changes damping/gating and skips inference, so it is not purely local-Newton saving"
+    }
+  ],
+  "matched_silent_w19_tension": {
+    "candidate": "validation-best W16 compact path expert",
+    "summary": {
+      "on_cpu_s": [
+        27.0,
+        26.0,
+        27.0,
+        26.0
+      ],
+      "off_cpu_s": [
+        25.0,
+        25.0,
+        25.0,
+        25.0
+      ],
+      "mean_on_cpu_s": 26.5,
+      "mean_off_cpu_s": 25.0,
+      "mean_paired_cpu_difference_s": 1.5,
+      "paired_cpu_difference_s": [
+        2.0,
+        1.0,
+        2.0,
+        1.0
+      ],
+      "on_wall_s": [
+        31.0,
+        30.0,
+        31.0,
+        30.0
+      ],
+      "off_wall_s": [
+        30.0,
+        29.0,
+        29.0,
+        29.0
+      ],
+      "mean_on_wall_s": 30.5,
+      "mean_off_wall_s": 29.25,
+      "mean_paired_wall_difference_s": 1.25,
+      "paired_wall_difference_s": [
+        1.0,
+        1.0,
+        2.0,
+        1.0
+      ],
+      "fixed_counters_identical_all_on_runs": true,
+      "fixed_counters": {
+        "accepted_states": 345600,
+        "accepted_local_newton_work": 4184317,
+        "cache_hits": 552960,
+        "cache_misses": 345600,
+        "predictor_calls": 898560
+      },
+      "all_on_runs_identify_w16_candidate": true,
+      "all_on_runs_within_solution_tolerance": true
+    },
+    "report": "results/polycrystal_w19/tension_matched_timing_report.json"
+  },
+  "interpretation": "The non-silent W16 totals include inference and per-state diagnostics; their +7/+7/+8/+14 s gaps over off cannot be labelled pure inference cost. The historical W16-directory silent rows belong to the W9 H32 model. W19 reran the actual W16 tension expert in silent mode and found a descriptive mean total overhead of +1.5 s CPU and +1.25 s wall time over off, with the candidate identity verified by the 4,184,317 local-work counter. That complete-implementation total is still not a pure network-compute decomposition."
+}

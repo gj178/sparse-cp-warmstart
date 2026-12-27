@@ -1,0 +1,32 @@
+{
+  "schema_version": "polycrystal_w9_real_newton_job_v1",
+  "label": "final002_off",
+  "kind": "off",
+  "rve_role": "confirm",
+  "rve_id": "PC-RVE-FINAL-A-002",
+  "input": "experiments/polycrystal_w9/inputs/PC-RVE-FINAL-A-002__W5_UNIAXIAL_TENSION.inp",
+  "input_sha256": "a3225540ac5487c0a740868a85f0917a215c03873e6dcb9288583a0fb076d0c0",
+  "success": true,
+  "abaqus_solver_summary": {
+    "completed_increments": 25,
+    "cutbacks": 1,
+    "global_newton_iterations_including_contact": 41,
+    "equation_solves": 41,
+    "user_cpu_s": 24.0,
+    "total_cpu_s": 25.0,
+    "wallclock_reported_s": 30.0
+  },
+  "prediction_and_local_newton": null,
+  "settings": {
+    "predictor": "off",
+    "silent": true
+  },
+  "cache_stats": null,
+  "process_wall_including_compile_s": 43.2727997303009,
+  "logs": null,
+  "solution_check": {
+    "max_abs_final_stress_vs_original_abaqus_capture_MPa": 5.684341886080802e-14,
+    "rmse_final_stress_vs_original_abaqus_capture_MPa": 5.1283357492288735e-15,
+    "within_1e_5_MPa": true
+  }
+}

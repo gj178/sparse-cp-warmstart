@@ -1,0 +1,43 @@
+{
+  "schema_version": "polycrystal_w5_sweep_inputs_v1",
+  "study_id": "PC-W5-GRAIN-RVE-SENSITIVITY-V1",
+  "config_sha256": "20be64941229e9cfed61fc3cbb3ec26c2c6f86a503aeef4cde6b4e474fbbfbb6",
+  "checks": [
+    {
+      "case_id": "GC-RVE030-C12",
+      "reused_existing": true,
+      "deck_path": "experiments/polycrystal_w45/periodic/W45_PBC_TENSION_RVE030_C12.inp",
+      "deck_sha256": "9b4852ff3bd7c65edbfa9cbc8a79ca33b60fbdff2328484861f7553cd92c6919"
+    },
+    {
+      "case_id": "GC-RVE060-C12",
+      "grain_count": 60,
+      "role": "grain_count_60",
+      "base_deck": "experiments/polycrystal_w2/candidates/PC-W2-RVE060-C12_C3D8.inp",
+      "base_deck_sha256": "464a99bff25fb50d889ec69238f34f5d4b2583df0b574796114d4c5cc029e31d",
+      "deck_path": "experiments/polycrystal_w5/sweep/GC-RVE060-C12_W45_PBC_TENSION.inp",
+      "deck_sha256": "aa8f98820064c1ba5fdadd51887596acc87d487ab349e2ccc5a630ed06e5ec45",
+      "equations": 1407
+    },
+    {
+      "case_id": "GC-RVE100-C12",
+      "grain_count": 100,
+      "role": "grain_count_100",
+      "base_deck": "experiments/polycrystal_w2/candidates/PC-W2-RVE100-C12_C3D8.inp",
+      "base_deck_sha256": "32b26f4039b50211e7f192e9041eb0f25195960e92240b2a5d53981aedc30d0c",
+      "deck_path": "experiments/polycrystal_w5/sweep/GC-RVE100-C12_W45_PBC_TENSION.inp",
+      "deck_sha256": "d9b04a3694e735c6dc03284e4d5bd51c216f3aafcef486ff9ee58c5901208485",
+      "equations": 1407
+    },
+    {
+      "case_id": "IND-RVE030-I1-C12",
+      "grain_count": 30,
+      "role": "independent_30_replicate",
+      "base_deck": "experiments/polycrystal_w5/independent/PC-W5-IND-RVE030-I1_C3D8.inp",
+      "base_deck_sha256": "3984cd170893562d8cc99e9ad6b020595ec278e6d257706dbd636a635585e6ff",
+      "deck_path": "experiments/polycrystal_w5/sweep/IND-RVE030-I1-C12_W45_PBC_TENSION.inp",
+      "deck_sha256": "25f58eb2ad48b1b232fca0674a000c152a924fbe078042aa555d095021c6747a",
+      "equations": 1407
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "polycrystal_w12_final_pool_amendment_proposal_v1",
+  "status": "pending_R3_before_any_new_outcome",
+  "reason": "Remaining unopened A-uniform final RVE count is 8 after A001/A002 were opened; D07 conservative target is 10.",
+  "source_m06_sha256": "1d2e8498c63dc4376cde7079631dc74a873ed62197be3f2e4a0ac3ecfec98c68",
+  "proposed_final_rves": [
+    {
+      "rve_id": "PC-RVE-FINAL-A-011",
+      "pool_role": "final",
+      "texture_candidate": "A_uniform_reference",
+      "master_seed": 20270101,
+      "morphology_seed": 967291222,
+      "orientation_seed": 1802504195,
+      "data_generated": false,
+      "final_split_frozen": false,
+      "status": "proposed_pending_R3"
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-A-012",
+      "pool_role": "final",
+      "texture_candidate": "A_uniform_reference",
+      "master_seed": 20270102,
+      "morphology_seed": 1492217760,
+      "orientation_seed": 1121731430,
+      "data_generated": false,
+      "final_split_frozen": false,
+      "status": "proposed_pending_R3"
+    }
+  ],
+  "conditions": [
+    "R3 signs before generating any morphology/mesh or outcome for these slots",
+    "Do not substitute A001/A002",
+    "Add to D03 hierarchy via formal amendment; existing W8 D03 manifest unchanged"
+  ],
+  "R3_signature": {
+    "reviewer": null,
+    "decision": "pending",
+    "date": null
+  }
+}

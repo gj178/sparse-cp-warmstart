@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "Please cite this software release and the associated article when available."
 type: software
-title: "From stress accuracy to solver utility: neural warm starts in crystal plasticity"
-version: 1.0.1
-date-released: 2026-12-26
+title: "From stress accuracy to solver utility: a controlled single-element and polycrystal boundary study of neural warm starts in crystal plasticity"
+version: 2.0.0
+date-released: 2026-12-27
 license: MIT
 repository-code: "https://github.com/gj178/sparse-cp-warmstart"
 authors:
@@ -14,9 +14,11 @@ keywords:
   - Newton-Raphson
   - event-driven inference
   - solver utility
+  - polycrystal RVE
 abstract: >-
-  Code, trained models, extracted data and evidence for a controlled study of
-  recurrent and event-driven neural warm starts in implicit crystal plasticity.
-  The release includes the integrated boundary manuscript, corrected standalone
-  drafts, custom predictor modules and sanitized numerical evidence.
+  Code, trained models, compact evidence and a three-stage manuscript for a
+  controlled study of recurrent, event-driven and path-specific neural warm
+  starts in single-element and polycrystal crystal plasticity. The release
+  separates local Newton utility from complete implementation cost and does
+  not claim a general engineering speedup.
 

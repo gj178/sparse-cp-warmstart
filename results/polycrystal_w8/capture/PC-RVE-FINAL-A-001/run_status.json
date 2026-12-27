@@ -1,0 +1,9 @@
+{
+  "rve_id": "PC-RVE-FINAL-A-001",
+  "job": "w8_final_001",
+  "elapsed_wall_s": 123.84139728546143,
+  "returncode": 0,
+  "raw_capture": "D:\\lunwen\\results\\polycrystal_w8\\raw\\PC-RVE-FINAL-A-001.csv",
+  "raw_capture_bytes": 574387655,
+  "sta_sha256": "866ad7af9d4f98780931ab43d4f75c9c55cd6afbf8d0137df24430a1008f7cd8"
+}

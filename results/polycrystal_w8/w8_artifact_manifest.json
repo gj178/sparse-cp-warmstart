@@ -1,0 +1,572 @@
+{
+  "schema_version": "polycrystal_w8_manifest_v1",
+  "scope": "D03 frozen five-RVE uniaxial pilot; D04 five poly GRUs; one sparse MLP screen; D06 calibrated gate and real Newton evaluation",
+  "artifacts": [
+    {
+      "path": "data_polycrystal_w8/calibration/PC-RVE-CALIBRATION-A-001-UNIAXIAL-accepted-v1.h5",
+      "bytes": 68075053,
+      "sha256": "8a1293823fec6a3e17a437c6e5507c6bd558b84bd8c559a864ee41902d4984dc"
+    },
+    {
+      "path": "data_polycrystal_w8/final/PC-RVE-FINAL-A-001-UNIAXIAL-accepted-v1.h5",
+      "bytes": 68115838,
+      "sha256": "5377e71d99036602f5ed140b2a72434360aa9017a89360931992ce719e5c2300"
+    },
+    {
+      "path": "data_polycrystal_w8/normalizer_d03_train_only_v1.json",
+      "bytes": 3493,
+      "sha256": "5f5114ada02e2431a16b21e6ebc0879684602747b1132328a41e3418cbfab541"
+    },
+    {
+      "path": "data_polycrystal_w8/train/PC-RVE-TRAIN-A-001-UNIAXIAL-accepted-v1.h5",
+      "bytes": 68077864,
+      "sha256": "eb5d984ded89fe311ff7798d76d222eb186037a45c4a5f9df28cbe14eee72a2c"
+    },
+    {
+      "path": "data_polycrystal_w8/train/PC-RVE-TRAIN-A-002-UNIAXIAL-accepted-v1.h5",
+      "bytes": 68084829,
+      "sha256": "543421c383526c66492739d8345f5584ff7965a66c80e5f692957afa69aa1e89"
+    },
+    {
+      "path": "data_polycrystal_w8/validation/PC-RVE-TRAIN-A-003-UNIAXIAL-accepted-v1.h5",
+      "bytes": 68085825,
+      "sha256": "348e6533db84c158a96df2b8a6dee738cf2fc2686ad75637814e93e583944a2e"
+    },
+    {
+      "path": "docs/polycrystal_task_tracker.csv",
+      "bytes": 18255,
+      "sha256": "a512e38a1c8875199236bff8c7e85a5fcce8e4a11593b77f4682680c911b764a"
+    },
+    {
+      "path": "docs/polycrystal_w8/w8_d03_d06_delivery_zh.md",
+      "bytes": 9423,
+      "sha256": "abd5b4f72bc901fb676435b1c47dd88fc8ed29d127dd7a5c081a7a58d06e5840"
+    },
+    {
+      "path": "models/polycrystal_w8/gru_poly_seed20261224/gru64.pt",
+      "bytes": 77830,
+      "sha256": "870d6e2116ba83683e830e67b4466114e6b544a35b450ec12d4418c44320d252"
+    },
+    {
+      "path": "models/polycrystal_w8/gru_poly_seed20261225/gru64.pt",
+      "bytes": 77830,
+      "sha256": "30361c608b924d81376a94453991a95c83d03022079f8b907be72bed9335bf23"
+    },
+    {
+      "path": "models/polycrystal_w8/gru_poly_seed20261226/gru64.pt",
+      "bytes": 77830,
+      "sha256": "dcac0b7a3b9f20e92fde7b3bd3c7347e19534ffb8217dc3d8fe7aa2cca673079"
+    },
+    {
+      "path": "models/polycrystal_w8/gru_poly_seed20261227/gru64.pt",
+      "bytes": 77830,
+      "sha256": "0bee071967787dfceacbdd42a59187b9339fd88053ee7f97a517aa9dcdd97522"
+    },
+    {
+      "path": "models/polycrystal_w8/gru_poly_seed20261228/gru64.pt",
+      "bytes": 77830,
+      "sha256": "8ec196a3b4277a66f2c2fbfed054eabdd6c2789b57849096ea5a7f2c82c5ab97"
+    },
+    {
+      "path": "models/polycrystal_w8/sparse_mlp24_seed20261226.pt",
+      "bytes": 6368,
+      "sha256": "ec1a814aeba419b63321109fdd869094372e14dde139b718100b86b24271173a"
+    },
+    {
+      "path": "results/polycrystal_w6/m06_candidate_pool_manifest.json",
+      "bytes": 20878,
+      "sha256": "1d2e8498c63dc4376cde7079631dc74a873ed62197be3f2e4a0ac3ecfec98c68"
+    },
+    {
+      "path": "results/polycrystal_w8/assets/poly_gru_ensemble5/asset_manifest.json",
+      "bytes": 2146,
+      "sha256": "76d4621fc4be3ce360497a36ebf4913e0afbd0d55f3d523b060fb91d84e00e4f"
+    },
+    {
+      "path": "results/polycrystal_w8/assets/poly_gru_ensemble5/gru_model_0.bin",
+      "bytes": 150576,
+      "sha256": "fd291e2822edc1a0bf2dba78889dbdadf7027b357332bbfdc9c74eaad778710b"
+    },
+    {
+      "path": "results/polycrystal_w8/assets/poly_gru_ensemble5/gru_model_1.bin",
+      "bytes": 150576,
+      "sha256": "8f7281229f62258c2d7ded580a42be748545f4e091b50f81a3dbb5e1fc279b90"
+    },
+    {
+      "path": "results/polycrystal_w8/assets/poly_gru_ensemble5/gru_model_2.bin",
+      "bytes": 150576,
+      "sha256": "4f7857c3f31ea2eafd67eacbcb078f4bed272f63d8bee81b2c04a1f214803c49"
+    },
+    {
+      "path": "results/polycrystal_w8/assets/poly_gru_ensemble5/gru_model_3.bin",
+      "bytes": 150576,
+      "sha256": "1fe16ff203f859e39983b4f1a7b9715980594724a3f5527e97df019bd6a2ee59"
+    },
+    {
+      "path": "results/polycrystal_w8/assets/poly_gru_ensemble5/gru_model_4.bin",
+      "bytes": 150576,
+      "sha256": "339b85dee33b4d7beb54813f04893eb10fdb04905e8eafac4fc42f3b31036662"
+    },
+    {
+      "path": "results/polycrystal_w8/assets/poly_gru_ensemble5/residual_normalizer.bin",
+      "bytes": 576,
+      "sha256": "d34dbfe5c3019fd8305f9a33a06f54f5eff9498cada10b4ed34cce3e28857103"
+    },
+    {
+      "path": "results/polycrystal_w8/assets/poly_sparse_mlp24/asset_manifest.json",
+      "bytes": 711,
+      "sha256": "6debfe1adddf7cb5e84c1f20dc6c1e3c51eacf38f206fac6b9d4ef593de38e8e"
+    },
+    {
+      "path": "results/polycrystal_w8/assets/poly_sparse_mlp24/mlp_model.bin",
+      "bytes": 7152,
+      "sha256": "09101617f5f7158e9be27d0067c97199cad5eb04a004691b139b9c82389be2bf"
+    },
+    {
+      "path": "results/polycrystal_w8/assets/poly_sparse_mlp24/residual_normalizer.bin",
+      "bytes": 576,
+      "sha256": "d34dbfe5c3019fd8305f9a33a06f54f5eff9498cada10b4ed34cce3e28857103"
+    },
+    {
+      "path": "results/polycrystal_w8/capture/PC-RVE-CALIBRATION-A-001/capture_summary.json",
+      "bytes": 1535,
+      "sha256": "02d869171ed18502d1fab0635f6e31811708111e34aab3df0a89b8fadb63f78a"
+    },
+    {
+      "path": "results/polycrystal_w8/capture/PC-RVE-CALIBRATION-A-001/run_status.json",
+      "bytes": 342,
+      "sha256": "667dacd8c7cc8bbe269bc52b6e2a1754467457f4cf8e6961b29b7270e9a9402b"
+    },
+    {
+      "path": "results/polycrystal_w8/capture/PC-RVE-FINAL-A-001/capture_summary.json",
+      "bytes": 1514,
+      "sha256": "34bd3f59319da03760d5b1ddc864c457d562acc0d9305e9b3be3669f3da5c990"
+    },
+    {
+      "path": "results/polycrystal_w8/capture/PC-RVE-FINAL-A-001/run_status.json",
+      "bytes": 324,
+      "sha256": "38ceb31e5a0b5f7adf33c0f03d54957ce04a3cf3bd0b4342e81c2df59625decb"
+    },
+    {
+      "path": "results/polycrystal_w8/capture/PC-RVE-TRAIN-A-001/capture_summary.json",
+      "bytes": 1514,
+      "sha256": "2d97f51b98d7e0c66c5c43a566c8886810a7b81e459d744d50cf72e205ba0ef9"
+    },
+    {
+      "path": "results/polycrystal_w8/capture/PC-RVE-TRAIN-A-001/run_status.json",
+      "bytes": 324,
+      "sha256": "706c3690e0162f1c961c80b9cff2d9678c756f07a54b9b042c48b0f63326af30"
+    },
+    {
+      "path": "results/polycrystal_w8/capture/PC-RVE-TRAIN-A-002/capture_summary.json",
+      "bytes": 1514,
+      "sha256": "a3fbd9646428631cdf8299e1195d23704a435bb239c57044f827bbf9cd16bbec"
+    },
+    {
+      "path": "results/polycrystal_w8/capture/PC-RVE-TRAIN-A-002/run_status.json",
+      "bytes": 324,
+      "sha256": "c500612516c074124437e7871108980d817abbe8e87c898a8c99e15ae62bd232"
+    },
+    {
+      "path": "results/polycrystal_w8/capture/PC-RVE-TRAIN-A-003/capture_summary.json",
+      "bytes": 1523,
+      "sha256": "f07da64947d2afa2b5e3d6e8020c39ceed42bdffdcb4f4c25a9f6cf7d6814cfb"
+    },
+    {
+      "path": "results/polycrystal_w8/capture/PC-RVE-TRAIN-A-003/run_status.json",
+      "bytes": 329,
+      "sha256": "8879716df76d359d815769519c134f318a68a33527f8165a2ab479e1520f3e11"
+    },
+    {
+      "path": "results/polycrystal_w8/d03_frozen_split.json",
+      "bytes": 29209,
+      "sha256": "d1665bfca98d1df2d132d33b73dcce45a268b15a4782f5e3676c8ee36e594598"
+    },
+    {
+      "path": "results/polycrystal_w8/evaluation/increment_metrics.json",
+      "bytes": 44505,
+      "sha256": "9fbb933997f3cb427437197112dad0210849a5ec71aeaa08e550eab0ec05c40a"
+    },
+    {
+      "path": "results/polycrystal_w8/fortran_poly_parity.json",
+      "bytes": 1554,
+      "sha256": "a5934dc086cfdda83d447bfd18aa27da90142244dfebe84973c5223455ab03a3"
+    },
+    {
+      "path": "results/polycrystal_w8/gate_selection_calibration.json",
+      "bytes": 1261,
+      "sha256": "47c4df422e941369c2e26baaba25da858e8c889eb95f9b1afa276d00cc8d7aa1"
+    },
+    {
+      "path": "results/polycrystal_w8/generated_inputs.json",
+      "bytes": 6583,
+      "sha256": "50c2f086bd2b7c85598032dadec5bdb2832a4e652276ede305a3adbf2b2d45b4"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/cal_gate/analysis.msg",
+      "bytes": 59329,
+      "sha256": "dd0aa20d52bdb43a4608db3fb85ff7cbdcbd51eae9874a522ef3c879d3e37a52"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/cal_gate/analysis.sta",
+      "bytes": 2143,
+      "sha256": "c04924985049e69edadf3e5dc78a9c138e18141efad9c7ac806341d4ef1ddef7"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/cal_gate/final_stress_ip.csv.gz",
+      "bytes": 702680,
+      "sha256": "6eedcae168d0740d1190e7b8020d6b15074932df0b3c225d8284a130cc3a0d10"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/cal_gate/job_summary.json",
+      "bytes": 2162,
+      "sha256": "be686cc96c9e167233f7eae3f8ddc3fcdf1313c9aa9a0f9697052c716220d458"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/cal_gate/predict_log.csv.gz",
+      "bytes": 16311512,
+      "sha256": "52703cf1ff16b1db2884e5824b66e7928277b0258fc22b1436313714dd0f9cfe"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/cal_gru_u/analysis.msg",
+      "bytes": 59328,
+      "sha256": "fb23e4d1b377968bbd7d0f557505c4968733c9c9d8d2a286781d8a8b9712e2eb"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/cal_gru_u/analysis.sta",
+      "bytes": 2143,
+      "sha256": "ea86e65a2d5dcd05e6f20d82fa4d1e5cd190f8a88ca4a63cf7a953b91cf1696f"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/cal_gru_u/final_stress_ip.csv.gz",
+      "bytes": 702682,
+      "sha256": "d5e7ad83ebf2b7f70f142e51213987c5e6f5c015df6eafecc79d85deb3bdc4fe"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/cal_gru_u/job_summary.json",
+      "bytes": 2150,
+      "sha256": "32f2831ba650df02de0bf5b77bada3e47a1438249b6244aa0fee46a9611bf422"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/cal_gru_u/predict_log.csv.gz",
+      "bytes": 16243043,
+      "sha256": "9cf5ffcd1f26509f89a0e11d845f4020c9dbf5e459de10fa1e331ad108d6e4b1"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/cal_mlp/analysis.msg",
+      "bytes": 59336,
+      "sha256": "d86dab8c0b57055c1824750654d8791eb396860def9ad8150f24a9c5dfb4f29f"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/cal_mlp/analysis.sta",
+      "bytes": 2143,
+      "sha256": "6492dda43a49bb672413113d1ed4f16b421b270927af99653f95ea6a80b7840b"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/cal_mlp/final_stress_ip.csv.gz",
+      "bytes": 702675,
+      "sha256": "5e84ac2b396fdcd766827c81c73c3c45c7be094870c19af596557f4fb31247a8"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/cal_mlp/job_summary.json",
+      "bytes": 2103,
+      "sha256": "773dce310e5b475acfbafb63575af09932b8569c77e8409a79e1e27725cbb0ab"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/cal_mlp/predict_log.csv.gz",
+      "bytes": 14667187,
+      "sha256": "ce6956a95164be6fd2a4df92e895a496f9ab8cf1e12dd6d67f50d4d19f00c652"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/cal_off/analysis.msg",
+      "bytes": 59337,
+      "sha256": "c86bd32d0ca3bdb9fcb00a041a4bb64b8984d01431dfbd18e676366c8e15dba9"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/cal_off/analysis.sta",
+      "bytes": 2143,
+      "sha256": "54fa833d302dfe76cae6b3993f1714daa53075c6cef26d5351be3b9b425cb614"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/cal_off/final_stress_ip.csv.gz",
+      "bytes": 702681,
+      "sha256": "4b22fe20395da46a7c5e8060886bfe8fef72b5c40e0879047688d528f355a525"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/cal_off/job_summary.json",
+      "bytes": 1117,
+      "sha256": "5d7fa1f6700051daa222e792fecd7e4d6b87f9f48e6198374fc0d10e75c5ba8d"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/cal_rec/analysis.msg",
+      "bytes": 59298,
+      "sha256": "757b947cc1b364d2eaf2605f1da29f38edad966ede52d8a1f329a5dc4477aa5f"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/cal_rec/analysis.sta",
+      "bytes": 2143,
+      "sha256": "197db0e6d09b0c69789ef4380ecf73722dda0201f359175b706a619180bc1d49"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/cal_rec/final_stress_ip.csv.gz",
+      "bytes": 702681,
+      "sha256": "15b467a96c41d1d9f318f5551fa380aa1ebe4d5bc24da40c851ca396a1b985d9"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/cal_rec/job_summary.json",
+      "bytes": 2140,
+      "sha256": "4bcacf398a6ff48c580673506e27debabafc05bcd83316d5fccbacae751bc037"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/cal_rec/predict_log.csv.gz",
+      "bytes": 16264398,
+      "sha256": "0cced734a0742871b99ff162bbaab1e96047cb5ada953a8e3be4effbb0fbdbfd"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/final_gate/analysis.msg",
+      "bytes": 57275,
+      "sha256": "74d2f67713e54477242f4262b626b5e52462fe8a59e4db80a9578f33b8ecabf4"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/final_gate/analysis.sta",
+      "bytes": 2143,
+      "sha256": "0c6f249ac72ef1253788ec9d8a6aed18925dde4007eb67b4f6d4a3b8d73112c5"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/final_gate/final_stress_ip.csv.gz",
+      "bytes": 705588,
+      "sha256": "5c37a572785452d5a0b9ec67ebe5351a338c08a564ba859ff9aca1b1f4453d5f"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/final_gate/job_summary.json",
+      "bytes": 2181,
+      "sha256": "27798fff2933f32c11a5cf9888e64129ee9edcc8ec63f54184bb9acb78e0d609"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/final_gate/predict_log.csv.gz",
+      "bytes": 16334654,
+      "sha256": "689ac6ef1cd8f3d967cd2573d9cde487dfe88ba135a6ed6badcd752003831d61"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/final_gru_u/analysis.msg",
+      "bytes": 57277,
+      "sha256": "c938ae1dd24940e17258c51b28e34dfddaa42e11aa37e9cd7a37333758ff16eb"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/final_gru_u/analysis.sta",
+      "bytes": 2143,
+      "sha256": "0e9e58643d17f6273bf8c4bd4b78d8d7567b951fa693d3ba5402aed1d45582ca"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/final_gru_u/final_stress_ip.csv.gz",
+      "bytes": 705595,
+      "sha256": "365a7e8cda8a7ec6a5224c3d1f51f0311a44a422c4a291109a2b7ff6e2a39224"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/final_gru_u/job_summary.json",
+      "bytes": 2155,
+      "sha256": "aee48f8213226464a8b8ede8f5853fc180e626790172e9a903623d2f645e8794"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/final_gru_u/predict_log.csv.gz",
+      "bytes": 16267481,
+      "sha256": "b346b1083022436f454bf08639f676790a7a6d5a3638b0ebce764e60b237e655"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/final_mlp/analysis.msg",
+      "bytes": 57277,
+      "sha256": "de15a099f912060e57053b7f811ecd238d24f3d767152a22abca9bb2d9ef4028"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/final_mlp/analysis.sta",
+      "bytes": 2143,
+      "sha256": "dd9614357370b419bc861965389d1d4c1981183748a68bda02f3d823a4753249"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/final_mlp/final_stress_ip.csv.gz",
+      "bytes": 705592,
+      "sha256": "6c6d21629d49fc78ca4aa33984a6bc4e68e038c08b4acc4c34680855cf369bde"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/final_mlp/job_summary.json",
+      "bytes": 2105,
+      "sha256": "fd2cd4740213c750548034c6f52a8e9fbb403b64711d44b98ea2485d0b52a823"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/final_mlp/predict_log.csv.gz",
+      "bytes": 14657649,
+      "sha256": "f239090c5601aa7db8742a77ef29eeb4d6b9b37fef07ac6dd3146b12c185ca33"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/final_off/analysis.msg",
+      "bytes": 57267,
+      "sha256": "d60f707d1a8cf86ec5a396ae3e42464c4601da1a86ba77f2a5d97cdb75639f7b"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/final_off/analysis.sta",
+      "bytes": 2143,
+      "sha256": "9c5535730b008457f172add3ff96a5127fc7eca4852cd2dd3549f44050bc5500"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/final_off/final_stress_ip.csv.gz",
+      "bytes": 705590,
+      "sha256": "babe961563c8b28486974d91258b66ecfe6e3ee35c2000a65a821c4e8e304852"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/final_off/job_summary.json",
+      "bytes": 1115,
+      "sha256": "04275cfada8b5b4347f8796d4a50c1a7ddcb6acb78b28c253d05f0bcf70182b1"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/final_rec/analysis.msg",
+      "bytes": 57277,
+      "sha256": "e98ea026dab9415d2237cd73f305f537b3fd64ceb6e2c3493105ed9e52c93755"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/final_rec/analysis.sta",
+      "bytes": 2143,
+      "sha256": "6d9073e37cc7d24ca006c3d7ec537e23bb85f820c3348da33eece05570e0d6f6"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/final_rec/final_stress_ip.csv.gz",
+      "bytes": 705590,
+      "sha256": "4638d49cf4bc279affa6d78bfe3bc6905d5d07187575e6082be0f503e16ae2c4"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/final_rec/job_summary.json",
+      "bytes": 2151,
+      "sha256": "f4e17374b7dbe7e53be90a02a23eb945e2a3c81ddb2066c79806406bfff06530"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/final_rec/predict_log.csv.gz",
+      "bytes": 16290140,
+      "sha256": "eb4035120d5ea40581b1ab0724de91fad0c24724da5ed64776bff46bc277b357"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/real_newton_summary.json",
+      "bytes": 25929,
+      "sha256": "fa0844ec4433df4f923fc5936939c4dc9746d2c75119e3393e56c61b490ac753"
+    },
+    {
+      "path": "results/polycrystal_w8/training/seed20261224_history.csv",
+      "bytes": 6923,
+      "sha256": "11b2a4906625ffda464c0baf2292f6759e94f6e9ba57c0ddd0eb01a45a87806b"
+    },
+    {
+      "path": "results/polycrystal_w8/training/seed20261224_metrics.json",
+      "bytes": 1502,
+      "sha256": "dd56627dd37d45f32be4d2243b5f7d24453871ee8c9f06dadb1459ba660dee35"
+    },
+    {
+      "path": "results/polycrystal_w8/training/seed20261225_history.csv",
+      "bytes": 6934,
+      "sha256": "307c6f2fa570105bd7c680bc8a24d8ab22ee8a7c0be585ad814e9caa32bc2270"
+    },
+    {
+      "path": "results/polycrystal_w8/training/seed20261225_metrics.json",
+      "bytes": 1502,
+      "sha256": "1571202e878ff5459771ab054a6b6b9f51be7eb5f6b31d0f5050f8a3c7f19c39"
+    },
+    {
+      "path": "results/polycrystal_w8/training/seed20261226_history.csv",
+      "bytes": 6922,
+      "sha256": "596e3e29444d86eb7fa5b0dd4c466cc463fd54232f3301d74a4012dfeea16aff"
+    },
+    {
+      "path": "results/polycrystal_w8/training/seed20261226_metrics.json",
+      "bytes": 1502,
+      "sha256": "aca9bc37528d5176032bec6023788eeaa9defbeb4dbfac4c28c617c1427a6fe4"
+    },
+    {
+      "path": "results/polycrystal_w8/training/seed20261227_history.csv",
+      "bytes": 6951,
+      "sha256": "42ce5bbbbbfc7ea84d68d64b5b473286b912c89351c929151c4fcf240caee5ee"
+    },
+    {
+      "path": "results/polycrystal_w8/training/seed20261227_metrics.json",
+      "bytes": 1504,
+      "sha256": "dbb255c5122a88492a82ccb688bd05060c2867b677cfc2d66bf2c1bc0103d8d4"
+    },
+    {
+      "path": "results/polycrystal_w8/training/seed20261228_history.csv",
+      "bytes": 6930,
+      "sha256": "ea0d1fe0e54945af37221bfa3aabc53a007fa9190d73259a7ef05dcda0df8513"
+    },
+    {
+      "path": "results/polycrystal_w8/training/seed20261228_metrics.json",
+      "bytes": 1501,
+      "sha256": "dbd9929db04448de07709f489bbf7f5d2231d1d10dfd96f45d1c01c433b26736"
+    },
+    {
+      "path": "results/polycrystal_w8/training/sparse_mlp24_seed20261226_history.csv",
+      "bytes": 18521,
+      "sha256": "feaf97a2b8d3d460eef81359af949462867ad837ad75cf3efabb092274be5d77"
+    },
+    {
+      "path": "results/polycrystal_w8/training/sparse_mlp24_seed20261226_metrics.json",
+      "bytes": 1361,
+      "sha256": "aaed637e2b89c49bed2413c9e4f67822a124b652aa2813d0f92f846dfeb24e4d"
+    },
+    {
+      "path": "src_polycrystal/build_w8.py",
+      "bytes": 3236,
+      "sha256": "49134c25bf060c363e5456d518a982c981ef92519fcea9b6d94553579820682e"
+    },
+    {
+      "path": "src_polycrystal/extract_w8_final_stress.py",
+      "bytes": 1141,
+      "sha256": "ceaf9cb20f9bf61489b12a37fedff41a95d055af65415371ded7cb61276026a8"
+    },
+    {
+      "path": "src_polycrystal/w8_analyze.py",
+      "bytes": 10539,
+      "sha256": "35e3fef11d46c48fcd2a6281594719265c5b90889086893644a8ed375cf3e365"
+    },
+    {
+      "path": "src_polycrystal/w8_evaluate.py",
+      "bytes": 8348,
+      "sha256": "b3c236ceaca4c5f1d0975277291cfb5b4218533b0e009e40c0eeea7ced5ad0ad"
+    },
+    {
+      "path": "src_polycrystal/w8_newton_eval.py",
+      "bytes": 14807,
+      "sha256": "3d4b473980683212b03509c31d0e03ee6c004d31d07818488138299cb372f0e2"
+    },
+    {
+      "path": "src_polycrystal/w8_online_assets.py",
+      "bytes": 4720,
+      "sha256": "b20f1f4bf395da71992c6abbad57e3937700c5a5113f4773ad76e9a39c74a4c3"
+    },
+    {
+      "path": "src_polycrystal/w8_poly_capture.py",
+      "bytes": 17165,
+      "sha256": "171a327c4087c27b478efe189362af4d68f9041296880d897528b4bad75ae2e8"
+    },
+    {
+      "path": "src_polycrystal/w8_poly_train.py",
+      "bytes": 16348,
+      "sha256": "9c408a7fca6e87386e048a169a8e0cbe301e059cd90d1cade41d5bf323b90616"
+    },
+    {
+      "path": "src_polycrystal/w8_sparse_mlp.py",
+      "bytes": 6950,
+      "sha256": "16a9a5a60305584d290e8e7187eb559128a2c52868b5f843ca742f8948699464"
+    },
+    {
+      "path": "src_polycrystal/w8_split.py",
+      "bytes": 5634,
+      "sha256": "92189d02bc294ec0a09f96184e9fbb19cd935b3139919b369a1cf4049123e1e4"
+    },
+    {
+      "path": "tests/test_polycrystal_w8.py",
+      "bytes": 8663,
+      "sha256": "59361cb30317e99987521ee11035082ccdb2b72e36ba6f7ab2f7eb128aaa3ea4"
+    }
+  ],
+  "large_ignored_local_only": [
+    "results/polycrystal_w8/raw",
+    "temp_w8_capture",
+    "temp_w8_online",
+    "results/polycrystal_w8/capture/*/w8_*.console.log"
+  ]
+}

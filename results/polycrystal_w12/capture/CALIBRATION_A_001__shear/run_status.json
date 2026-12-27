@@ -1,0 +1,9 @@
+{
+  "rve_id": "PC-RVE-CALIBRATION-A-001",
+  "path_key": "shear",
+  "job": "w12_CALIBRATION_A_001__shear",
+  "elapsed_wall_s": 115.49189901351929,
+  "raw_bytes": 574387655,
+  "raw_sha256": "c9cd98d08990ebbae9ff97c2fbf2b5cb9113f83dd91600e48490679bda71d60e",
+  "sta_sha256": "7ba3411d8baa693dd3d19b02412d7078af8e940e2466ef3afd687675e13a4ce4"
+}

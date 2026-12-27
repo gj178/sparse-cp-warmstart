@@ -1,0 +1,36 @@
+{
+  "schema_version": "polycrystal_w5_uniaxial_macro_stress_v1",
+  "protocol_id": "PC-W5-M04-UNIAXIAL-MACRO-STRESS-V1",
+  "status": "implementation_candidate_for_macro_stress_free_uniaxial_tension_compression",
+  "source_base_deck": "experiments/polycrystal_w2/candidates/PC-W2-RVE030-C12_C3D8.inp",
+  "source_base_deck_sha256": "6817c817fd3bf0e12d3f61f79e2e7e262e699c80ca4637e932b6210949192b1b",
+  "condition": {
+    "description": "Axial macro strain Hxx is prescribed. Lateral normal reference DOFs Y2=Hyy, Z3=Hzz and upper symmetric shear coordinates Y1=Hxy, Z1=Hxz, Z2=Hyz are unconstrained and carry no external load, so equilibrium drives all lateral normal and shear stress conjugates to zero. Lower shear/rotation coordinates X2=Hyx, X3=Hzx, Y3=Hzy remain zero, fixing macro spin while allowing symmetric shear relaxation. This targets a full periodic uniaxial macro-stress state.",
+    "prescribed_macro_dofs": ["X1", "X2", "X3", "Y3"],
+    "free_macro_dofs": ["Y1", "Y2", "Z1", "Z2", "Z3"],
+    "fixed_zero_macro_dofs": ["X2", "X3", "Y3"],
+    "expected_lateral_response": "Hyy and Hzz are solved by Abaqus from zero generalized lateral force; they are output, not prescribed."
+  },
+  "common_step": {"max_increments": 10000, "initial_increment": 0.01, "minimum_increment": 1e-08, "maximum_increment": 0.05, "amplitude_samples": 11},
+  "amplitudes": [
+    {"name": "W5_RAMP", "kind": "tabular", "points": [[0.0,0.0],[0.1,0.1],[0.2,0.2],[0.3,0.3],[0.4,0.4],[0.5,0.5],[0.6,0.6],[0.7,0.7],[0.8,0.8],[0.9,0.9],[1.0,1.0]]}
+  ],
+  "paths": [
+    {
+      "id": "W5_UNIAXIAL_TENSION", "family": "uniaxial_macro_stress_tension", "step_name": "W5_UNIAXIAL_TENSION", "time_period": 1.0, "resolution": 12,
+      "description": "Periodic uniaxial-macro-stress-intended tension: Hxx=+0.02*t prescribed; Hyy,Hzz are free zero-force macro DOFs.",
+      "common_step": {"max_increments": 10000, "initial_increment": 0.01, "minimum_increment": 1e-08, "maximum_increment": 0.05},
+      "macro_prescriptions": [{"axis": "X", "dof": 1, "value": 0.02, "amplitude": "W5_RAMP"}],
+      "free_macro_dofs": ["Y1", "Y2", "Z1", "Z2", "Z3"],
+      "history_sets": [{"set": "W45_MACRO_X", "components": "U1, RF1"}, {"set": "W45_MACRO_Y", "components": "U2, RF2"}, {"set": "W45_MACRO_Z", "components": "U3, RF3"}]
+    },
+    {
+      "id": "W5_UNIAXIAL_COMPRESSION", "family": "uniaxial_macro_stress_compression", "step_name": "W5_UNIAXIAL_COMPRESSION", "time_period": 1.0, "resolution": 12,
+      "description": "Periodic uniaxial-macro-stress-intended compression: Hxx=-0.02*t prescribed; Hyy,Hzz are free zero-force macro DOFs.",
+      "common_step": {"max_increments": 10000, "initial_increment": 0.01, "minimum_increment": 1e-08, "maximum_increment": 0.05},
+      "macro_prescriptions": [{"axis": "X", "dof": 1, "value": -0.02, "amplitude": "W5_RAMP"}],
+      "free_macro_dofs": ["Y1", "Y2", "Z1", "Z2", "Z3"],
+      "history_sets": [{"set": "W45_MACRO_X", "components": "U1, RF1"}, {"set": "W45_MACRO_Y", "components": "U2, RF2"}, {"set": "W45_MACRO_Z", "components": "U3, RF3"}]
+    }
+  ]
+}

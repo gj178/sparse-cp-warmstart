@@ -1,0 +1,69 @@
+{
+  "schema_version": "polycrystal_input_manifest_v1",
+  "inputs": [
+    {
+      "path": "configs/polycrystal_w1_rve30.json",
+      "role": "w1_rve_config",
+      "bytes": 2523,
+      "sha256": "977615cdbbc4f6afba1a601ea345671e247698ed811b533fd14fc0e99e7fe072"
+    },
+    {
+      "path": "configs/polycrystal_w1_scope.json",
+      "role": "frozen_scope",
+      "bytes": 4719,
+      "sha256": "e5f3079c0d27e7eca6865edfbb56b346c1d15822a29cf4b7ec391086ff075f7e"
+    },
+    {
+      "path": "configs/polycrystal_w2_m03_candidates.json",
+      "role": "w2_candidate_matrix_config",
+      "bytes": 4015,
+      "sha256": "e67e566ff8a482474a1d19657ead3f8ae07c2b14f17815b4baa8f20b76b76853"
+    },
+    {
+      "path": "configs/polycrystal_w3_m04_displacement_paths.json",
+      "role": "w3_path_config",
+      "bytes": 7801,
+      "sha256": "a2afebaff064b44cdcead40d90f5308d57183c99a0476602f13498088efa8b0e"
+    },
+    {
+      "path": "experiments/polycrystal_w2/candidates/PC-W2-RVE030-C12_C3D8.inp",
+      "role": "w3_geometry_materials_base",
+      "bytes": 270011,
+      "sha256": "6817c817fd3bf0e12d3f61f79e2e7e262e699c80ca4637e932b6210949192b1b"
+    },
+    {
+      "path": "experiments/polycrystal_w3/displacement/W3_COMPRESSION_RVE030_C12.inp",
+      "role": "w3_solver_input_compression",
+      "bytes": 276185,
+      "sha256": "24f563ba66552723af67c06d206e0fd7601a574a81e032cbfce9562ee256528d"
+    },
+    {
+      "path": "experiments/polycrystal_w3/displacement/W3_NONPROP_CYCLE_RVE030_C12.inp",
+      "role": "w3_solver_input_nonproportional_cyclic",
+      "bytes": 277154,
+      "sha256": "5cc3a6ffac6ed6615936de2db79dc960940de1ff5fa55a77a2d08236ad937bfa"
+    },
+    {
+      "path": "experiments/polycrystal_w3/displacement/W3_SHEAR_RVE030_C12.inp",
+      "role": "w3_solver_input_shear",
+      "bytes": 276211,
+      "sha256": "798a7e08fbe327e1281ce21260b16187caa149c417e902f56e347c562972e028"
+    },
+    {
+      "path": "experiments/polycrystal_w3/displacement/W3_TENSION_RVE030_C12.inp",
+      "role": "w3_solver_input_tension",
+      "bytes": 276168,
+      "sha256": "b268a56e4df58df7f2b2c5fba3af6769038cf18cab217eb3ad1964ad020f6fb5"
+    }
+  ],
+  "generated_results": [
+    {
+      "path": "results/polycrystal_w3/m04_boundary_checks.json",
+      "sha256": "35457eb5daeef132f415384514d20d88f1345756941da3a953080f93a08bb833"
+    },
+    {
+      "path": "results/polycrystal_w3/m04_path_specs_resolved.json",
+      "sha256": "2056e0d6e829657f207a8072c92f8488ca4451c2ac0501357353c344b37a6f40"
+    }
+  ]
+}

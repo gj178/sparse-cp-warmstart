@@ -1,0 +1,220 @@
+{
+  "schema_version": "polycrystal_w17_claim_ledger_v1",
+  "generated_at_utc": "2026-12-27T12:36:13.507405+00:00",
+  "claims": [
+    {
+      "id": "C01",
+      "claim": "多晶专用train-only归一化和重训练改善单轴增量精度。",
+      "direction": "positive",
+      "evidence_strength": "exploratory_single_path_five_RVE",
+      "evidence": [
+        {
+          "path": "results/polycrystal_w8/evaluation/increment_metrics.json",
+          "sha256": "9fbb933997f3cb427437197112dad0210849a5ec71aeaa08e550eab0ec05c40a"
+        },
+        {
+          "path": "data_polycrystal_w8/normalizer_d03_train_only_v1.json",
+          "sha256": "5f5114ada02e2431a16b21e6ebc0879684602747b1132328a41e3418cbfab541"
+        }
+      ],
+      "limits": "W8五GRU集成最终RVE 0.986 MPa；只有一个单轴路径；最终角色A001已用于方法开发。",
+      "review_status": "pending_R2_R3_R4"
+    },
+    {
+      "id": "C02",
+      "claim": "路径专用紧凑GRU32专家在拉/压/剪validation上优于继承单胞五模型。",
+      "direction": "positive",
+      "evidence_strength": "one_validation_RVE_per_path",
+      "evidence": [
+        {
+          "path": "results/polycrystal_w16/path_experts_validation_report.json",
+          "sha256": "af73fc2c210982d05ee478964f5b2470cb9607ec16988bd44cb88055da675b80"
+        }
+      ],
+      "limits": "五种子均值1.527/1.554/1.273 MPa；集成为1.435/1.465/1.184；validation RVE共享，不是五个独立RVE。",
+      "review_status": "pending_R2_R3_R4"
+    },
+    {
+      "id": "C03",
+      "claim": "路径平衡教师蒸馏改善W13统一学生所有四路径，但仍不能作为统一部署模型。",
+      "direction": "mixed",
+      "evidence_strength": "validation_only_negative_boundary",
+      "evidence": [
+        {
+          "path": "results/polycrystal_w14/optimized_validation_report.json",
+          "sha256": "63a72bee7ad7f60c9559f08de745d2462235ad3d97d504f502adaccb4f8e1ceb"
+        },
+        {
+          "path": "results/polycrystal_w12/w13_multipath_gate_report.json",
+          "sha256": "20f18dc78dd8981cecae3367cfe3375bb6dd6f35aa72a3d5f2eefb577929dd9f"
+        }
+      ],
+      "limits": "W14相对W13下降14.6–37.6%，但拉/压/剪仍弱于继承模型，非比例尾部大。",
+      "review_status": "pending_R2_R3_R4"
+    },
+    {
+      "id": "C04",
+      "claim": "四路径真实接受增量数据可闭合捕获到HDF5并用于无角色泄漏训练。",
+      "direction": "positive",
+      "evidence_strength": "dataset_engineering",
+      "evidence": [
+        {
+          "path": "results/polycrystal_w12/d09_multipath_registry.json",
+          "sha256": "46c4a02876c51676cfa697ad7bafbae8e246d54d3fef27220d5ec128d3731a22"
+        },
+        {
+          "path": "data_polycrystal_w12/normalizer_multipath_train_only_v1.json",
+          "sha256": "691ab2e7c4b48ce7505ead4b7905fbac7594b101046595d3588cc9185264cf35"
+        }
+      ],
+      "limits": "16条轨迹=4路径×4活性角色；前应力闭合0；最终RVE未进入。",
+      "review_status": "pending_R2_R3_R4"
+    },
+    {
+      "id": "C05",
+      "claim": "W16已知路径路由在calibration真实hybrid中降低晶内Newton工作。",
+      "direction": "positive_local",
+      "evidence_strength": "calibration_single_RVE_paired",
+      "evidence": [
+        {
+          "path": "results/polycrystal_w16/routed_experts_newton_report.json",
+          "sha256": "a1d2b027bff5a62548adaf4063aaff704d6ac1979aa5d104c8bf3450ae956c81"
+        },
+        {
+          "path": "results/polycrystal_w15/safe_predictor_optimization_report.json",
+          "sha256": "d3efb7cac1c766675d5faeb26e8e15754b5e7c1857e8d2a8b6d9567b8e0003b9"
+        }
+      ],
+      "limits": "拉伸/压缩/剪切−9.95/−9.95/−7.10%；非比例安全方案−0.87%；全部是一个calibration RVE的固定路径配对。",
+      "review_status": "pending_R2_R3_R4"
+    },
+    {
+      "id": "C06",
+      "claim": "当前hybrid没有降低全局Newton迭代或自动切回次数。",
+      "direction": "negative_global",
+      "evidence_strength": "calibration_paired_descriptive",
+      "evidence": [
+        {
+          "path": "results/polycrystal_w16/routed_experts_newton_report.json",
+          "sha256": "a1d2b027bff5a62548adaf4063aaff704d6ac1979aa5d104c8bf3450ae956c81"
+        }
+      ],
+      "limits": "四路径record/hybrid全局迭代分别42/42、42/42、35/35、83/83；切回均1。",
+      "review_status": "pending_R2_R3_R4"
+    },
+    {
+      "id": "C07",
+      "claim": "推理前SDV门控在模型计算前跳过非比例75%状态，并将全量预测的有害初值转为小幅局部收益。",
+      "direction": "positive_mechanism",
+      "evidence_strength": "calibration_only",
+      "evidence": [
+        {
+          "path": "results/polycrystal_w15/safe_predictor_optimization_report.json",
+          "sha256": "d3efb7cac1c766675d5faeb26e8e15754b5e7c1857e8d2a8b6d9567b8e0003b9"
+        }
+      ],
+      "limits": "全部α=1为+7.14%工作；α=.25+门控为−0.87%，使用25%状态；CPU64 s仍高于off 50 s。",
+      "review_status": "pending_R2_R3_R4"
+    },
+    {
+      "id": "C08",
+      "claim": "开启逐状态诊断的W16非静默运行总CPU高于predictor off；该差值不是纯推理成本。",
+      "direction": "negative_engineering",
+      "evidence_strength": "calibration_nonsilent_descriptive_CPU",
+      "evidence": [
+        {
+          "path": "results/polycrystal_w16/routed_experts_newton_report.json",
+          "sha256": "a1d2b027bff5a62548adaf4063aaff704d6ac1979aa5d104c8bf3450ae956c81"
+        }
+      ],
+      "limits": "普通路径多7/7/8 s、非比例多14 s；predictor作业同时写诊断日志，不能把全部差值归于推理，也不能替代匹配静默计时。",
+      "review_status": "pending_R2_R3_R4"
+    },
+    {
+      "id": "C09",
+      "claim": "实际W16拉伸路径专家的四对匹配静默计时未显示CPU或墙钟收益。",
+      "direction": "negative_engineering",
+      "evidence_strength": "one_RVE_one_path_four_counterbalanced_pairs",
+      "evidence": [
+        {
+          "path": "results/polycrystal_w19/tension_matched_timing_report.json",
+          "sha256": "bb3b2c2e5c409f976b2c3d762bed4783a342a1cd2f941c197700bbdd85f37a48"
+        }
+      ],
+      "limits": "四轮固定计数均复现局部工作4,184,317；开启均值26.50 s CPU/30.50 s墙钟，off25.00 s/29.25 s，配对总净差均值+1.50 s/+1.25 s且四对方向均为正；仅是单RVE整数秒描述统计。",
+      "review_status": "pending_R2_R3_R4"
+    },
+    {
+      "id": "C10",
+      "claim": "当前证据不足以支持普适多路径加速、总体置信区间、最终确认或生产并行签署。",
+      "direction": "boundary",
+      "evidence_strength": "explicit_scope_limit",
+      "evidence": [
+        {
+          "path": "results/polycrystal_w10/m07_evidence_review_packet.json",
+          "sha256": "ea44fedb556530361bd21f49bb978c2292033d03c29e0daf8426d5977194b845"
+        },
+        {
+          "path": "results/polycrystal_w10/d07_power_report.json",
+          "sha256": "700f95a631963d2ad31e4e4ad127f99dfc6c3be0f64b60ab8796816e41ff80a2"
+        },
+        {
+          "path": "results/polycrystal_w15/w15_calibration_newton_report.json",
+          "sha256": "e180014111a7e728c77f4983c4649a0bd868f439f7ace819c7d216dab96de8aa"
+        }
+      ],
+      "limits": "最终池缺口、R2/R3/R4未签、S06重启/异常压力未关闭；E01/E02保持blocked。",
+      "review_status": "pending_R2_R3_R4"
+    },
+    {
+      "id": "C11",
+      "claim": "W16目录原三对静默计时属于W9旧H32而非W16路径专家；非静默约+7 s与W19匹配静默约+1.5 s必须分口径报告。",
+      "direction": "measurement_correction",
+      "evidence_strength": "source_and_counter_identity_audit_plus_matched_repeats",
+      "evidence": [
+        {
+          "path": "results/polycrystal_w19/tension_matched_timing_report.json",
+          "sha256": "bb3b2c2e5c409f976b2c3d762bed4783a342a1cd2f941c197700bbdd85f37a48"
+        },
+        {
+          "path": "results/polycrystal_w16/alternating_timing_report.json",
+          "sha256": "e3403013f8a6190c26b8844ff3d2dd82e8d2fa55270893df88d96eeb1e702bfb"
+        },
+        {
+          "path": "src_polycrystal/w16_timing.py",
+          "sha256": "8189e11b31a00a6d88137f6800cd107f6623ab34e1f7b5edd2e57849a8dd7efa"
+        },
+        {
+          "path": "src_polycrystal/w10_s06.py",
+          "sha256": "ed3e7a09f65faa99e28fb3e10f4ed727122932cbc8cfb377293d506dafb971b8"
+        }
+      ],
+      "limits": "原W16计时局部工作3,846,334；W19实际专家四轮均为4,184,317。非静默差值包含诊断，W19完整静默总净差仍含推理、特征、缓存、固定计数与状态管理，二者都不是纯网络计算时间。",
+      "review_status": "pending_R2_R3_R4"
+    }
+  ],
+  "signatures": {
+    "R2_mechanics": {
+      "reviewer": null,
+      "decision": "pending",
+      "date": null
+    },
+    "R3_statistics_ML": {
+      "reviewer": null,
+      "decision": "pending",
+      "date": null
+    },
+    "R4_scope": {
+      "reviewer": null,
+      "decision": "pending",
+      "date": null
+    }
+  },
+  "forbidden_phrases_without_new_evidence": [
+    "general/universal speedup",
+    "production-ready parallel predictor",
+    "independent final confirmation",
+    "population-significant improvement from one RVE",
+    "integrated points or UMAT calls as independent replicates"
+  ]
+}

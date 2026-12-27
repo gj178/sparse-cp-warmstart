@@ -1,0 +1,9 @@
+{
+  "rve_id": "PC-RVE-TRAIN-A-003",
+  "path_key": "compression",
+  "job": "w12_TRAIN_A_003__compression",
+  "elapsed_wall_s": 121.40793442726135,
+  "raw_bytes": 574387655,
+  "raw_sha256": "87e7256c1c1609b6ceb89fd411db6ec60f881218a7539d8a95e9a6861a8e1a97",
+  "sta_sha256": "c420d8498a16f802510111927527cc04872acdc235b5554897bb1831e2376647"
+}

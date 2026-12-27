@@ -1,0 +1,267 @@
+{
+  "schema_version": "polycrystal_w16_path_experts_validation_v1",
+  "status": "per_path_five_seed_training_complete",
+  "summary": {
+    "tension": {
+      "n_seeds": 5,
+      "mean": 1.526550555229187,
+      "sample_sd_ddof1": 0.07170115772165421,
+      "min": 1.4238052368164062,
+      "max": 1.5853031873703003,
+      "seeds": [
+        {
+          "seed": 20261224,
+          "best_epoch": 90,
+          "validation": {
+            "component_RMSE_MPa": 1.4238052368164062,
+            "component_MAE_MPa": 0.8310745358467102,
+            "max_abs_component_MPa": 18.61138153076172,
+            "all_finite": true
+          }
+        },
+        {
+          "seed": 20261225,
+          "best_epoch": 90,
+          "validation": {
+            "component_RMSE_MPa": 1.5827735662460327,
+            "component_MAE_MPa": 0.9471760392189026,
+            "max_abs_component_MPa": 23.125850677490234,
+            "all_finite": true
+          }
+        },
+        {
+          "seed": 20261226,
+          "best_epoch": 90,
+          "validation": {
+            "component_RMSE_MPa": 1.4796926975250244,
+            "component_MAE_MPa": 0.8785903453826904,
+            "max_abs_component_MPa": 21.4232177734375,
+            "all_finite": true
+          }
+        },
+        {
+          "seed": 20261227,
+          "best_epoch": 90,
+          "validation": {
+            "component_RMSE_MPa": 1.5611780881881714,
+            "component_MAE_MPa": 0.9399216771125793,
+            "max_abs_component_MPa": 21.302160263061523,
+            "all_finite": true
+          }
+        },
+        {
+          "seed": 20261228,
+          "best_epoch": 90,
+          "validation": {
+            "component_RMSE_MPa": 1.5853031873703003,
+            "component_MAE_MPa": 0.945330023765564,
+            "max_abs_component_MPa": 24.189313888549805,
+            "all_finite": true
+          }
+        }
+      ]
+    },
+    "compression": {
+      "n_seeds": 5,
+      "mean": 1.553706908226013,
+      "sample_sd_ddof1": 0.034256814755797116,
+      "min": 1.501340627670288,
+      "max": 1.5930489301681519,
+      "seeds": [
+        {
+          "seed": 20261224,
+          "best_epoch": 90,
+          "validation": {
+            "component_RMSE_MPa": 1.5720804929733276,
+            "component_MAE_MPa": 0.931715726852417,
+            "max_abs_component_MPa": 20.531848907470703,
+            "all_finite": true
+          }
+        },
+        {
+          "seed": 20261225,
+          "best_epoch": 90,
+          "validation": {
+            "component_RMSE_MPa": 1.5561410188674927,
+            "component_MAE_MPa": 0.9348311424255371,
+            "max_abs_component_MPa": 21.960342407226562,
+            "all_finite": true
+          }
+        },
+        {
+          "seed": 20261226,
+          "best_epoch": 89,
+          "validation": {
+            "component_RMSE_MPa": 1.5930489301681519,
+            "component_MAE_MPa": 0.9525887966156006,
+            "max_abs_component_MPa": 20.013742446899414,
+            "all_finite": true
+          }
+        },
+        {
+          "seed": 20261227,
+          "best_epoch": 89,
+          "validation": {
+            "component_RMSE_MPa": 1.5459234714508057,
+            "component_MAE_MPa": 0.914077877998352,
+            "max_abs_component_MPa": 20.631175994873047,
+            "all_finite": true
+          }
+        },
+        {
+          "seed": 20261228,
+          "best_epoch": 90,
+          "validation": {
+            "component_RMSE_MPa": 1.501340627670288,
+            "component_MAE_MPa": 0.8813229203224182,
+            "max_abs_component_MPa": 20.780887603759766,
+            "all_finite": true
+          }
+        }
+      ]
+    },
+    "shear": {
+      "n_seeds": 5,
+      "mean": 1.2729291915893555,
+      "sample_sd_ddof1": 0.03266601952503051,
+      "min": 1.240689754486084,
+      "max": 1.3238074779510498,
+      "seeds": [
+        {
+          "seed": 20261224,
+          "best_epoch": 90,
+          "validation": {
+            "component_RMSE_MPa": 1.2552510499954224,
+            "component_MAE_MPa": 0.7566378712654114,
+            "max_abs_component_MPa": 19.409563064575195,
+            "all_finite": true
+          }
+        },
+        {
+          "seed": 20261225,
+          "best_epoch": 89,
+          "validation": {
+            "component_RMSE_MPa": 1.240689754486084,
+            "component_MAE_MPa": 0.7302968502044678,
+            "max_abs_component_MPa": 18.20512580871582,
+            "all_finite": true
+          }
+        },
+        {
+          "seed": 20261226,
+          "best_epoch": 90,
+          "validation": {
+            "component_RMSE_MPa": 1.285241723060608,
+            "component_MAE_MPa": 0.7589672803878784,
+            "max_abs_component_MPa": 19.69581413269043,
+            "all_finite": true
+          }
+        },
+        {
+          "seed": 20261227,
+          "best_epoch": 89,
+          "validation": {
+            "component_RMSE_MPa": 1.3238074779510498,
+            "component_MAE_MPa": 0.7887457609176636,
+            "max_abs_component_MPa": 18.255661010742188,
+            "all_finite": true
+          }
+        },
+        {
+          "seed": 20261228,
+          "best_epoch": 90,
+          "validation": {
+            "component_RMSE_MPa": 1.2596559524536133,
+            "component_MAE_MPa": 0.7383471727371216,
+            "max_abs_component_MPa": 18.02233123779297,
+            "all_finite": true
+          }
+        }
+      ]
+    }
+  },
+  "five_seed_ensemble": {
+    "tension": {
+      "component_RMSE_MPa": 1.4349952213920434,
+      "component_MAE_MPa": 0.8036193004259438,
+      "max_abs_component_MPa": 21.730382919311523
+    },
+    "compression": {
+      "component_RMSE_MPa": 1.465090423365195,
+      "component_MAE_MPa": 0.8220101971431557,
+      "max_abs_component_MPa": 20.783599853515625
+    },
+    "shear": {
+      "component_RMSE_MPa": 1.1841715400237962,
+      "component_MAE_MPa": 0.6581970424343344,
+      "max_abs_component_MPa": 21.838886260986328
+    }
+  },
+  "inherited_reference": {
+    "tension": {
+      "component_RMSE_MPa": 1.646812672079721,
+      "component_MAE_MPa": 0.8966968589269583,
+      "max_abs_component_MPa": 17.50270547866821
+    },
+    "compression": {
+      "component_RMSE_MPa": 1.6669960222253448,
+      "component_MAE_MPa": 0.9067964557189269,
+      "max_abs_component_MPa": 17.407098909467457
+    },
+    "shear": {
+      "component_RMSE_MPa": 1.396456646522835,
+      "component_MAE_MPa": 0.7296142176825914,
+      "max_abs_component_MPa": 21.369810390472413
+    }
+  },
+  "persistence": {
+    "tension": {
+      "component_RMSE_MPa": 4.822661191717324,
+      "component_MAE_MPa": 2.567599705755557,
+      "max_abs_component_MPa": 49.58643341064453
+    },
+    "compression": {
+      "component_RMSE_MPa": 4.826230110885278,
+      "component_MAE_MPa": 2.575649278175991,
+      "max_abs_component_MPa": 49.52377700805664
+    },
+    "shear": {
+      "component_RMSE_MPa": 3.5333121193816326,
+      "component_MAE_MPa": 2.0510788669053475,
+      "max_abs_component_MPa": 36.07316589355469
+    }
+  },
+  "validation_best_exports": {
+    "tension": {
+      "schema_version": "polycrystal_w16_asset_v1",
+      "kind": "path_compact_gru32",
+      "path_key": "tension",
+      "selected_seed": 20261224,
+      "selection": "lowest validation component RMSE among five seeds",
+      "model_sha256": "f7d3dc95314c25700ea72cc25acb7921ffbaa883d832efef607568a193ff4475",
+      "gru_model_0_bin_sha256": "d3b9ed239c7da6f82a44d7974522e33736a9737775d266077a23a2da99cdcbfb",
+      "residual_normalizer_bin_sha256": "d34dbfe5c3019fd8305f9a33a06f54f5eff9498cada10b4ed34cce3e28857103"
+    },
+    "compression": {
+      "schema_version": "polycrystal_w16_asset_v1",
+      "kind": "path_compact_gru32",
+      "path_key": "compression",
+      "selected_seed": 20261228,
+      "selection": "lowest validation component RMSE among five seeds",
+      "model_sha256": "d04d736d50bf1f4c717d5336b9a8eec94718dd06a10bff845a6572351ccba3a2",
+      "gru_model_0_bin_sha256": "a0ec79f300f2255cc028932245bbfc089c9360b724348132fc6d1f8a6c90f5fe",
+      "residual_normalizer_bin_sha256": "18023f5db757b208bb1a83511d369f6438c4c2d9b1e008e62e1d133abc6e2ed3"
+    },
+    "shear": {
+      "schema_version": "polycrystal_w16_asset_v1",
+      "kind": "path_compact_gru32",
+      "path_key": "shear",
+      "selected_seed": 20261225,
+      "selection": "lowest validation component RMSE among five seeds",
+      "model_sha256": "ca3d9afb4cad996425582fd9fb5182f0f3ab1007fa08d257979b7720f281f8e6",
+      "gru_model_0_bin_sha256": "378f8f580bb5ed69340c67e7a0938c4657b46f795444031be3bc3839e0c8ed66",
+      "residual_normalizer_bin_sha256": "1841fef6468985a0ac397f2b47a0b6c2d6038ac565a4cfcdd50a0b87a52119b5"
+    }
+  },
+  "scope": "Three independent compact path experts only; nonprop uses W15 safe gate; validation only, no final."
+}

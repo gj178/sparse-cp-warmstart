@@ -1,0 +1,27 @@
+{
+  "schema_version": "polycrystal_w9_compact_student_v1",
+  "hidden": 32,
+  "seed": 20261227,
+  "parameters": 6342,
+  "model": "models/polycrystal_w9/compact_gru32_seed20261227/student.pt",
+  "model_sha256": "1151c2746348e836b5e8a3ee0c0e080fc1b2656490077185e7518cb5f6db5408",
+  "best_epoch": 110,
+  "epochs_run": 110,
+  "elapsed_s": 178.64746975898743,
+  "train_rve_ids": [
+    "PC-RVE-TRAIN-A-001",
+    "PC-RVE-TRAIN-A-002"
+  ],
+  "validation_rve_ids": [
+    "PC-RVE-TRAIN-A-003"
+  ],
+  "validation": {
+    "component_RMSE_MPa": 1.0435360670089722,
+    "component_MAE_MPa": 0.5269996523857117,
+    "mises_of_error_RMSE_MPa": 2.1486170291900635,
+    "max_abs_component_error_MPa": 18.345096588134766,
+    "all_finite": true
+  },
+  "teacher": "mean normalized output of five frozen poly GRU64 teachers on train-only inputs",
+  "loss": "0.8 soft teacher MSE + 0.2 hard target MSE + 0.10 normalized Mises mismatch"
+}

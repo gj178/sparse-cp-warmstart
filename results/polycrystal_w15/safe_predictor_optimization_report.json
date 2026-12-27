@@ -1,0 +1,110 @@
+{
+  "schema_version": "polycrystal_w15_safe_predictor_optimization_v1",
+  "status": "calibration_only_optimization_complete_no_final",
+  "nonprop_calibration_experiments": [
+    {
+      "label": "cal_nonprop_off",
+      "cpu_s": 50.0,
+      "wall_s": 59.0,
+      "global_iters": 83,
+      "cutbacks": 1,
+      "local_work": null,
+      "used_calls": null,
+      "rows": null,
+      "used_fraction": null,
+      "local_change_vs_record_percent": null,
+      "cpu_change_vs_off_s": 0.0
+    },
+    {
+      "label": "cal_nonprop_distill5_record",
+      "cpu_s": 80.0,
+      "wall_s": 88.0,
+      "global_iters": 83,
+      "cutbacks": 1,
+      "local_work": 10235377,
+      "used_calls": 0,
+      "rows": 622080,
+      "used_fraction": 0.0,
+      "local_change_vs_record_percent": 0.0,
+      "cpu_change_vs_off_s": 30.0
+    },
+    {
+      "label": "cal_nonprop_distill5_hybrid",
+      "cpu_s": 78.0,
+      "wall_s": 86.0,
+      "global_iters": 83,
+      "cutbacks": 1,
+      "local_work": 10966572,
+      "used_calls": 622080,
+      "rows": 622080,
+      "used_fraction": 1.0,
+      "local_change_vs_record_percent": 7.14380134703392,
+      "cpu_change_vs_off_s": 28.0
+    },
+    {
+      "label": "cal_nonprop_distill5_hybrid_alpha025",
+      "cpu_s": 78.0,
+      "wall_s": 86.0,
+      "global_iters": 83,
+      "cutbacks": 1,
+      "local_work": 9845430,
+      "used_calls": 622080,
+      "rows": 622080,
+      "used_fraction": 1.0,
+      "local_change_vs_record_percent": -3.8097961609035016,
+      "cpu_change_vs_off_s": 28.0
+    },
+    {
+      "label": "cal_nonprop_distill5_hybrid_gate336",
+      "cpu_s": 78.0,
+      "wall_s": 86.0,
+      "global_iters": 83,
+      "cutbacks": 1,
+      "local_work": 10194515,
+      "used_calls": 155520,
+      "rows": 622080,
+      "used_fraction": 0.25,
+      "local_change_vs_record_percent": -0.39922320399141137,
+      "cpu_change_vs_off_s": 28.0
+    },
+    {
+      "label": "cal_nonprop_distill5_hybrid_pre000478_a025",
+      "cpu_s": 64.0,
+      "wall_s": 72.0,
+      "global_iters": 83,
+      "cutbacks": 1,
+      "local_work": 10146098,
+      "used_calls": 155520,
+      "rows": 622080,
+      "used_fraction": 0.25,
+      "local_change_vs_record_percent": -0.872259028661084,
+      "cpu_change_vs_off_s": 14.0
+    }
+  ],
+  "selected_balanced_setting": {
+    "name": "alpha_0.25_plus_pre_inference_mean_abs_SDV_gate",
+    "alpha": 0.25,
+    "pre_sdv_mean_abs_max": 0.00047842,
+    "used_fraction": 0.25,
+    "local_work_change_percent": -0.872259028661084,
+    "cpu_s": 64.0,
+    "wall_s": 72.0,
+    "off_cpu_s": 50.0,
+    "off_wall_s": 59.0
+  },
+  "findings": [
+    "alpha=1 full prediction was harmful +7.14% local work",
+    "damping alpha=0.25 converted harm to -3.81% local work without saving inference cost",
+    "post-inference std gate alpha=1 recovered slight -0.40% but still evaluated all five models",
+    "cheap mean-abs-SDV gate skips network on 75% states before Hencky/model and with alpha0.25 gives -0.87% local work; CPU drops from record80/full78 to64 and wall88/86 to72",
+    "predictor-off nonprop baseline is CPU50/wall59, so optimized diagnostic remains slower (64/72) and global iterations/cutbacks stay83/1"
+  ],
+  "decision": {
+    "G13_unified_student": "not passed",
+    "engineering_speedup": "not demonstrated even after safe/pre-inference gate:64s CPU vs50s off",
+    "E01_final_freeze": false,
+    "E02_final_run": false,
+    "next": "Treat damped early-gated prediction as safe calibration candidate only; do not open final; boundary/method report remains appropriate."
+  },
+  "scope": "Calibration-only real Abaqus paired diagnostic; non-silent CSV logs included in predictor runs, off has no logs; cheap SDV threshold and alpha selected on calibration, never final."
+}

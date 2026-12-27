@@ -1,0 +1,106 @@
+{
+  "schema_version": "polycrystal_m04_boundary_checks_v1",
+  "all_paths_passed_python_checks": true,
+  "checks": [
+    {
+      "path_id": "W3_TENSION",
+      "family": "tension",
+      "unique_prescriptions": 4,
+      "constrained_boundary_dofs_including_shared_nodes": 676,
+      "rigid_body_rank": 6,
+      "initial_displacements_all_zero": true,
+      "endpoint_displacements": {
+        "W3_XMIN:1": 0.0,
+        "W3_XMAX:1": 0.02,
+        "W3_YMIN:2": 0.0,
+        "W3_ZMIN:3": 0.0
+      },
+      "endpoint_matches_spec": true,
+      "base_text_sha256": "6817c817fd3bf0e12d3f61f79e2e7e262e699c80ca4637e932b6210949192b1b",
+      "time_period": 1.0,
+      "amplitude_names": [
+        "W3_RAMP"
+      ],
+      "boundary_prescription_count": 4,
+      "deck_path": "experiments/polycrystal_w3/displacement/W3_TENSION_RVE030_C12.inp",
+      "deck_sha256": "b268a56e4df58df7f2b2c5fba3af6769038cf18cab217eb3ad1964ad020f6fb5",
+      "deck_bytes": 276168
+    },
+    {
+      "path_id": "W3_COMPRESSION",
+      "family": "compression",
+      "unique_prescriptions": 4,
+      "constrained_boundary_dofs_including_shared_nodes": 676,
+      "rigid_body_rank": 6,
+      "initial_displacements_all_zero": true,
+      "endpoint_displacements": {
+        "W3_XMIN:1": 0.0,
+        "W3_XMAX:1": -0.02,
+        "W3_YMIN:2": 0.0,
+        "W3_ZMIN:3": 0.0
+      },
+      "endpoint_matches_spec": true,
+      "base_text_sha256": "6817c817fd3bf0e12d3f61f79e2e7e262e699c80ca4637e932b6210949192b1b",
+      "time_period": 1.0,
+      "amplitude_names": [
+        "W3_RAMP"
+      ],
+      "boundary_prescription_count": 4,
+      "deck_path": "experiments/polycrystal_w3/displacement/W3_COMPRESSION_RVE030_C12.inp",
+      "deck_sha256": "24f563ba66552723af67c06d206e0fd7601a574a81e032cbfce9562ee256528d",
+      "deck_bytes": 276185
+    },
+    {
+      "path_id": "W3_SHEAR",
+      "family": "shear",
+      "unique_prescriptions": 6,
+      "constrained_boundary_dofs_including_shared_nodes": 1014,
+      "rigid_body_rank": 6,
+      "initial_displacements_all_zero": true,
+      "endpoint_displacements": {
+        "W3_YMIN:1": 0.0,
+        "W3_YMIN:2": 0.0,
+        "W3_YMIN:3": 0.0,
+        "W3_YMAX:1": 0.02,
+        "W3_YMAX:2": 0.0,
+        "W3_YMAX:3": 0.0
+      },
+      "endpoint_matches_spec": true,
+      "base_text_sha256": "6817c817fd3bf0e12d3f61f79e2e7e262e699c80ca4637e932b6210949192b1b",
+      "time_period": 1.0,
+      "amplitude_names": [
+        "W3_RAMP"
+      ],
+      "boundary_prescription_count": 6,
+      "deck_path": "experiments/polycrystal_w3/displacement/W3_SHEAR_RVE030_C12.inp",
+      "deck_sha256": "798a7e08fbe327e1281ce21260b16187caa149c417e902f56e347c562972e028",
+      "deck_bytes": 276211
+    },
+    {
+      "path_id": "W3_NONPROP_CYCLE",
+      "family": "nonproportional_cyclic",
+      "unique_prescriptions": 5,
+      "constrained_boundary_dofs_including_shared_nodes": 845,
+      "rigid_body_rank": 6,
+      "initial_displacements_all_zero": true,
+      "endpoint_displacements": {
+        "W3_XMIN:1": 0.0,
+        "W3_XMAX:1": 0.0,
+        "W3_YMIN:2": 0.0,
+        "W3_YMAX:2": -1.959434878635765e-18,
+        "W3_ZMIN:3": 0.0
+      },
+      "endpoint_matches_spec": true,
+      "base_text_sha256": "6817c817fd3bf0e12d3f61f79e2e7e262e699c80ca4637e932b6210949192b1b",
+      "time_period": 1.0,
+      "amplitude_names": [
+        "W3_AX_COS",
+        "W3_LAT_SIN"
+      ],
+      "boundary_prescription_count": 5,
+      "deck_path": "experiments/polycrystal_w3/displacement/W3_NONPROP_CYCLE_RVE030_C12.inp",
+      "deck_sha256": "5cc3a6ffac6ed6615936de2db79dc960940de1ff5fa55a77a2d08236ad937bfa",
+      "deck_bytes": 277154
+    }
+  ]
+}

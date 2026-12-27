@@ -1,0 +1,65 @@
+{
+  "schema_version": "polycrystal_m05_mesh_study_v1",
+  "study_id": "PC-W45-M05-GRID30-PBCTEN-V1",
+  "status": "w4_w5_initial_mesh_sensitivity_not_final_convergence_acceptance",
+  "purpose": "First three-grid mesh comparison for one grain count and one periodic macro-strain tension protocol. It provides the observed differences needed to set or revise W6 convergence gates with R2; it does not declare a passing threshold.",
+  "periodic_specs": "results/polycrystal_w45/m04_periodic_specs_resolved.json",
+  "periodic_path_id": "W45_PBC_TENSION",
+  "grain_count": 30,
+  "morphology_master_seed": 20261227,
+  "orientation_reference": "A_uniform_reference, seed 2026122701",
+  "meshes": [
+    {
+      "level": "coarse",
+      "resolution": 12,
+      "elements": 1728,
+      "nodes_regular": 2197,
+      "base_deck": "experiments/polycrystal_w2/candidates/PC-W2-RVE030-C12_C3D8.inp",
+      "base_deck_sha256": "6817c817fd3bf0e12d3f61f79e2e7e262e699c80ca4637e932b6210949192b1b",
+      "periodic_deck": "experiments/polycrystal_w45/periodic/W45_PBC_TENSION_RVE030_C12.inp",
+      "periodic_deck_sha256": "9b4852ff3bd7c65edbfa9cbc8a79ca33b60fbdff2328484861f7553cd92c6919"
+    },
+    {
+      "level": "medium",
+      "resolution": 18,
+      "elements": 5832,
+      "nodes_regular": 6859,
+      "base_deck": "experiments/polycrystal_w2/candidates/PC-W2-RVE030-M18_C3D8.inp",
+      "base_deck_sha256": "442bc1af8cc5159f83fd796195721b7bdc60a111e5c2c7159fdd5912539dd867",
+      "periodic_deck": "experiments/polycrystal_w45/mesh/PC-W45-M05-RVE030-M18_PBC_TENSION.inp",
+      "periodic_deck_sha256": "e977a2ac5df8266193375e039b1e5adc0130fb0263c14199bfa49361cce3c173"
+    },
+    {
+      "level": "fine",
+      "resolution": 24,
+      "elements": 13824,
+      "nodes_regular": 15625,
+      "base_deck": "experiments/polycrystal_w2/candidates/PC-W2-RVE030-F24_C3D8.inp",
+      "base_deck_sha256": "3e2fead11aa9df18e0c0bcf351fc3edbb3dcd7ecc8616029608c6c4b3a088083",
+      "periodic_deck": "experiments/polycrystal_w45/mesh/PC-W45-M05-RVE030-F24_PBC_TENSION.inp",
+      "periodic_deck_sha256": "1c86c61942786324b1634c4519071e4dcd0e23acf84537f84e1c5b78e3210b16"
+    }
+  ],
+  "prescribed_macro_path": {
+    "type": "periodic variation of W45_PBC_TENSION",
+    "Hxx": "0.02*t",
+    "Hyy": "-0.006*t",
+    "Hzz": "-0.006*t",
+    "other_H_components": 0.0,
+    "time_interval": [0.0, 1.0]
+  },
+  "comparison_plan": {
+    "reference_for_differences": "fine",
+    "macro_curve": "generalized axial reference reaction RF(X,1) versus Hxx on accepted frames",
+    "global_curve_metrics": ["final_axial_reaction_relative_difference", "interpolated_axial_reaction_curve_RMSE_normalized_by_fine_final", "max_abs_interpolated_curve_difference_normalized_by_fine_final"],
+    "local_final_metrics": ["mean_pointwise_mises", "p95_pointwise_mises", "p99_pointwise_mises", "max_pointwise_mises", "mean_abs_sdv", "max_abs_sdv"],
+    "solver_observations": ["completed_increments", "cutbacks", "total_abaqus_cpu_s", "wallclock_s", "final_accepted_time", "all_outputs_finite"],
+    "sign_consistency": "final mean axial Cauchy stress, final mean pointwise Mises, final mean absolute SDV and final axial generalized reaction must share sign across all three meshes (positive for this tension path)",
+    "explicit_non_claims": [
+      "No predeclared convergence tolerance has yet been signed by R2; report raw differences.",
+      "One grain count and one path cannot establish RVE representativeness.",
+      "Offline precompiled library does not expose local Newton iteration counts; S05 logging is not yet integrated.",
+      "One timing replicate per mesh is not an end-to-end performance benchmark."
+    ]
+  }
+}

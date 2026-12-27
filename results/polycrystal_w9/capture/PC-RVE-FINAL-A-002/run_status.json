@@ -1,0 +1,8 @@
+{
+  "rve_id": "PC-RVE-FINAL-A-002",
+  "job": "w9_final_002_cap",
+  "elapsed_wall_including_compile_s": 119.26420664787292,
+  "raw_capture_bytes": 574387655,
+  "raw_capture_sha256": "bd91a54176d1aaac4ec914a1eaa91c6a89540f33b342d9e1a1dd09d7818ea30f",
+  "sta_sha256": "af4524f8bec385ab1916f0bce616a564ce24287b769c3058ed449231b19ea242"
+}

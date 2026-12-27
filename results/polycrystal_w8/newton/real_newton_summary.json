@@ -1,0 +1,636 @@
+{
+  "schema_version": "polycrystal_w8_real_newton_summary_v1",
+  "rows": [
+    {
+      "label": "cal_gate",
+      "rve_role": "calibration",
+      "kind": "gru5_gated",
+      "global_newton_iterations": 42,
+      "cutbacks": 1,
+      "total_cpu_s": 99.0,
+      "wallclock_reported_s": 104.0,
+      "used_calls": 172801,
+      "used_fraction": 0.5000028935185186,
+      "local_newton_work_sum": 4296861,
+      "final_stress_max_abs_diff_MPa": 3.814697265625e-06
+    },
+    {
+      "label": "cal_gru_u",
+      "rve_role": "calibration",
+      "kind": "gru5_hybrid",
+      "global_newton_iterations": 42,
+      "cutbacks": 1,
+      "total_cpu_s": 98.0,
+      "wallclock_reported_s": 102.0,
+      "used_calls": 345600,
+      "used_fraction": 1.0,
+      "local_newton_work_sum": 3743632,
+      "final_stress_max_abs_diff_MPa": 3.814697265625e-06
+    },
+    {
+      "label": "cal_mlp",
+      "rve_role": "calibration",
+      "kind": "mlp",
+      "global_newton_iterations": 42,
+      "cutbacks": 1,
+      "total_cpu_s": 34.0,
+      "wallclock_reported_s": 39.0,
+      "used_calls": 345600,
+      "used_fraction": 1.0,
+      "local_newton_work_sum": 5120622,
+      "final_stress_max_abs_diff_MPa": 3.814697265625e-06
+    },
+    {
+      "label": "cal_off",
+      "rve_role": "calibration",
+      "kind": "off",
+      "global_newton_iterations": 42,
+      "cutbacks": 1,
+      "total_cpu_s": 26.0,
+      "wallclock_reported_s": 31.0,
+      "used_calls": null,
+      "used_fraction": null,
+      "local_newton_work_sum": null,
+      "final_stress_max_abs_diff_MPa": 5.684341886080802e-14
+    },
+    {
+      "label": "cal_rec",
+      "rve_role": "calibration",
+      "kind": "gru5_record",
+      "global_newton_iterations": 42,
+      "cutbacks": 1,
+      "total_cpu_s": 97.0,
+      "wallclock_reported_s": 101.0,
+      "used_calls": 0,
+      "used_fraction": 0.0,
+      "local_newton_work_sum": 4646879,
+      "final_stress_max_abs_diff_MPa": 5.684341886080802e-14
+    },
+    {
+      "label": "final_gate",
+      "rve_role": "final",
+      "kind": "gru5_gated",
+      "global_newton_iterations": 40,
+      "cutbacks": 1,
+      "total_cpu_s": 101.0,
+      "wallclock_reported_s": 106.0,
+      "used_calls": 170605,
+      "used_fraction": 0.49364872685185185,
+      "local_newton_work_sum": 4191502,
+      "final_stress_max_abs_diff_MPa": 3.814697265625e-06
+    },
+    {
+      "label": "final_gru_u",
+      "rve_role": "final",
+      "kind": "gru5_hybrid",
+      "global_newton_iterations": 40,
+      "cutbacks": 1,
+      "total_cpu_s": 100.0,
+      "wallclock_reported_s": 105.0,
+      "used_calls": 345600,
+      "used_fraction": 1.0,
+      "local_newton_work_sum": 3635793,
+      "final_stress_max_abs_diff_MPa": 3.814697265625e-06
+    },
+    {
+      "label": "final_mlp",
+      "rve_role": "final",
+      "kind": "mlp",
+      "global_newton_iterations": 40,
+      "cutbacks": 1,
+      "total_cpu_s": 34.0,
+      "wallclock_reported_s": 39.0,
+      "used_calls": 345600,
+      "used_fraction": 1.0,
+      "local_newton_work_sum": 4849045,
+      "final_stress_max_abs_diff_MPa": 2.384185791015625e-07
+    },
+    {
+      "label": "final_off",
+      "rve_role": "final",
+      "kind": "off",
+      "global_newton_iterations": 40,
+      "cutbacks": 1,
+      "total_cpu_s": 26.0,
+      "wallclock_reported_s": 29.0,
+      "used_calls": null,
+      "used_fraction": null,
+      "local_newton_work_sum": null,
+      "final_stress_max_abs_diff_MPa": 5.684341886080802e-14
+    },
+    {
+      "label": "final_rec",
+      "rve_role": "final",
+      "kind": "gru5_record",
+      "global_newton_iterations": 40,
+      "cutbacks": 1,
+      "total_cpu_s": 102.0,
+      "wallclock_reported_s": 107.0,
+      "used_calls": 0,
+      "used_fraction": 0.0,
+      "local_newton_work_sum": 4509059,
+      "final_stress_max_abs_diff_MPa": 5.684341886080802e-14
+    }
+  ],
+  "jobs": {
+    "cal_gate": {
+      "schema_version": "polycrystal_w8_real_newton_job_v1",
+      "label": "cal_gate",
+      "kind": "gru5_gated",
+      "input": "experiments/polycrystal_w8/loaded_inputs/PC-RVE-CALIBRATION-A-001__W5_UNIAXIAL_TENSION.inp",
+      "input_sha256": "c512b18894678196fd62803c8713d2b233886260d95261df7094fd7184ab4097",
+      "success": true,
+      "abaqus_solver_summary": {
+        "completed_increments": 25,
+        "cutbacks": 1,
+        "global_newton_iterations_including_contact": 42,
+        "equation_solves": 42,
+        "user_cpu_s": 94.0,
+        "total_cpu_s": 99.0,
+        "wallclock_reported_s": 104.0
+      },
+      "prediction_and_local_newton": {
+        "rows": 345600,
+        "used_calls": 172801,
+        "accepted_by_gate": 172801,
+        "used_fraction": 0.5000028935185186,
+        "local_newton_work_sum": 4296861,
+        "local_newton_work_mean_per_point_state": 12.433046875,
+        "local_newton_work_max_per_point_state": 52,
+        "stdmax_MPa": {
+          "min": 0.06444045,
+          "median": 0.27667089,
+          "p90": 0.7926384769,
+          "max": 3.06573367
+        },
+        "finite_prediction": true
+      },
+      "settings": {
+        "alpha": 1.0,
+        "std_cutoff_MPa": 0.276672007,
+        "mode": "hybrid",
+        "asset_dir": "results/polycrystal_w8/assets/poly_gru_ensemble5",
+        "asset_manifest_sha256": "76d4621fc4be3ce360497a36ebf4913e0afbd0d55f3d523b060fb91d84e00e4f"
+      },
+      "prediction_log_gzip": {
+        "path": "results/polycrystal_w8/newton/cal_gate/predict_log.csv.gz",
+        "sha256": "52703cf1ff16b1db2884e5824b66e7928277b0258fc22b1436313714dd0f9cfe",
+        "raw_sha256": "65b5fa2d5f8817114731ba7f3f1e1e3d6e446eb47a4987cf471d7e40315f152f",
+        "raw_deleted_after_gzip": true
+      },
+      "solution_check": {
+        "final_stress_rows": 13824,
+        "final_stress_csv_sha256": "5c09795324bac67b8f78eb5e56c9e68ef60dcaa3f9b14ffec2be83b9fe9b05b5",
+        "final_stress_gzip_sha256": "6eedcae168d0740d1190e7b8020d6b15074932df0b3c225d8284a130cc3a0d10",
+        "final_stress_gzip": "results/polycrystal_w8/newton/cal_gate/final_stress_ip.csv.gz",
+        "max_abs_final_stress_vs_original_abaqus_capture_MPa": 3.814697265625e-06,
+        "rmse_final_stress_vs_original_abaqus_capture_MPa": 1.4970011531774638e-08,
+        "accepted_solution_unchanged_at_1e-6_MPa": false
+      }
+    },
+    "cal_gru_u": {
+      "schema_version": "polycrystal_w8_real_newton_job_v1",
+      "label": "cal_gru_u",
+      "kind": "gru5_hybrid",
+      "input": "experiments/polycrystal_w8/loaded_inputs/PC-RVE-CALIBRATION-A-001__W5_UNIAXIAL_TENSION.inp",
+      "input_sha256": "c512b18894678196fd62803c8713d2b233886260d95261df7094fd7184ab4097",
+      "success": true,
+      "abaqus_solver_summary": {
+        "completed_increments": 25,
+        "cutbacks": 1,
+        "global_newton_iterations_including_contact": 42,
+        "equation_solves": 42,
+        "user_cpu_s": 93.0,
+        "total_cpu_s": 98.0,
+        "wallclock_reported_s": 102.0
+      },
+      "prediction_and_local_newton": {
+        "rows": 345600,
+        "used_calls": 345600,
+        "accepted_by_gate": 345600,
+        "used_fraction": 1.0,
+        "local_newton_work_sum": 3743632,
+        "local_newton_work_mean_per_point_state": 10.832268518518518,
+        "local_newton_work_max_per_point_state": 44,
+        "stdmax_MPa": {
+          "min": 0.06444045,
+          "median": 0.27667089,
+          "p90": 0.7926384769,
+          "max": 3.06573367
+        },
+        "finite_prediction": true
+      },
+      "settings": {
+        "alpha": 1.0,
+        "std_cutoff_MPa": null,
+        "mode": "hybrid",
+        "asset_dir": "results/polycrystal_w8/assets/poly_gru_ensemble5",
+        "asset_manifest_sha256": "76d4621fc4be3ce360497a36ebf4913e0afbd0d55f3d523b060fb91d84e00e4f"
+      },
+      "prediction_log_gzip": {
+        "path": "results/polycrystal_w8/newton/cal_gru_u/predict_log.csv.gz",
+        "sha256": "9cf5ffcd1f26509f89a0e11d845f4020c9dbf5e459de10fa1e331ad108d6e4b1",
+        "raw_sha256": "110beff101bfd5ae250fc904419d5ea5fbc61f66991a84f08878c8dcb73c0861",
+        "raw_deleted_after_gzip": true
+      },
+      "solution_check": {
+        "final_stress_rows": 13824,
+        "final_stress_csv_sha256": "21544ab1511248baec1a0366bf2b45cbd36971101a6c614da2baae6f43875663",
+        "final_stress_gzip_sha256": "d5e7ad83ebf2b7f70f142e51213987c5e6f5c015df6eafecc79d85deb3bdc4fe",
+        "final_stress_gzip": "results/polycrystal_w8/newton/cal_gru_u/final_stress_ip.csv.gz",
+        "max_abs_final_stress_vs_original_abaqus_capture_MPa": 3.814697265625e-06,
+        "rmse_final_stress_vs_original_abaqus_capture_MPa": 1.3853997036949922e-08,
+        "accepted_solution_unchanged_at_1e-6_MPa": false
+      }
+    },
+    "cal_mlp": {
+      "schema_version": "polycrystal_w8_real_newton_job_v1",
+      "label": "cal_mlp",
+      "kind": "mlp",
+      "input": "experiments/polycrystal_w8/loaded_inputs/PC-RVE-CALIBRATION-A-001__W5_UNIAXIAL_TENSION.inp",
+      "input_sha256": "c512b18894678196fd62803c8713d2b233886260d95261df7094fd7184ab4097",
+      "success": true,
+      "abaqus_solver_summary": {
+        "completed_increments": 25,
+        "cutbacks": 1,
+        "global_newton_iterations_including_contact": 42,
+        "equation_solves": 42,
+        "user_cpu_s": 29.0,
+        "total_cpu_s": 34.0,
+        "wallclock_reported_s": 39.0
+      },
+      "prediction_and_local_newton": {
+        "rows": 345600,
+        "used_calls": 345600,
+        "accepted_by_gate": 345600,
+        "used_fraction": 1.0,
+        "local_newton_work_sum": 5120622,
+        "local_newton_work_mean_per_point_state": 14.816614583333333,
+        "local_newton_work_max_per_point_state": 72,
+        "stdmax_MPa": {
+          "min": 0.0,
+          "median": 0.0,
+          "p90": 0.0,
+          "max": 0.0
+        },
+        "finite_prediction": true
+      },
+      "settings": {
+        "alpha": 1.0,
+        "std_cutoff_MPa": null,
+        "mode": "hybrid",
+        "asset_dir": "results/polycrystal_w8/assets/poly_sparse_mlp24",
+        "asset_manifest_sha256": "6debfe1adddf7cb5e84c1f20dc6c1e3c51eacf38f206fac6b9d4ef593de38e8e"
+      },
+      "prediction_log_gzip": {
+        "path": "results/polycrystal_w8/newton/cal_mlp/predict_log.csv.gz",
+        "sha256": "ce6956a95164be6fd2a4df92e895a496f9ab8cf1e12dd6d67f50d4d19f00c652",
+        "raw_sha256": "570a1c16ae91dbd86d844dd5b7375c9613457a21b9ac91bf1c0a1089f288da4f",
+        "raw_deleted_after_gzip": true
+      },
+      "solution_check": {
+        "final_stress_rows": 13824,
+        "final_stress_csv_sha256": "b5f1edbab4870fe5cca8dd81e834681a80bfb74f20a575fb74bb0a42f6ff4782",
+        "final_stress_gzip_sha256": "5e84ac2b396fdcd766827c81c73c3c45c7be094870c19af596557f4fb31247a8",
+        "final_stress_gzip": "results/polycrystal_w8/newton/cal_mlp/final_stress_ip.csv.gz",
+        "max_abs_final_stress_vs_original_abaqus_capture_MPa": 3.814697265625e-06,
+        "rmse_final_stress_vs_original_abaqus_capture_MPa": 1.526503721869611e-08,
+        "accepted_solution_unchanged_at_1e-6_MPa": false
+      }
+    },
+    "cal_off": {
+      "schema_version": "polycrystal_w8_real_newton_job_v1",
+      "label": "cal_off",
+      "kind": "off",
+      "input": "experiments/polycrystal_w8/loaded_inputs/PC-RVE-CALIBRATION-A-001__W5_UNIAXIAL_TENSION.inp",
+      "input_sha256": "c512b18894678196fd62803c8713d2b233886260d95261df7094fd7184ab4097",
+      "success": true,
+      "abaqus_solver_summary": {
+        "completed_increments": 25,
+        "cutbacks": 1,
+        "global_newton_iterations_including_contact": 42,
+        "equation_solves": 42,
+        "user_cpu_s": 25.0,
+        "total_cpu_s": 26.0,
+        "wallclock_reported_s": 31.0
+      },
+      "solution_check": {
+        "final_stress_rows": 13824,
+        "final_stress_csv_sha256": "1feff9baf62ad9ca22e04b4d85477cf8e25a400cbf0c212391364d9ee657d810",
+        "final_stress_gzip_sha256": "4b22fe20395da46a7c5e8060886bfe8fef72b5c40e0879047688d528f355a525",
+        "final_stress_gzip": "results/polycrystal_w8/newton/cal_off/final_stress_ip.csv.gz",
+        "max_abs_final_stress_vs_original_abaqus_capture_MPa": 5.684341886080802e-14,
+        "rmse_final_stress_vs_original_abaqus_capture_MPa": 5.423777553604883e-15,
+        "accepted_solution_unchanged_at_1e-6_MPa": true
+      }
+    },
+    "cal_rec": {
+      "schema_version": "polycrystal_w8_real_newton_job_v1",
+      "label": "cal_rec",
+      "kind": "gru5_record",
+      "input": "experiments/polycrystal_w8/loaded_inputs/PC-RVE-CALIBRATION-A-001__W5_UNIAXIAL_TENSION.inp",
+      "input_sha256": "c512b18894678196fd62803c8713d2b233886260d95261df7094fd7184ab4097",
+      "success": true,
+      "abaqus_solver_summary": {
+        "completed_increments": 25,
+        "cutbacks": 1,
+        "global_newton_iterations_including_contact": 42,
+        "equation_solves": 42,
+        "user_cpu_s": 92.0,
+        "total_cpu_s": 97.0,
+        "wallclock_reported_s": 101.0
+      },
+      "prediction_and_local_newton": {
+        "rows": 345600,
+        "used_calls": 0,
+        "accepted_by_gate": 345600,
+        "used_fraction": 0.0,
+        "local_newton_work_sum": 4646879,
+        "local_newton_work_mean_per_point_state": 13.445830439814815,
+        "local_newton_work_max_per_point_state": 52,
+        "stdmax_MPa": {
+          "min": 0.06444045,
+          "median": 0.27667089,
+          "p90": 0.7926384769,
+          "max": 3.06573367
+        },
+        "finite_prediction": true
+      },
+      "settings": {
+        "alpha": 1.0,
+        "std_cutoff_MPa": null,
+        "mode": "record",
+        "asset_dir": "results/polycrystal_w8/assets/poly_gru_ensemble5",
+        "asset_manifest_sha256": "76d4621fc4be3ce360497a36ebf4913e0afbd0d55f3d523b060fb91d84e00e4f"
+      },
+      "prediction_log_gzip": {
+        "path": "results/polycrystal_w8/newton/cal_rec/predict_log.csv.gz",
+        "sha256": "0cced734a0742871b99ff162bbaab1e96047cb5ada953a8e3be4effbb0fbdbfd",
+        "raw_sha256": "51fa8666631e93d3a2e7af2630d88a445abbf42b6edf1a258b928af31b55bccf",
+        "raw_deleted_after_gzip": true
+      },
+      "solution_check": {
+        "final_stress_rows": 13824,
+        "final_stress_csv_sha256": "1feff9baf62ad9ca22e04b4d85477cf8e25a400cbf0c212391364d9ee657d810",
+        "final_stress_gzip_sha256": "15b467a96c41d1d9f318f5551fa380aa1ebe4d5bc24da40c851ca396a1b985d9",
+        "final_stress_gzip": "results/polycrystal_w8/newton/cal_rec/final_stress_ip.csv.gz",
+        "max_abs_final_stress_vs_original_abaqus_capture_MPa": 5.684341886080802e-14,
+        "rmse_final_stress_vs_original_abaqus_capture_MPa": 5.423777553604883e-15,
+        "accepted_solution_unchanged_at_1e-6_MPa": true
+      }
+    },
+    "final_gate": {
+      "schema_version": "polycrystal_w8_real_newton_job_v1",
+      "label": "final_gate",
+      "kind": "gru5_gated",
+      "input": "experiments/polycrystal_w8/loaded_inputs/PC-RVE-FINAL-A-001__W5_UNIAXIAL_TENSION.inp",
+      "input_sha256": "207970b624d53bcce96e08a13cb399f3d720194f7cac5a1dbda7d2595601b83c",
+      "success": true,
+      "abaqus_solver_summary": {
+        "completed_increments": 25,
+        "cutbacks": 1,
+        "global_newton_iterations_including_contact": 40,
+        "equation_solves": 40,
+        "user_cpu_s": 95.0,
+        "total_cpu_s": 101.0,
+        "wallclock_reported_s": 106.0
+      },
+      "prediction_and_local_newton": {
+        "rows": 345600,
+        "used_calls": 170605,
+        "accepted_by_gate": 170605,
+        "used_fraction": 0.49364872685185185,
+        "local_newton_work_sum": 4191502,
+        "local_newton_work_mean_per_point_state": 12.128188657407408,
+        "local_newton_work_max_per_point_state": 52,
+        "stdmax_MPa": {
+          "min": 0.0681690611,
+          "median": 0.27907872300000003,
+          "p90": 0.7723147399,
+          "max": 2.77040865
+        },
+        "finite_prediction": true
+      },
+      "settings": {
+        "alpha": 1.0,
+        "std_cutoff_MPa": 0.276672007,
+        "mode": "hybrid",
+        "asset_dir": "results/polycrystal_w8/assets/poly_gru_ensemble5",
+        "asset_manifest_sha256": "76d4621fc4be3ce360497a36ebf4913e0afbd0d55f3d523b060fb91d84e00e4f"
+      },
+      "prediction_log_gzip": {
+        "path": "results/polycrystal_w8/newton/final_gate/predict_log.csv.gz",
+        "sha256": "689ac6ef1cd8f3d967cd2573d9cde487dfe88ba135a6ed6badcd752003831d61",
+        "raw_sha256": "efff6bc3cdf591b3f46c9e6da8f85f59cbccbb2058d1720d7687c9b744f4fab0",
+        "raw_deleted_after_gzip": true
+      },
+      "solution_check": {
+        "final_stress_rows": 13824,
+        "final_stress_csv_sha256": "0cf8c52ec9ad08d8775dd25f76181ae52e7306ddfff96a68acee6c814a9462fb",
+        "final_stress_gzip_sha256": "5c37a572785452d5a0b9ec67ebe5351a338c08a564ba859ff9aca1b1f4453d5f",
+        "final_stress_gzip": "results/polycrystal_w8/newton/final_gate/final_stress_ip.csv.gz",
+        "max_abs_final_stress_vs_original_abaqus_capture_MPa": 3.814697265625e-06,
+        "rmse_final_stress_vs_original_abaqus_capture_MPa": 1.9042626066715035e-08,
+        "accepted_solution_unchanged_at_1e-6_MPa": false
+      }
+    },
+    "final_gru_u": {
+      "schema_version": "polycrystal_w8_real_newton_job_v1",
+      "label": "final_gru_u",
+      "kind": "gru5_hybrid",
+      "input": "experiments/polycrystal_w8/loaded_inputs/PC-RVE-FINAL-A-001__W5_UNIAXIAL_TENSION.inp",
+      "input_sha256": "207970b624d53bcce96e08a13cb399f3d720194f7cac5a1dbda7d2595601b83c",
+      "success": true,
+      "abaqus_solver_summary": {
+        "completed_increments": 25,
+        "cutbacks": 1,
+        "global_newton_iterations_including_contact": 40,
+        "equation_solves": 40,
+        "user_cpu_s": 94.0,
+        "total_cpu_s": 100.0,
+        "wallclock_reported_s": 105.0
+      },
+      "prediction_and_local_newton": {
+        "rows": 345600,
+        "used_calls": 345600,
+        "accepted_by_gate": 345600,
+        "used_fraction": 1.0,
+        "local_newton_work_sum": 3635793,
+        "local_newton_work_mean_per_point_state": 10.520234375,
+        "local_newton_work_max_per_point_state": 43,
+        "stdmax_MPa": {
+          "min": 0.0681690611,
+          "median": 0.27907872300000003,
+          "p90": 0.7723147399,
+          "max": 2.77040865
+        },
+        "finite_prediction": true
+      },
+      "settings": {
+        "alpha": 1.0,
+        "std_cutoff_MPa": null,
+        "mode": "hybrid",
+        "asset_dir": "results/polycrystal_w8/assets/poly_gru_ensemble5",
+        "asset_manifest_sha256": "76d4621fc4be3ce360497a36ebf4913e0afbd0d55f3d523b060fb91d84e00e4f"
+      },
+      "prediction_log_gzip": {
+        "path": "results/polycrystal_w8/newton/final_gru_u/predict_log.csv.gz",
+        "sha256": "b346b1083022436f454bf08639f676790a7a6d5a3638b0ebce764e60b237e655",
+        "raw_sha256": "6e6b393f59828bb74753d2a36c1da26c2d653b5455517bacf2e69c6cf07900a5",
+        "raw_deleted_after_gzip": true
+      },
+      "solution_check": {
+        "final_stress_rows": 13824,
+        "final_stress_csv_sha256": "38468ffaed2f68f12de35d6570e59b6a99f01d3b89ed177ce883cdb1c0d87d83",
+        "final_stress_gzip_sha256": "365a7e8cda8a7ec6a5224c3d1f51f0311a44a422c4a291109a2b7ff6e2a39224",
+        "final_stress_gzip": "results/polycrystal_w8/newton/final_gru_u/final_stress_ip.csv.gz",
+        "max_abs_final_stress_vs_original_abaqus_capture_MPa": 3.814697265625e-06,
+        "rmse_final_stress_vs_original_abaqus_capture_MPa": 1.905198898866797e-08,
+        "accepted_solution_unchanged_at_1e-6_MPa": false
+      }
+    },
+    "final_mlp": {
+      "schema_version": "polycrystal_w8_real_newton_job_v1",
+      "label": "final_mlp",
+      "kind": "mlp",
+      "input": "experiments/polycrystal_w8/loaded_inputs/PC-RVE-FINAL-A-001__W5_UNIAXIAL_TENSION.inp",
+      "input_sha256": "207970b624d53bcce96e08a13cb399f3d720194f7cac5a1dbda7d2595601b83c",
+      "success": true,
+      "abaqus_solver_summary": {
+        "completed_increments": 25,
+        "cutbacks": 1,
+        "global_newton_iterations_including_contact": 40,
+        "equation_solves": 40,
+        "user_cpu_s": 29.0,
+        "total_cpu_s": 34.0,
+        "wallclock_reported_s": 39.0
+      },
+      "prediction_and_local_newton": {
+        "rows": 345600,
+        "used_calls": 345600,
+        "accepted_by_gate": 345600,
+        "used_fraction": 1.0,
+        "local_newton_work_sum": 4849045,
+        "local_newton_work_mean_per_point_state": 14.030801504629629,
+        "local_newton_work_max_per_point_state": 75,
+        "stdmax_MPa": {
+          "min": 0.0,
+          "median": 0.0,
+          "p90": 0.0,
+          "max": 0.0
+        },
+        "finite_prediction": true
+      },
+      "settings": {
+        "alpha": 1.0,
+        "std_cutoff_MPa": null,
+        "mode": "hybrid",
+        "asset_dir": "results/polycrystal_w8/assets/poly_sparse_mlp24",
+        "asset_manifest_sha256": "6debfe1adddf7cb5e84c1f20dc6c1e3c51eacf38f206fac6b9d4ef593de38e8e"
+      },
+      "prediction_log_gzip": {
+        "path": "results/polycrystal_w8/newton/final_mlp/predict_log.csv.gz",
+        "sha256": "f239090c5601aa7db8742a77ef29eeb4d6b9b37fef07ac6dd3146b12c185ca33",
+        "raw_sha256": "5f96148b7701ab606ebb5d35cd4cdb0de52b799a7d69c6d6fe371913c60ed8db",
+        "raw_deleted_after_gzip": true
+      },
+      "solution_check": {
+        "final_stress_rows": 13824,
+        "final_stress_csv_sha256": "3c5567dcaa583bd166f47fc780eaed4596475d44e9b0cd5494b22bbdf5b23ef4",
+        "final_stress_gzip_sha256": "6c6d21629d49fc78ca4aa33984a6bc4e68e038c08b4acc4c34680855cf369bde",
+        "final_stress_gzip": "results/polycrystal_w8/newton/final_mlp/final_stress_ip.csv.gz",
+        "max_abs_final_stress_vs_original_abaqus_capture_MPa": 2.384185791015625e-07,
+        "rmse_final_stress_vs_original_abaqus_capture_MPa": 1.309839556973912e-09,
+        "accepted_solution_unchanged_at_1e-6_MPa": true
+      }
+    },
+    "final_off": {
+      "schema_version": "polycrystal_w8_real_newton_job_v1",
+      "label": "final_off",
+      "kind": "off",
+      "input": "experiments/polycrystal_w8/loaded_inputs/PC-RVE-FINAL-A-001__W5_UNIAXIAL_TENSION.inp",
+      "input_sha256": "207970b624d53bcce96e08a13cb399f3d720194f7cac5a1dbda7d2595601b83c",
+      "success": true,
+      "abaqus_solver_summary": {
+        "completed_increments": 25,
+        "cutbacks": 1,
+        "global_newton_iterations_including_contact": 40,
+        "equation_solves": 40,
+        "user_cpu_s": 25.0,
+        "total_cpu_s": 26.0,
+        "wallclock_reported_s": 29.0
+      },
+      "solution_check": {
+        "final_stress_rows": 13824,
+        "final_stress_csv_sha256": "ea5c374bd1aba7ed6efa4b9e702887903e046bbc766c11e3862961bcea89eb65",
+        "final_stress_gzip_sha256": "babe961563c8b28486974d91258b66ecfe6e3ee35c2000a65a821c4e8e304852",
+        "final_stress_gzip": "results/polycrystal_w8/newton/final_off/final_stress_ip.csv.gz",
+        "max_abs_final_stress_vs_original_abaqus_capture_MPa": 5.684341886080802e-14,
+        "rmse_final_stress_vs_original_abaqus_capture_MPa": 4.848766607560477e-15,
+        "accepted_solution_unchanged_at_1e-6_MPa": true
+      }
+    },
+    "final_rec": {
+      "schema_version": "polycrystal_w8_real_newton_job_v1",
+      "label": "final_rec",
+      "kind": "gru5_record",
+      "input": "experiments/polycrystal_w8/loaded_inputs/PC-RVE-FINAL-A-001__W5_UNIAXIAL_TENSION.inp",
+      "input_sha256": "207970b624d53bcce96e08a13cb399f3d720194f7cac5a1dbda7d2595601b83c",
+      "success": true,
+      "abaqus_solver_summary": {
+        "completed_increments": 25,
+        "cutbacks": 1,
+        "global_newton_iterations_including_contact": 40,
+        "equation_solves": 40,
+        "user_cpu_s": 96.0,
+        "total_cpu_s": 102.0,
+        "wallclock_reported_s": 107.0
+      },
+      "prediction_and_local_newton": {
+        "rows": 345600,
+        "used_calls": 0,
+        "accepted_by_gate": 345600,
+        "used_fraction": 0.0,
+        "local_newton_work_sum": 4509059,
+        "local_newton_work_mean_per_point_state": 13.047045717592592,
+        "local_newton_work_max_per_point_state": 52,
+        "stdmax_MPa": {
+          "min": 0.068169061,
+          "median": 0.27907872300000003,
+          "p90": 0.7723147399,
+          "max": 2.77040865
+        },
+        "finite_prediction": true
+      },
+      "settings": {
+        "alpha": 1.0,
+        "std_cutoff_MPa": null,
+        "mode": "record",
+        "asset_dir": "results/polycrystal_w8/assets/poly_gru_ensemble5",
+        "asset_manifest_sha256": "76d4621fc4be3ce360497a36ebf4913e0afbd0d55f3d523b060fb91d84e00e4f"
+      },
+      "prediction_log_gzip": {
+        "path": "results/polycrystal_w8/newton/final_rec/predict_log.csv.gz",
+        "sha256": "eb4035120d5ea40581b1ab0724de91fad0c24724da5ed64776bff46bc277b357",
+        "raw_sha256": "846c8a8a35c3b84685344840b38355934893406c0de70461d04d1f5244e7e42a",
+        "raw_deleted_after_gzip": true
+      },
+      "solution_check": {
+        "final_stress_rows": 13824,
+        "final_stress_csv_sha256": "ea5c374bd1aba7ed6efa4b9e702887903e046bbc766c11e3862961bcea89eb65",
+        "final_stress_gzip_sha256": "4638d49cf4bc279affa6d78bfe3bc6905d5d07187575e6082be0f503e16ae2c4",
+        "final_stress_gzip": "results/polycrystal_w8/newton/final_rec/final_stress_ip.csv.gz",
+        "max_abs_final_stress_vs_original_abaqus_capture_MPa": 5.684341886080802e-14,
+        "rmse_final_stress_vs_original_abaqus_capture_MPa": 4.848766607560477e-15,
+        "accepted_solution_unchanged_at_1e-6_MPa": true
+      }
+    }
+  },
+  "definitions": {
+    "off": "precompiled online-enabled solver used with predictor off; no neural inference",
+    "record": "neural prediction computed and logged, but solver initial guess unchanged",
+    "hybrid": "accepted predicted stress used only as the inner crystal-plasticity Newton initial guess",
+    "global_newton_iterations": "Abaqus/Standard equilibrium iterations reported in analysis.msg, including contact category",
+    "local_newton_work_sum": "sum over accepted element/IP/increment states of inner CP_Dunne iteration counts accumulated by each Fortran UMAT call"
+  }
+}

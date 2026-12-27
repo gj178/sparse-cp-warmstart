@@ -1,0 +1,9 @@
+{
+  "schema_version": "polycrystal_w9_optimized_assets_v1",
+  "kind": "poly_gru_single",
+  "selection": "seed20261225 was the lowest validation component-RMSE member (1.022352 MPa) before W9 confirmation data existed; no final002 tuning",
+  "source_member_binary": "results/polycrystal_w8/assets/poly_gru_ensemble5/gru_model_1.bin",
+  "source_member_sha256": "8f7281229f62258c2d7ded580a42be748545f4e091b50f81a3dbb5e1fc279b90",
+  "gru_model_0_bin_sha256": "8f7281229f62258c2d7ded580a42be748545f4e091b50f81a3dbb5e1fc279b90",
+  "residual_normalizer_bin_sha256": "d34dbfe5c3019fd8305f9a33a06f54f5eff9498cada10b4ed34cce3e28857103"
+}

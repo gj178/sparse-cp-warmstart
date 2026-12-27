@@ -1,0 +1,9 @@
+{
+  "rve_id": "PC-RVE-CALIBRATION-A-001",
+  "path_key": "compression",
+  "job": "w12_CALIBRATION_A_001__compression",
+  "elapsed_wall_s": 123.51592993736267,
+  "raw_bytes": 574387655,
+  "raw_sha256": "f58f016b7894f6727cd52e802b3ab4d121d96fa2e0db12c58c2eaff96f83f41f",
+  "sta_sha256": "3f9339ecd668cdfe8e0057be050182ae2b8ac48f072f16d0c1571d5727558346"
+}

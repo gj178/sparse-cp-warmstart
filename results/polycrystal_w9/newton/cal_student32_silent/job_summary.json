@@ -1,0 +1,37 @@
+{
+  "schema_version": "polycrystal_w9_real_newton_job_v1",
+  "label": "cal_student32_silent",
+  "kind": "student32_cached",
+  "rve_role": "calibration",
+  "rve_id": "PC-RVE-CALIBRATION-A-001",
+  "input": "experiments/polycrystal_w8/loaded_inputs/PC-RVE-CALIBRATION-A-001__W5_UNIAXIAL_TENSION.inp",
+  "input_sha256": "c512b18894678196fd62803c8713d2b233886260d95261df7094fd7184ab4097",
+  "success": true,
+  "abaqus_solver_summary": {
+    "completed_increments": 25,
+    "cutbacks": 1,
+    "global_newton_iterations_including_contact": 42,
+    "equation_solves": 42,
+    "user_cpu_s": 25.0,
+    "total_cpu_s": 26.0,
+    "wallclock_reported_s": 30.0
+  },
+  "prediction_and_local_newton": null,
+  "settings": {
+    "alpha": 1.0,
+    "min_kinc": 1,
+    "stale_once_per_increment": true,
+    "silent_production_mode": true,
+    "asset": "results/polycrystal_w9/assets/poly_compact_gru32_seed20261224",
+    "asset_sha256": "8c4e29d16f89583bd711188e125929289190039b4020e81cc9cc3ce1935fa3dc"
+  },
+  "cache_stats": null,
+  "process_wall_including_compile_s": 106.97163438796997,
+  "logs": null,
+  "solution_check": {
+    "max_abs_final_stress_vs_original_abaqus_capture_MPa": 3.814697265625e-06,
+    "rmse_final_stress_vs_original_abaqus_capture_MPa": 1.3804836311299665e-08,
+    "within_1e_5_MPa": true
+  },
+  "cache_stats_note": "Silent exploratory binary printed counters at first accepted commit; partial values discarded. Total call accounting is measured by paired non-silent cal_student32_early."
+}

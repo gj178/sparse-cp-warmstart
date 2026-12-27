@@ -1,0 +1,118 @@
+{
+  "schema_version": "polycrystal_w19_statistical_scope_v2",
+  "independent_unit": "whole RVE; path conditions are paired within RVE; model seeds and integration points are nested repeated measurements",
+  "inventory": {
+    "captured_unique_RVEs": 4,
+    "captured_trajectories_RVE_x_path": 16,
+    "roles": {
+      "train": [
+        "PC-RVE-TRAIN-A-001",
+        "PC-RVE-TRAIN-A-002"
+      ],
+      "validation": [
+        "PC-RVE-TRAIN-A-003"
+      ],
+      "calibration": [
+        "PC-RVE-CALIBRATION-A-001"
+      ]
+    },
+    "real_Newton_RVEs": 1,
+    "timing_RVEs": 1,
+    "opened_final_RVEs_never_confirmatory": [
+      "PC-RVE-FINAL-A-001",
+      "PC-RVE-FINAL-A-002"
+    ],
+    "untouched_final_RVEs_generated": 0
+  },
+  "matched_timing_repeated_pairs": {
+    "candidate": "validation-best W16 compact path expert",
+    "path": "tension",
+    "n_pairs": 4,
+    "orders": [
+      [
+        "on",
+        "off"
+      ],
+      [
+        "off",
+        "on"
+      ],
+      [
+        "on",
+        "off"
+      ],
+      [
+        "off",
+        "on"
+      ]
+    ],
+    "w16_silent_cpu_s": [
+      27.0,
+      26.0,
+      27.0,
+      26.0
+    ],
+    "off_cpu_s": [
+      25.0,
+      25.0,
+      25.0,
+      25.0
+    ],
+    "paired_cpu_differences_s": [
+      2.0,
+      1.0,
+      2.0,
+      1.0
+    ],
+    "mean_cpu_difference_s": 1.5,
+    "sd_cpu_difference_s": 0.5773502691896257,
+    "descriptive_t95_interval_s": [
+      0.5813068844813005,
+      2.4186931155186997
+    ],
+    "w16_silent_wall_s": [
+      31.0,
+      30.0,
+      31.0,
+      30.0
+    ],
+    "off_wall_s": [
+      30.0,
+      29.0,
+      29.0,
+      29.0
+    ],
+    "paired_wall_differences_s": [
+      1.0,
+      1.0,
+      2.0,
+      1.0
+    ],
+    "mean_wall_difference_s": 1.25,
+    "note": "Four counterbalanced repeats on one RVE/path/hardware with one-second reported timing are measurement repeats, not independent RVE population draws. The t interval is only a descriptive noise summary and cannot support general speedup."
+  },
+  "historical_w9_h32_timing": {
+    "n_pairs": 3,
+    "actual_candidate": "W9 distilled GRU32 seed20261224 cached asset loaded by W10 run_optimized",
+    "paired_cpu_differences_s": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "note": "Filed under W16 historically but loaded the W9 distilled H32 asset; retained only as provenance and not combined with W19."
+  },
+  "permitted_statements": [
+    "paired local and total work changes on the named calibration RVE/path",
+    "validation RMSE for the named RVE(s) and seeds",
+    "descriptive repeatability of the W19 matched W16 silent timing on the named calibration tension run",
+    "zero automatic cutback increase / identical global iterations in observed runs"
+  ],
+  "prohibited_statements": [
+    "95% population CI of RVE mean from n=1 calibration RVE",
+    "statistical power or final confirmation",
+    "path effects independent of RVE",
+    "five seeds or 345600 states as replicate count",
+    "calling the non-silent W16 plus 7 seconds pure inference cost",
+    "calling the W19 plus 1.5 seconds pure neural-network compute time"
+  ]
+}

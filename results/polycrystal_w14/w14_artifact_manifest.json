@@ -1,0 +1,126 @@
+{
+  "schema_version": "polycrystal_w14_manifest_v1",
+  "scope": "Validation-only path-balanced inherited-teacher distillation optimization; no calibration/final or Newton claims",
+  "artifacts": [
+    {
+      "path": "data_polycrystal_w12/normalizer_multipath_train_only_v1.json",
+      "bytes": 6442,
+      "sha256": "691ab2e7c4b48ce7505ead4b7905fbac7594b101046595d3588cc9185264cf35"
+    },
+    {
+      "path": "docs/polycrystal_task_tracker.csv",
+      "bytes": 18255,
+      "sha256": "a512e38a1c8875199236bff8c7e85a5fcce8e4a11593b77f4682680c911b764a"
+    },
+    {
+      "path": "docs/polycrystal_w14/w14_optimization_zh.md",
+      "bytes": 3062,
+      "sha256": "6468ead52f8e057263b11d021b131f231551126dec5304ee6ea23fe829e470aa"
+    },
+    {
+      "path": "models/polycrystal_w14/distill_gru32_seed20261224/student.pt",
+      "bytes": 28116,
+      "sha256": "167210ec08f4564fc47e2b8852be79126f0017c35aee20a4d85ecb8de4e956d7"
+    },
+    {
+      "path": "models/polycrystal_w14/distill_gru32_seed20261225/student.pt",
+      "bytes": 28116,
+      "sha256": "a72684e7cad1ffaeeb3d8515740a16f8cd6d8b09d7f723d9d3777097d811c9f7"
+    },
+    {
+      "path": "models/polycrystal_w14/distill_gru32_seed20261226/student.pt",
+      "bytes": 28116,
+      "sha256": "23e527db09ba96c3583e9ab49c3ba7a30b6334c920476e3ef95c9f2f1be1e4e1"
+    },
+    {
+      "path": "models/polycrystal_w14/distill_gru32_seed20261227/student.pt",
+      "bytes": 28116,
+      "sha256": "83633cbe7d236b27d048b7d9bffe42e53352321e0ce93d90012e24eb3c7e0cc2"
+    },
+    {
+      "path": "models/polycrystal_w14/distill_gru32_seed20261228/student.pt",
+      "bytes": 28116,
+      "sha256": "17760f023ccf835932cd3f83a976ea59735a22d20d07141000c674c5625e3772"
+    },
+    {
+      "path": "results/polycrystal_w12/w13_multipath_gate_report.json",
+      "bytes": 12167,
+      "sha256": "20f18dc78dd8981cecae3367cfe3375bb6dd6f35aa72a3d5f2eefb577929dd9f"
+    },
+    {
+      "path": "results/polycrystal_w14/optimized_validation_report.json",
+      "bytes": 11487,
+      "sha256": "63a72bee7ad7f60c9559f08de745d2462235ad3d97d504f502adaccb4f8e1ceb"
+    },
+    {
+      "path": "results/polycrystal_w14/training/seed20261224_history.csv",
+      "bytes": 4936,
+      "sha256": "da77aa71ea1ee76df9759ace12a62e83a324539a21b30a58e31c100befae02d0"
+    },
+    {
+      "path": "results/polycrystal_w14/training/seed20261224_metrics.json",
+      "bytes": 1947,
+      "sha256": "5259d100a3bfdc6c30b0715d155827628ee69f46af184d4c1c9111dbd90c8d6b"
+    },
+    {
+      "path": "results/polycrystal_w14/training/seed20261225_history.csv",
+      "bytes": 4944,
+      "sha256": "a057322d95b6f95c124b28fcf5193981d76dcf7f830682d7de87fa3072970ce7"
+    },
+    {
+      "path": "results/polycrystal_w14/training/seed20261225_metrics.json",
+      "bytes": 1942,
+      "sha256": "3a63a30ddc37bfa3ffe8a623e9c63695e1051798316d007b804baab424c15853"
+    },
+    {
+      "path": "results/polycrystal_w14/training/seed20261226_history.csv",
+      "bytes": 4940,
+      "sha256": "7a931b75e5748ee63e947c6e6a180fec55c77f637ba12649f117fb96f2eccb28"
+    },
+    {
+      "path": "results/polycrystal_w14/training/seed20261226_metrics.json",
+      "bytes": 1947,
+      "sha256": "afb72558f2aa77293ed330c1200b97e535830d2f339e4a7b81ee50cb4089eb84"
+    },
+    {
+      "path": "results/polycrystal_w14/training/seed20261227_history.csv",
+      "bytes": 4961,
+      "sha256": "569c0a540ed25ee90aa7a367c32667513a80ed2f1048348d2793c3fe589e101d"
+    },
+    {
+      "path": "results/polycrystal_w14/training/seed20261227_metrics.json",
+      "bytes": 1948,
+      "sha256": "8922b64cd92f35dd2f54efe32784e08a8849f903f92e2bfea427bd8db4d2cad1"
+    },
+    {
+      "path": "results/polycrystal_w14/training/seed20261228_history.csv",
+      "bytes": 4941,
+      "sha256": "5b11eaca0224fb4e85915f62230e632b349ea52e5da95a7317ac8b1af3e5cc1f"
+    },
+    {
+      "path": "results/polycrystal_w14/training/seed20261228_metrics.json",
+      "bytes": 1947,
+      "sha256": "fbc993fd71102930d247271d5de40434daf82d5e9a832284105ca5f3c51ea891"
+    },
+    {
+      "path": "src_polycrystal/build_w14.py",
+      "bytes": 1701,
+      "sha256": "614f3b6b6c9e0f499285ed3f9abbe042496b6e663d9eacfdc32e565f42817dad"
+    },
+    {
+      "path": "src_polycrystal/w14_analyze.py",
+      "bytes": 4881,
+      "sha256": "8e6a9dcc2622f1ddcf7b35129a0b1971611595eb6be519e27a5ee310d38a2499"
+    },
+    {
+      "path": "src_polycrystal/w14_distill_train.py",
+      "bytes": 10644,
+      "sha256": "d6f5ad3676399371cfd8e063fedd34519533501567ebfe40efc9b29ce665ed57"
+    },
+    {
+      "path": "tests/test_polycrystal_w14.py",
+      "bytes": 2085,
+      "sha256": "1514f53e7388a8055908a2e82406408d0ee9cc646979964ba20db27b005ee349"
+    }
+  ]
+}

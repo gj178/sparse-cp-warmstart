@@ -1,0 +1,261 @@
+{
+  "schema_version": "polycrystal_w6_r3_pilot_design_v1",
+  "study_id": "PC-W6-R3-MULTI-RVE-DESIGN-V1",
+  "status": "pilot_variance_and_proposal_pending_R3_signature",
+  "independent_unit": "whole RVE",
+  "nested_levels_explicitly_not_independent": [
+    "UMAT calls",
+    "increments",
+    "integration points",
+    "elements",
+    "grains",
+    "paths repeated inside the same RVE without a separate RVE block"
+  ],
+  "pilot": {
+    "n_independent_rves": 4,
+    "rows": [
+      {
+        "rve_id": "R0",
+        "generalized_axial_reaction": 165.50904846191406,
+        "mean_S11_MPa": 168.74068768357824,
+        "mean_mises_MPa": 199.56822083354038,
+        "p95_mises_MPa": 260.901475948955,
+        "p99_mises_MPa": 283.4734926745885,
+        "mean_abs_sdv": 0.004166628093029206
+      },
+      {
+        "rve_id": "I1",
+        "generalized_axial_reaction": 153.61338806152344,
+        "mean_S11_MPa": 156.61748112400096,
+        "mean_mises_MPa": 186.84080777418342,
+        "p95_mises_MPa": 250.7846652602175,
+        "p99_mises_MPa": 273.17623583558407,
+        "mean_abs_sdv": 0.00394991629614438
+      },
+      {
+        "rve_id": "I2",
+        "generalized_axial_reaction": 154.05276489257812,
+        "mean_S11_MPa": 157.06455251160594,
+        "mean_mises_MPa": 186.38010293435946,
+        "p95_mises_MPa": 250.06914952621582,
+        "p99_mises_MPa": 278.1175877066868,
+        "mean_abs_sdv": 0.003923193978054925
+      },
+      {
+        "rve_id": "I3",
+        "generalized_axial_reaction": 162.20802307128906,
+        "mean_S11_MPa": 165.37824635200755,
+        "mean_mises_MPa": 195.06806074223167,
+        "p95_mises_MPa": 260.15119688992837,
+        "p99_mises_MPa": 284.7919325398915,
+        "mean_abs_sdv": 0.00412948751913397
+      }
+    ],
+    "condition": "N=12 coarse, 30 grains, uniaxial macro-stress tension Hxx=.02, offline Oxford id11",
+    "variance_uncertainty": "4 independent RVE give only 3 degrees of freedom; CV confidence is wide"
+  },
+  "metric_pilot_statistics": {
+    "generalized_axial_reaction": {
+      "values": [
+        165.50904846191406,
+        153.61338806152344,
+        154.05276489257812,
+        162.20802307128906
+      ],
+      "mean": 158.84580612182617,
+      "sample_sd_ddof1": 5.945719588663465,
+      "pilot_cv": 0.0374307621575065,
+      "min_max_range_percent_of_mean": 7.488809865881693,
+      "sample_size_estimates": {
+        "relative_halfwidth_5pct": {
+          "target_relative_halfwidth": 0.05,
+          "normal_t_approx_n_per_stratum": 4
+        },
+        "relative_halfwidth_3pct": {
+          "target_relative_halfwidth": 0.03,
+          "normal_t_approx_n_per_stratum": 9
+        },
+        "relative_halfwidth_2pct": {
+          "target_relative_halfwidth": 0.02,
+          "normal_t_approx_n_per_stratum": 16
+        },
+        "relative_halfwidth_1p5pct": {
+          "target_relative_halfwidth": 0.015,
+          "normal_t_approx_n_per_stratum": 27
+        }
+      }
+    },
+    "mean_S11_MPa": {
+      "values": [
+        168.74068768357824,
+        156.61748112400096,
+        157.06455251160594,
+        165.37824635200755
+      ],
+      "mean": 161.95024191779817,
+      "sample_sd_ddof1": 6.059968832609602,
+      "pilot_cv": 0.037418708122001376,
+      "min_max_range_percent_of_mean": 7.4857600803898245,
+      "sample_size_estimates": {
+        "relative_halfwidth_5pct": {
+          "target_relative_halfwidth": 0.05,
+          "normal_t_approx_n_per_stratum": 4
+        },
+        "relative_halfwidth_3pct": {
+          "target_relative_halfwidth": 0.03,
+          "normal_t_approx_n_per_stratum": 9
+        },
+        "relative_halfwidth_2pct": {
+          "target_relative_halfwidth": 0.02,
+          "normal_t_approx_n_per_stratum": 16
+        },
+        "relative_halfwidth_1p5pct": {
+          "target_relative_halfwidth": 0.015,
+          "normal_t_approx_n_per_stratum": 27
+        }
+      }
+    },
+    "mean_mises_MPa": {
+      "values": [
+        199.56822083354038,
+        186.84080777418342,
+        186.38010293435946,
+        195.06806074223167
+      ],
+      "mean": 191.96429807107873,
+      "sample_sd_ddof1": 6.452037720587826,
+      "pilot_cv": 0.0336106129390728,
+      "min_max_range_percent_of_mean": 6.8700888819950015,
+      "sample_size_estimates": {
+        "relative_halfwidth_5pct": {
+          "target_relative_halfwidth": 0.05,
+          "normal_t_approx_n_per_stratum": 4
+        },
+        "relative_halfwidth_3pct": {
+          "target_relative_halfwidth": 0.03,
+          "normal_t_approx_n_per_stratum": 8
+        },
+        "relative_halfwidth_2pct": {
+          "target_relative_halfwidth": 0.02,
+          "normal_t_approx_n_per_stratum": 14
+        },
+        "relative_halfwidth_1p5pct": {
+          "target_relative_halfwidth": 0.015,
+          "normal_t_approx_n_per_stratum": 22
+        }
+      }
+    },
+    "p95_mises_MPa": {
+      "values": [
+        260.901475948955,
+        250.7846652602175,
+        250.06914952621582,
+        260.15119688992837
+      ],
+      "mean": 255.47662190632917,
+      "sample_sd_ddof1": 5.846249720170059,
+      "pilot_cv": 0.022883697445763136,
+      "min_max_range_percent_of_mean": 4.240046052711184,
+      "sample_size_estimates": {
+        "relative_halfwidth_5pct": {
+          "target_relative_halfwidth": 0.05,
+          "normal_t_approx_n_per_stratum": 4
+        },
+        "relative_halfwidth_3pct": {
+          "target_relative_halfwidth": 0.03,
+          "normal_t_approx_n_per_stratum": 4
+        },
+        "relative_halfwidth_2pct": {
+          "target_relative_halfwidth": 0.02,
+          "normal_t_approx_n_per_stratum": 8
+        },
+        "relative_halfwidth_1p5pct": {
+          "target_relative_halfwidth": 0.015,
+          "normal_t_approx_n_per_stratum": 12
+        }
+      }
+    },
+    "p99_mises_MPa": {
+      "values": [
+        283.4734926745885,
+        273.17623583558407,
+        278.1175877066868,
+        284.7919325398915
+      ],
+      "mean": 279.8898121891877,
+      "sample_sd_ddof1": 5.325612228538246,
+      "pilot_cv": 0.01902753153779842,
+      "min_max_range_percent_of_mean": 4.150096287340374,
+      "sample_size_estimates": {
+        "relative_halfwidth_5pct": {
+          "target_relative_halfwidth": 0.05,
+          "normal_t_approx_n_per_stratum": 3
+        },
+        "relative_halfwidth_3pct": {
+          "target_relative_halfwidth": 0.03,
+          "normal_t_approx_n_per_stratum": 4
+        },
+        "relative_halfwidth_2pct": {
+          "target_relative_halfwidth": 0.02,
+          "normal_t_approx_n_per_stratum": 6
+        },
+        "relative_halfwidth_1p5pct": {
+          "target_relative_halfwidth": 0.015,
+          "normal_t_approx_n_per_stratum": 9
+        }
+      }
+    },
+    "mean_abs_sdv": {
+      "values": [
+        0.004166628093029206,
+        0.00394991629614438,
+        0.003923193978054925,
+        0.00412948751913397
+      ],
+      "mean": 0.00404230647159062,
+      "sample_sd_ddof1": 0.00012353154960461556,
+      "pilot_cv": 0.03055966945425757,
+      "min_max_range_percent_of_mean": 6.0221588017914724,
+      "sample_size_estimates": {
+        "relative_halfwidth_5pct": {
+          "target_relative_halfwidth": 0.05,
+          "normal_t_approx_n_per_stratum": 4
+        },
+        "relative_halfwidth_3pct": {
+          "target_relative_halfwidth": 0.03,
+          "normal_t_approx_n_per_stratum": 7
+        },
+        "relative_halfwidth_2pct": {
+          "target_relative_halfwidth": 0.02,
+          "normal_t_approx_n_per_stratum": 12
+        },
+        "relative_halfwidth_1p5pct": {
+          "target_relative_halfwidth": 0.015,
+          "normal_t_approx_n_per_stratum": 19
+        }
+      }
+    }
+  },
+  "provisional_design_proposal": {
+    "minimum_independent_rves_per_final_grain_texture_path_stratum": 10,
+    "rationale": "Pilot between-RVE CV is about 1.9-3.7% for the listed metrics. A t-approximation gives up to 9 independent RVE for a 3% relative half-width of the axial stress/reaction; 10 is rounded upward to tolerate CV underestimation from only four implementations. Extreme/tail metrics still require intervals and leave-one-RVE-out sensitivity.",
+    "final_paired_power": "not computable yet: requires paired method differences from development runs; D07/W12 remains the formal power analysis",
+    "recommended_analysis": [
+      "one row per independent RVE or RVE x path block",
+      "t or bootstrap CI across whole RVE",
+      "leave-one-RVE-out sensitivity",
+      "separate texture/grain-count strata",
+      "never treat 13,824 IP or 857,088 calls as sample size"
+    ]
+  },
+  "R3_signature": {
+    "reviewer": null,
+    "decision": "pending",
+    "date": null
+  },
+  "non_claims": [
+    "10 is a provisional engineering planning number, not a signed final power result",
+    "Variance on other paths/grain counts/textures may differ",
+    "This pilot uses one coarse mesh only"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": "polycrystal_w5_convergence_gate_proposal_v1",
+  "gate_id": "GRID30-PBCTEN-GATE-PROPOSAL-V1",
+  "status": "post_observation_R2_proposal_pending_signature",
+  "provenance_warning": "Thresholds were formulated after viewing the W45 three-grid raw differences. They are a calibration proposal for R2, not a pre-registered confirmatory gate. If R2 approves them unchanged before any new confirmation data, record signature/hash/time; until then no pass is official.",
+  "evidence": "results/polycrystal_w45/m05_mesh_analysis.json",
+  "scope": "30 grains, periodic macro-strain tension ramp Hxx=0.02t, Hyy=Hzz=-0.006t, N=12/18/24; reference fine; candidate accepted level is medium.",
+  "requirements": [
+    {"metric": "final_axial_reaction", "threshold_abs_relative_difference": 0.0025, "rationale": "global endpoint consistency within 0.25% of fine reaction"},
+    {"metric": "global_curve_RMSE_over_fine_final_reaction", "threshold_absolute": 0.0025, "rationale": "full-path shape consistency within 0.25% normalized reaction"},
+    {"metric": "mean_pointwise_mises_MPa", "threshold_abs_relative_difference": 0.02, "rationale": "local central tendency within 2% of fine"},
+    {"metric": "p95_pointwise_mises", "threshold_abs_relative_difference": 0.02, "rationale": "upper bulk tail within 2% of fine"},
+    {"metric": "p99_pointwise_mises", "threshold_abs_relative_difference": 0.0075, "rationale": "far tail within 0.75% of fine"},
+    {"metric": "mean_abs_sdv", "threshold_abs_relative_difference": 0.01, "rationale": "average slip activity within 1% of fine"},
+    {"metric": "max_pointwise_mises", "threshold_abs_relative_difference": 0.08, "rationale": "extreme diagnostic guard within 8% of fine; not a standalone convergence endpoint"},
+    {"metric": "max_abs_sdv", "threshold_abs_relative_difference": 0.15, "rationale": "extreme slip diagnostic guard within 15% of fine; not a standalone convergence endpoint"}
+  ],
+  "sign_consistency_required": true,
+  "candidate_pass_rule": "all thresholds pass on medium-vs-fine and sign consistency passes; coarse is evaluated as an example sensitivity check and is not expected to pass the proposed medium-mesh gate",
+  "R2_signature": {"reviewer": null, "decision": "pending", "date": null, "approved_config_sha256": null},
+  "non_claims": ["Not a signed standard", "Not RVE representativeness", "Not validation for other paths, seeds, textures, grain counts, or large-deformation regularization"]
+}

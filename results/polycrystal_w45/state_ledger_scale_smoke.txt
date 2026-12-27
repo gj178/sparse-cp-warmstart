@@ -1,0 +1,7 @@
+PASS populated_sparse_keys=13824 capacity=16384
+PASS committed_and_verified_all_keys=13824 generation=1
+PASS rejected_attempt_rollback_preserved_keys=13824 generation=1
+PASS full_retry_commit_generation=2 isolated_keys=13824
+ALL_W45_SCALE_TESTS_PASSED keys=13824 capacity=16384
+COUNTERS stage_calls=41472 accepted_key_commits=27648 abandoned_candidates=13824
+SCOPE=linear_sparse_ledger_correctness_scale_smoke_not_timing_or_thread_test

@@ -1,0 +1,45 @@
+{
+  "schema_version": "polycrystal_w12_path_capture_v1",
+  "rve_id": "PC-RVE-TRAIN-A-003",
+  "role": "validation",
+  "path_key": "shear",
+  "path_id": "W45_PBC_SHEAR",
+  "family": "shear",
+  "status": "accepted_live_capture_converted_to_hdf5",
+  "hdf5": "data_polycrystal_w12/multipath/PC-RVE-TRAIN-A-003__shear-accepted-v1.h5",
+  "hdf5_bytes": 68193034,
+  "hdf5_sha256": "201d1837695286e87b9473daafe1c1adf7e7140476ee50473d6c6a984b3a5dcd",
+  "shape": {
+    "accepted_increments": 25,
+    "elements": 1728,
+    "ip_per_element": 8,
+    "rows": 345600
+  },
+  "checks": {
+    "all_finite": true,
+    "previous_stress_vs_next_truth_max_abs_MPa": 0.0,
+    "element_ip_order_verified": true
+  },
+  "source": {
+    "input_sha256": "4ff3c04902dd54266972bf040b274f475d6d5a1a136ec0919d007e8f5a85747e",
+    "raw_capture_sha256": "5116f87bcadcb7b994ab7fc41a806a97babe42f836dc5a5f0dfd23efe4076de1",
+    "raw_bytes": 574387655,
+    "raw_deleted": true
+  },
+  "target_global_increment_mean_MPa": [
+    0.3575278729441822,
+    -0.4040604552684913,
+    0.04544123214890756,
+    3.3587231881586224,
+    -0.11701532775131168,
+    0.0748210467563481
+  ],
+  "target_global_increment_rms_MPa": [
+    2.8268981635635186,
+    2.9125751379531453,
+    2.9124898495035754,
+    6.044194961190996,
+    1.6464579725786357,
+    1.6294721762491635
+  ]
+}

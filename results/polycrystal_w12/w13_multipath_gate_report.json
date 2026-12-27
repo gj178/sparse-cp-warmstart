@@ -1,0 +1,340 @@
+{
+  "schema_version": "polycrystal_w13_multipath_gate_v1",
+  "status": "evaluated_validation_only",
+  "seeds": [
+    {
+      "seed": 20261224,
+      "best_epoch": 66,
+      "elapsed_s": 84.70629858970642,
+      "model": "models/polycrystal_w12/compact_gru32_multipath_seed20261224/student.pt",
+      "model_sha256": "12cdabc4bac2fad7634529dbfd088a37c5f9853faee1c8e0cd4ed476fb743d98",
+      "overall": {
+        "component_RMSE_MPa": 6.0193376541137695,
+        "component_MAE_MPa": 3.2986392974853516,
+        "mises_of_error_RMSE_MPa": 5.943790912628174,
+        "max_abs_component_error_MPa": 66.27790069580078
+      },
+      "per_path": {
+        "tension": {
+          "component_RMSE_MPa": 3.991764783859253,
+          "component_MAE_MPa": 2.026015520095825,
+          "mises_of_error_RMSE_MPa": 2.8928768634796143
+        },
+        "compression": {
+          "component_RMSE_MPa": 3.8495190143585205,
+          "component_MAE_MPa": 1.9843493700027466,
+          "mises_of_error_RMSE_MPa": 2.962747812271118
+        },
+        "shear": {
+          "component_RMSE_MPa": 3.6325020790100098,
+          "component_MAE_MPa": 1.786253809928894,
+          "mises_of_error_RMSE_MPa": 2.7165300846099854
+        },
+        "nonprop": {
+          "component_RMSE_MPa": 8.497306823730469,
+          "component_MAE_MPa": 5.576027870178223,
+          "mises_of_error_RMSE_MPa": 8.976863861083984
+        }
+      }
+    },
+    {
+      "seed": 20261225,
+      "best_epoch": 67,
+      "elapsed_s": 86.64209985733032,
+      "model": "models/polycrystal_w12/compact_gru32_multipath_seed20261225/student.pt",
+      "model_sha256": "30a88ac3119b4bde4b067032a3e589054fa17f79fa9d5e9443e8ca2083d6d31b",
+      "overall": {
+        "component_RMSE_MPa": 6.068788051605225,
+        "component_MAE_MPa": 3.337984561920166,
+        "mises_of_error_RMSE_MPa": 6.070281028747559,
+        "max_abs_component_error_MPa": 64.28179931640625
+      },
+      "per_path": {
+        "tension": {
+          "component_RMSE_MPa": 3.7328317165374756,
+          "component_MAE_MPa": 1.9716960191726685,
+          "mises_of_error_RMSE_MPa": 3.015211820602417
+        },
+        "compression": {
+          "component_RMSE_MPa": 3.976213216781616,
+          "component_MAE_MPa": 2.0630195140838623,
+          "mises_of_error_RMSE_MPa": 3.030271291732788
+        },
+        "shear": {
+          "component_RMSE_MPa": 3.622997999191284,
+          "component_MAE_MPa": 1.7845516204833984,
+          "mises_of_error_RMSE_MPa": 2.77089786529541
+        },
+        "nonprop": {
+          "component_RMSE_MPa": 8.6253662109375,
+          "component_MAE_MPa": 5.668366432189941,
+          "mises_of_error_RMSE_MPa": 9.156660079956055
+        }
+      }
+    },
+    {
+      "seed": 20261226,
+      "best_epoch": 63,
+      "elapsed_s": 86.49595904350281,
+      "model": "models/polycrystal_w12/compact_gru32_multipath_seed20261226/student.pt",
+      "model_sha256": "69858865f64924617e2b78a144acd3e0de52f86e08d1bd4aaf1f90381de0b6c7",
+      "overall": {
+        "component_RMSE_MPa": 6.061486721038818,
+        "component_MAE_MPa": 3.327867269515991,
+        "mises_of_error_RMSE_MPa": 6.035152435302734,
+        "max_abs_component_error_MPa": 74.43534851074219
+      },
+      "per_path": {
+        "tension": {
+          "component_RMSE_MPa": 4.047476768493652,
+          "component_MAE_MPa": 2.079542875289917,
+          "mises_of_error_RMSE_MPa": 2.885211229324341
+        },
+        "compression": {
+          "component_RMSE_MPa": 3.8397250175476074,
+          "component_MAE_MPa": 1.9895899295806885,
+          "mises_of_error_RMSE_MPa": 3.1346421241760254
+        },
+        "shear": {
+          "component_RMSE_MPa": 3.6260507106781006,
+          "component_MAE_MPa": 1.8010952472686768,
+          "mises_of_error_RMSE_MPa": 2.8307716846466064
+        },
+        "nonprop": {
+          "component_RMSE_MPa": 8.566276550292969,
+          "component_MAE_MPa": 5.613074779510498,
+          "mises_of_error_RMSE_MPa": 9.088057518005371
+        }
+      }
+    },
+    {
+      "seed": 20261227,
+      "best_epoch": 38,
+      "elapsed_s": 61.19695162773132,
+      "model": "models/polycrystal_w12/compact_gru32_multipath_seed20261227/student.pt",
+      "model_sha256": "191a6a60941a4e304872a2547a1b95903d6439eb568d50c447bf1f865220fa4c",
+      "overall": {
+        "component_RMSE_MPa": 5.876379013061523,
+        "component_MAE_MPa": 3.244357109069824,
+        "mises_of_error_RMSE_MPa": 6.0404276847839355,
+        "max_abs_component_error_MPa": 90.51719665527344
+      },
+      "per_path": {
+        "tension": {
+          "component_RMSE_MPa": 4.002742290496826,
+          "component_MAE_MPa": 2.040635347366333,
+          "mises_of_error_RMSE_MPa": 2.9783365726470947
+        },
+        "compression": {
+          "component_RMSE_MPa": 4.010588645935059,
+          "component_MAE_MPa": 2.0730204582214355,
+          "mises_of_error_RMSE_MPa": 3.174309253692627
+        },
+        "shear": {
+          "component_RMSE_MPa": 3.6029574871063232,
+          "component_MAE_MPa": 1.7890541553497314,
+          "mises_of_error_RMSE_MPa": 2.8314478397369385
+        },
+        "nonprop": {
+          "component_RMSE_MPa": 8.187548637390137,
+          "component_MAE_MPa": 5.372335910797119,
+          "mises_of_error_RMSE_MPa": 9.0729341506958
+        }
+      }
+    },
+    {
+      "seed": 20261228,
+      "best_epoch": 69,
+      "elapsed_s": 86.1318998336792,
+      "model": "models/polycrystal_w12/compact_gru32_multipath_seed20261228/student.pt",
+      "model_sha256": "8b001155c5a5ed3e0ce870640054a418ec14ab127228235733ee7e4ee75500df",
+      "overall": {
+        "component_RMSE_MPa": 6.115841865539551,
+        "component_MAE_MPa": 3.312164783477783,
+        "mises_of_error_RMSE_MPa": 5.988562107086182,
+        "max_abs_component_error_MPa": 82.019287109375
+      },
+      "per_path": {
+        "tension": {
+          "component_RMSE_MPa": 4.1132073402404785,
+          "component_MAE_MPa": 2.0457961559295654,
+          "mises_of_error_RMSE_MPa": 3.0346579551696777
+        },
+        "compression": {
+          "component_RMSE_MPa": 3.8001389503479004,
+          "component_MAE_MPa": 1.9221004247665405,
+          "mises_of_error_RMSE_MPa": 3.0735855102539062
+        },
+        "shear": {
+          "component_RMSE_MPa": 3.6004769802093506,
+          "component_MAE_MPa": 1.790421485900879,
+          "mises_of_error_RMSE_MPa": 2.661940097808838
+        },
+        "nonprop": {
+          "component_RMSE_MPa": 8.667113304138184,
+          "component_MAE_MPa": 5.633373737335205,
+          "mises_of_error_RMSE_MPa": 9.018492698669434
+        }
+      }
+    }
+  ],
+  "validation_summary_mean_sd": {
+    "tension": {
+      "component_RMSE_MPa": {
+        "mean": 3.9776045799255373,
+        "sample_sd_ddof1": 0.1449279147194655,
+        "min": 3.7328317165374756,
+        "max": 4.1132073402404785
+      },
+      "component_MAE_MPa": {
+        "mean": 2.0327371835708616,
+        "sample_sd_ddof1": 0.039353827763838986,
+        "min": 1.9716960191726685,
+        "max": 2.079542875289917
+      },
+      "mises_of_error_RMSE_MPa": {
+        "mean": 2.961258888244629,
+        "sample_sd_ddof1": 0.06900966776155647,
+        "min": 2.885211229324341,
+        "max": 3.0346579551696777
+      }
+    },
+    "compression": {
+      "component_RMSE_MPa": {
+        "mean": 3.8952369689941406,
+        "sample_sd_ddof1": 0.0923018192652887,
+        "min": 3.8001389503479004,
+        "max": 4.010588645935059
+      },
+      "component_MAE_MPa": {
+        "mean": 2.0064159393310548,
+        "sample_sd_ddof1": 0.06228820252209689,
+        "min": 1.9221004247665405,
+        "max": 2.0730204582214355
+      },
+      "mises_of_error_RMSE_MPa": {
+        "mean": 3.075111198425293,
+        "sample_sd_ddof1": 0.08369985184303094,
+        "min": 2.962747812271118,
+        "max": 3.174309253692627
+      }
+    },
+    "shear": {
+      "component_RMSE_MPa": {
+        "mean": 3.6169970512390135,
+        "sample_sd_ddof1": 0.014391039917299482,
+        "min": 3.6004769802093506,
+        "max": 3.6325020790100098
+      },
+      "component_MAE_MPa": {
+        "mean": 1.790275263786316,
+        "sample_sd_ddof1": 0.006471412385748027,
+        "min": 1.7845516204833984,
+        "max": 1.8010952472686768
+      },
+      "mises_of_error_RMSE_MPa": {
+        "mean": 2.7623175144195558,
+        "sample_sd_ddof1": 0.07367277688386994,
+        "min": 2.661940097808838,
+        "max": 2.8314478397369385
+      }
+    },
+    "nonprop": {
+      "component_RMSE_MPa": {
+        "mean": 8.508722305297852,
+        "sample_sd_ddof1": 0.19058386508974048,
+        "min": 8.187548637390137,
+        "max": 8.667113304138184
+      },
+      "component_MAE_MPa": {
+        "mean": 5.572635746002197,
+        "sample_sd_ddof1": 0.11685494618311776,
+        "min": 5.372335910797119,
+        "max": 5.668366432189941
+      },
+      "mises_of_error_RMSE_MPa": {
+        "mean": 9.062601661682129,
+        "sample_sd_ddof1": 0.06873557679255789,
+        "min": 8.976863861083984,
+        "max": 9.156660079956055
+      }
+    }
+  },
+  "ensemble_baselines": {
+    "tension": {
+      "inherited_singlecell_five_ensemble": {
+        "component_RMSE_MPa": 1.646812672079721,
+        "component_MAE_MPa": 0.8966968589269583,
+        "max_abs_component_MPa": 17.50270547866821
+      },
+      "W13_five_student_ensemble": {
+        "component_RMSE_MPa": 3.5559876445716645,
+        "component_MAE_MPa": 1.6475846168715873,
+        "max_abs_component_MPa": 39.81613878280554
+      },
+      "persistence_zero": {
+        "component_RMSE_MPa": 4.822661191717324,
+        "component_MAE_MPa": 2.567599705755557,
+        "max_abs_component_MPa": 49.58643341064453
+      }
+    },
+    "compression": {
+      "inherited_singlecell_five_ensemble": {
+        "component_RMSE_MPa": 1.6669960222253448,
+        "component_MAE_MPa": 0.9067964557189269,
+        "max_abs_component_MPa": 17.407098909467457
+      },
+      "W13_five_student_ensemble": {
+        "component_RMSE_MPa": 3.50039718831422,
+        "component_MAE_MPa": 1.6794035562415481,
+        "max_abs_component_MPa": 40.740653173923455
+      },
+      "persistence_zero": {
+        "component_RMSE_MPa": 4.826230110885278,
+        "component_MAE_MPa": 2.575649278175991,
+        "max_abs_component_MPa": 49.52377700805664
+      }
+    },
+    "shear": {
+      "inherited_singlecell_five_ensemble": {
+        "component_RMSE_MPa": 1.396456646522835,
+        "component_MAE_MPa": 0.7296142176825914,
+        "max_abs_component_MPa": 21.369810390472413
+      },
+      "W13_five_student_ensemble": {
+        "component_RMSE_MPa": 3.295490862654855,
+        "component_MAE_MPa": 1.5250452701317225,
+        "max_abs_component_MPa": 37.04456305714638
+      },
+      "persistence_zero": {
+        "component_RMSE_MPa": 3.5333121193816326,
+        "component_MAE_MPa": 2.0510788669053475,
+        "max_abs_component_MPa": 36.07316589355469
+      }
+    },
+    "nonprop": {
+      "inherited_singlecell_five_ensemble": {
+        "component_RMSE_MPa": 69.1040155164679,
+        "component_MAE_MPa": 38.52000709946112,
+        "max_abs_component_MPa": 254.69230556488037
+      },
+      "W13_five_student_ensemble": {
+        "component_RMSE_MPa": 6.936959979802138,
+        "component_MAE_MPa": 4.567972250317015,
+        "max_abs_component_MPa": 72.49886846286464
+      },
+      "persistence_zero": {
+        "component_RMSE_MPa": 100.11126849090235,
+        "component_MAE_MPa": 64.60014357853608,
+        "max_abs_component_MPa": 259.9465026855469
+      }
+    }
+  },
+  "G13_passed": false,
+  "G13_fail_reasons": [
+    "tension validation RMSE is much worse than W8 uniaxial specialized student (~1.04 MPa)",
+    "nonproportional RMSE remains large and dominates overall metric",
+    "tail component errors exceed 30 MPa on validation"
+  ],
+  "interpretation": "W13 is a negative/mixed five-seed validation screen for the frozen hard-target no-augmentation recipe. All high-dimensional nonprop stress jumps dominate raw component RMSE. Do not open a new final cohort or claim multipath engineering utility under G13; return to W14 protocol/revision with path-balanced loss/target treatment and richer teacher targets."
+}

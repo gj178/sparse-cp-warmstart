@@ -1,0 +1,265 @@
+{
+  "schema_version": "polycrystal_w5_uniaxial_specs_v1",
+  "protocol_id": "PC-W5-M04-UNIAXIAL-MACRO-STRESS-V1",
+  "condition": {
+    "description": "Axial macro strain Hxx is prescribed. Lateral normal reference DOFs Y2=Hyy, Z3=Hzz and upper symmetric shear coordinates Y1=Hxy, Z1=Hxz, Z2=Hyz are unconstrained and carry no external load, so equilibrium drives all lateral normal and shear stress conjugates to zero. Lower shear/rotation coordinates X2=Hyx, X3=Hzx, Y3=Hzy remain zero, fixing macro spin while allowing symmetric shear relaxation. This targets a full periodic uniaxial macro-stress state.",
+    "prescribed_macro_dofs": [
+      "X1",
+      "X2",
+      "X3",
+      "Y3"
+    ],
+    "free_macro_dofs": [
+      "Y1",
+      "Y2",
+      "Z1",
+      "Z2",
+      "Z3"
+    ],
+    "fixed_zero_macro_dofs": [
+      "X2",
+      "X3",
+      "Y3"
+    ],
+    "expected_lateral_response": "Hyy and Hzz are solved by Abaqus from zero generalized lateral force; they are output, not prescribed."
+  },
+  "amplitudes": {
+    "W5_RAMP": {
+      "name": "W5_RAMP",
+      "definition": {
+        "name": "W5_RAMP",
+        "kind": "tabular",
+        "points": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.1,
+            0.1
+          ],
+          [
+            0.2,
+            0.2
+          ],
+          [
+            0.3,
+            0.3
+          ],
+          [
+            0.4,
+            0.4
+          ],
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0.6,
+            0.6
+          ],
+          [
+            0.7,
+            0.7
+          ],
+          [
+            0.8,
+            0.8
+          ],
+          [
+            0.9,
+            0.9
+          ],
+          [
+            1.0,
+            1.0
+          ]
+        ]
+      },
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.1
+        ],
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.3,
+          0.3
+        ],
+        [
+          0.4,
+          0.4
+        ],
+        [
+          0.5,
+          0.5
+        ],
+        [
+          0.6,
+          0.6
+        ],
+        [
+          0.7,
+          0.7
+        ],
+        [
+          0.8,
+          0.8
+        ],
+        [
+          0.9,
+          0.9
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ]
+    }
+  },
+  "paths": [
+    {
+      "id": "W5_UNIAXIAL_TENSION",
+      "family": "uniaxial_macro_stress_tension",
+      "step_name": "W5_UNIAXIAL_TENSION",
+      "time_period": 1.0,
+      "resolution": 12,
+      "description": "Periodic uniaxial-macro-stress-intended tension: Hxx=+0.02*t prescribed; Hyy,Hzz are free zero-force macro DOFs.",
+      "common_step": {
+        "max_increments": 10000,
+        "initial_increment": 0.01,
+        "minimum_increment": 1e-08,
+        "maximum_increment": 0.05
+      },
+      "macro_prescriptions": [
+        {
+          "axis": "X",
+          "dof": 1,
+          "value": 0.02,
+          "amplitude": "W5_RAMP"
+        }
+      ],
+      "free_macro_dofs": [
+        "Y1",
+        "Y2",
+        "Z1",
+        "Z2",
+        "Z3"
+      ],
+      "history_sets": [
+        {
+          "set": "W45_MACRO_X",
+          "components": "U1, RF1"
+        },
+        {
+          "set": "W45_MACRO_Y",
+          "components": "U2, RF2"
+        },
+        {
+          "set": "W45_MACRO_Z",
+          "components": "U3, RF3"
+        }
+      ]
+    },
+    {
+      "id": "W5_UNIAXIAL_COMPRESSION",
+      "family": "uniaxial_macro_stress_compression",
+      "step_name": "W5_UNIAXIAL_COMPRESSION",
+      "time_period": 1.0,
+      "resolution": 12,
+      "description": "Periodic uniaxial-macro-stress-intended compression: Hxx=-0.02*t prescribed; Hyy,Hzz are free zero-force macro DOFs.",
+      "common_step": {
+        "max_increments": 10000,
+        "initial_increment": 0.01,
+        "minimum_increment": 1e-08,
+        "maximum_increment": 0.05
+      },
+      "macro_prescriptions": [
+        {
+          "axis": "X",
+          "dof": 1,
+          "value": -0.02,
+          "amplitude": "W5_RAMP"
+        }
+      ],
+      "free_macro_dofs": [
+        "Y1",
+        "Y2",
+        "Z1",
+        "Z2",
+        "Z3"
+      ],
+      "history_sets": [
+        {
+          "set": "W45_MACRO_X",
+          "components": "U1, RF1"
+        },
+        {
+          "set": "W45_MACRO_Y",
+          "components": "U2, RF2"
+        },
+        {
+          "set": "W45_MACRO_Z",
+          "components": "U3, RF3"
+        }
+      ]
+    }
+  ],
+  "solver_inputs": [
+    {
+      "path_id": "W5_UNIAXIAL_TENSION",
+      "family": "uniaxial_macro_stress_tension",
+      "resolution": 12,
+      "regular_node_count": 2197,
+      "boundary_node_count": 866,
+      "orbit_count": 397,
+      "forest_edge_count": 469,
+      "equation_count": 1407,
+      "macro_node_ids": {
+        "X": 2198,
+        "Y": 2199,
+        "Z": 2200
+      },
+      "anchor_node_id": 1,
+      "macro_prescription_count": 1,
+      "used_amplitudes": [
+        "W5_RAMP"
+      ],
+      "base_text_sha256": "6817c817fd3bf0e12d3f61f79e2e7e262e699c80ca4637e932b6210949192b1b",
+      "deck_path": "experiments/polycrystal_w5/uniaxial/W5_UNIAXIAL_TENSION_RVE030_C12.inp",
+      "deck_sha256": "bb27386b84b2f714c5db7c10efa980b771726b479cc49118392fcdc39772ccab",
+      "deck_bytes": 346781
+    },
+    {
+      "path_id": "W5_UNIAXIAL_COMPRESSION",
+      "family": "uniaxial_macro_stress_compression",
+      "resolution": 12,
+      "regular_node_count": 2197,
+      "boundary_node_count": 866,
+      "orbit_count": 397,
+      "forest_edge_count": 469,
+      "equation_count": 1407,
+      "macro_node_ids": {
+        "X": 2198,
+        "Y": 2199,
+        "Z": 2200
+      },
+      "anchor_node_id": 1,
+      "macro_prescription_count": 1,
+      "used_amplitudes": [
+        "W5_RAMP"
+      ],
+      "base_text_sha256": "6817c817fd3bf0e12d3f61f79e2e7e262e699c80ca4637e932b6210949192b1b",
+      "deck_path": "experiments/polycrystal_w5/uniaxial/W5_UNIAXIAL_COMPRESSION_RVE030_C12.inp",
+      "deck_sha256": "10afb54e26216c0107c72d6940f632b2ab8c7e6592feaf192550b8be52541202",
+      "deck_bytes": 346798
+    }
+  ]
+}

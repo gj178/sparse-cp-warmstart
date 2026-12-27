@@ -1,0 +1,45 @@
+{
+  "schema_version": "polycrystal_w12_path_capture_v1",
+  "rve_id": "PC-RVE-TRAIN-A-002",
+  "role": "train",
+  "path_key": "nonprop",
+  "path_id": "W45_PBC_NONPROP_CYCLE",
+  "family": "nonproportional_cyclic",
+  "status": "accepted_live_capture_converted_to_hdf5",
+  "hdf5": "data_polycrystal_w12/multipath/PC-RVE-TRAIN-A-002__nonprop-accepted-v1.h5",
+  "hdf5_bytes": 122170169,
+  "hdf5_sha256": "a345c437f6c6c242a7fb29e9d2a51a521a0dcd65937cfd87e7138f66bf038a72",
+  "shape": {
+    "accepted_increments": 45,
+    "elements": 1728,
+    "ip_per_element": 8,
+    "rows": 622080
+  },
+  "checks": {
+    "all_finite": true,
+    "previous_stress_vs_next_truth_max_abs_MPa": 0.0,
+    "element_ip_order_verified": true
+  },
+  "source": {
+    "input_sha256": "1b39972abb3250c78c94aad973b96563269d287214abcc527a9a5337298f5fe4",
+    "raw_capture_sha256": "cfa9a65ac6b9e61b75b167c5824c95ae9fe4a4ecbf02047717757661c2f85381",
+    "raw_bytes": 1033996775,
+    "raw_deleted": true
+  },
+  "target_global_increment_mean_MPa": [
+    -2.2348813927341533,
+    2.718626341198255,
+    -0.7019561149069297,
+    -0.14283110593889697,
+    -0.018929815320596982,
+    0.21193471688004906
+  ],
+  "target_global_increment_rms_MPa": [
+    150.92097454155055,
+    136.72298333209332,
+    137.02765456560908,
+    4.880229583796576,
+    4.56443291505681,
+    5.086145938085122
+  ]
+}

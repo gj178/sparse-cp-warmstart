@@ -1,0 +1,43 @@
+{
+  "schema_version": "polycrystal_w15_real_newton_run_v1",
+  "label": "cal_nonprop_distill5_hybrid_alpha025",
+  "path_key": "nonprop",
+  "mode": "hybrid",
+  "expert": "distill5",
+  "success": true,
+  "elapsed_wall_including_compile_s": 161.69207525253296,
+  "abaqus_solver_summary": {
+    "completed_increments": 45,
+    "cutbacks": 1,
+    "global_newton_iterations_including_contact": 83,
+    "equation_solves": 83,
+    "user_cpu_s": 69.0,
+    "total_cpu_s": 78.0,
+    "wallclock_reported_s": 86.0
+  },
+  "prediction_and_local_newton": {
+    "rows": 622080,
+    "used_calls": 622080,
+    "used_fraction": 1.0,
+    "local_newton_work_sum": 9845430,
+    "local_newton_work_mean": 15.826630015432098,
+    "local_newton_work_max": 49,
+    "finite_prediction": true
+  },
+  "solution_check": {
+    "max_abs_final_stress_vs_original_capture_MPa": 1.9073486328125e-06,
+    "rmse_final_MPa": 1.0150217107884571e-08,
+    "within_1e_4_MPa": true
+  },
+  "logs": {
+    "gzip_sha256": "521d1e22c1f463757091d4eece388ad83aceb3412387f00ebfd71dffa69f0d63",
+    "raw_sha256": "82023bb2d1530b304ac7a36dfc7b1f6c8a2f03d2009aa5b6fe3dc6ab1aa5d90d",
+    "raw_deleted": true
+  },
+  "settings": {
+    "alpha": 0.25,
+    "std_cutoff_MPa": null,
+    "gated": false
+  },
+  "scope": "calibration-only diagnostic; path label selects expert; no final or production speed claim"
+}

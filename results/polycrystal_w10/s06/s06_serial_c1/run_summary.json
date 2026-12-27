@@ -1,0 +1,35 @@
+{
+  "schema_version": "polycrystal_w10_s06_run_v1",
+  "label": "s06_serial_c1",
+  "cpus_requested": 1,
+  "success": true,
+  "elapsed_wall_including_compile_s": 111.66333889961243,
+  "abaqus_solver_summary": {
+    "completed_increments": 25,
+    "cutbacks": 1,
+    "global_newton_iterations_including_contact": 42,
+    "equation_solves": 42,
+    "user_cpu_s": 26.0,
+    "total_cpu_s": 27.0,
+    "wallclock_reported_s": 31.0
+  },
+  "fixed_counter_lines": [
+    {
+      "accepted_states": 345600,
+      "accepted_local_newton_work": 3846334,
+      "cache_hits": 552960,
+      "cache_misses": 345600,
+      "predictor_calls": 898560
+    }
+  ],
+  "solution_check": {
+    "max_abs_final_stress_vs_original_capture_MPa": 3.814697265625e-06,
+    "rmse_MPa": 1.3804836311299665e-08,
+    "within_1e_5_MPa": true
+  },
+  "source_hashes": {
+    "online_predict.f": "236ffe7f57a7cee8901bdd66dfb1523bd0c2f4256646bfb3fb5fbc468e3393e1",
+    "cpsolver.f": "0e5fd2afcc53d908615c42edb462bd7e4a69299b89f5b053370ca5d84814c558",
+    "onlineU.f": "21abd1c9167b9b0af46a33e2693e08703bf4bfa1fc7bcd0a6ea0c8ffe4b38612"
+  }
+}

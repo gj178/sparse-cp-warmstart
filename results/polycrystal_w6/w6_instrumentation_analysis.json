@@ -1,0 +1,724 @@
+{
+  "schema_version": "polycrystal_w6_instrumentation_analysis_v2",
+  "status": "passed_instrumented_v2_run_with_accepted_event_markers_and_per_call_timing",
+  "log": {
+    "columns": [
+      "call_id",
+      "kstep",
+      "kinc",
+      "element",
+      "integration_point",
+      "local_iterations_sum",
+      "iteration_segments",
+      "wall_us",
+      "gate_checked",
+      "gate_active",
+      "prediction_used",
+      "pnewdt"
+    ],
+    "rows": 857088,
+    "raw_bytes": 43616744,
+    "raw_sha256": "77790f5d40b847d665d941942be2af9b5e1756514834a599be821760cff50f7b",
+    "gzip_path": "results/polycrystal_w6/w6_iter_log_v2.csv.gz",
+    "gzip_bytes": 4483820,
+    "gzip_sha256": "79582ce048596909e106c719fe7292c7a37d7eab3a5741217f1779e8682ab823",
+    "sweeps": 62,
+    "sweep_size": 13824,
+    "calls_per_key": 62
+  },
+  "accepted_event_tokens": {
+    "event_file": "results/polycrystal_w6/w6_accept_events.csv",
+    "accepted_events": 25,
+    "kinc_range": [
+      1,
+      25
+    ],
+    "semantics": "UEXTERNALDB LOP=2 writes ACCEPT_INCREMENT. For each kinc, the last complete ordered UMAT sweep before its accept marker is tagged accepted_final_sweep; earlier complete sweeps are nonfinal_or_rejected_trial_sweep. This is a deterministic postprocessing convention, not an Abaqus native per-call accept bit.",
+    "sweeps_by_tag": {
+      "accepted_final_sweep": 25,
+      "nonfinal_or_rejected_trial_sweep": 37
+    }
+  },
+  "work_by_tag": [
+    {
+      "sweep_tag": "accepted_final_sweep",
+      "calls": 345600,
+      "local_iterations": 1717023,
+      "wall_us": 6280000,
+      "positive_calls": 345600
+    },
+    {
+      "sweep_tag": "nonfinal_or_rejected_trial_sweep",
+      "calls": 511488,
+      "local_iterations": 2666283,
+      "wall_us": 9543000,
+      "positive_calls": 497664
+    }
+  ],
+  "total": {
+    "local_iterations": 4383306,
+    "accepted_final_sweep_calls": 345600,
+    "accepted_final_sweep_iterations": 1717023,
+    "nonfinal_or_rejected_trial_calls": 511488,
+    "nonfinal_or_rejected_trial_iterations": 2666283,
+    "positive_iteration_calls": 843264,
+    "zero_iteration_calls": 13824
+  },
+  "timing": {
+    "clock": "Fortran system_clock per call; Windows observed tick resolution about 1000 microseconds",
+    "sum_wall_us": 15823000,
+    "nonzero_calls": 15814,
+    "zero_resolution_calls": 841274,
+    "nonzero_min_max_us": [
+      1000,
+      2000
+    ]
+  },
+  "gates": {
+    "gate_checked_calls": 0,
+    "gate_active_calls": 0,
+    "prediction_used_calls": 0,
+    "status": "columns and w6_iter_gate hook exist; this offline constitutive run has no neural predictor attached, so all remain zero. No real neural activation claim."
+  },
+  "instrumented_run": {
+    "job": "w6ux",
+    "completed_increments": 25,
+    "cutbacks": 1,
+    "errors": 0,
+    "cpu_s": 44.0,
+    "wall_s": 48.0,
+    "offline_reference_cpu_s": 24.0,
+    "offline_reference_wall_s": 27.0
+  },
+  "physical_equivalence_offline_vs_v2": {
+    "mean_stress_components_exact_equal": true,
+    "mean_mises_exact_equal": true,
+    "max_sdv_exact_equal": true,
+    "macro_U_history_exact_equal": true,
+    "macro_RF_history_exact_equal": true,
+    "mean_stress_history_exact_equal": true
+  },
+  "sweep_table": [
+    {
+      "sweep_id": 1,
+      "kinc": 1,
+      "local_iterations": 0,
+      "wall_us": 75000,
+      "start_call": 1,
+      "end_call": 13824,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "nonfinal_or_rejected_trial_sweep"
+    },
+    {
+      "sweep_id": 2,
+      "kinc": 1,
+      "local_iterations": 27648,
+      "wall_us": 160000,
+      "start_call": 13825,
+      "end_call": 27648,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "nonfinal_or_rejected_trial_sweep"
+    },
+    {
+      "sweep_id": 3,
+      "kinc": 1,
+      "local_iterations": 27648,
+      "wall_us": 165000,
+      "start_call": 27649,
+      "end_call": 41472,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "accepted_final_sweep"
+    },
+    {
+      "sweep_id": 4,
+      "kinc": 2,
+      "local_iterations": 27648,
+      "wall_us": 168000,
+      "start_call": 41473,
+      "end_call": 55296,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "nonfinal_or_rejected_trial_sweep"
+    },
+    {
+      "sweep_id": 5,
+      "kinc": 2,
+      "local_iterations": 27648,
+      "wall_us": 162000,
+      "start_call": 55297,
+      "end_call": 69120,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "accepted_final_sweep"
+    },
+    {
+      "sweep_id": 6,
+      "kinc": 3,
+      "local_iterations": 37211,
+      "wall_us": 206000,
+      "start_call": 69121,
+      "end_call": 82944,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "nonfinal_or_rejected_trial_sweep"
+    },
+    {
+      "sweep_id": 7,
+      "kinc": 3,
+      "local_iterations": 37211,
+      "wall_us": 166000,
+      "start_call": 82945,
+      "end_call": 96768,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "accepted_final_sweep"
+    },
+    {
+      "sweep_id": 8,
+      "kinc": 4,
+      "local_iterations": 46354,
+      "wall_us": 187000,
+      "start_call": 96769,
+      "end_call": 110592,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "nonfinal_or_rejected_trial_sweep"
+    },
+    {
+      "sweep_id": 9,
+      "kinc": 4,
+      "local_iterations": 46352,
+      "wall_us": 203000,
+      "start_call": 110593,
+      "end_call": 124416,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "accepted_final_sweep"
+    },
+    {
+      "sweep_id": 10,
+      "kinc": 5,
+      "local_iterations": 96457,
+      "wall_us": 295000,
+      "start_call": 124417,
+      "end_call": 138240,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "nonfinal_or_rejected_trial_sweep"
+    },
+    {
+      "sweep_id": 11,
+      "kinc": 5,
+      "local_iterations": 99975,
+      "wall_us": 290000,
+      "start_call": 138241,
+      "end_call": 152064,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "nonfinal_or_rejected_trial_sweep"
+    },
+    {
+      "sweep_id": 12,
+      "kinc": 5,
+      "local_iterations": 100013,
+      "wall_us": 312000,
+      "start_call": 152065,
+      "end_call": 165888,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "accepted_final_sweep"
+    },
+    {
+      "sweep_id": 13,
+      "kinc": 6,
+      "local_iterations": 112742,
+      "wall_us": 329000,
+      "start_call": 165889,
+      "end_call": 179712,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "nonfinal_or_rejected_trial_sweep"
+    },
+    {
+      "sweep_id": 14,
+      "kinc": 6,
+      "local_iterations": 117214,
+      "wall_us": 364000,
+      "start_call": 179713,
+      "end_call": 193536,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "nonfinal_or_rejected_trial_sweep"
+    },
+    {
+      "sweep_id": 15,
+      "kinc": 6,
+      "local_iterations": 117151,
+      "wall_us": 346000,
+      "start_call": 193537,
+      "end_call": 207360,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "nonfinal_or_rejected_trial_sweep"
+    },
+    {
+      "sweep_id": 16,
+      "kinc": 6,
+      "local_iterations": 117152,
+      "wall_us": 331000,
+      "start_call": 207361,
+      "end_call": 221184,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "accepted_final_sweep"
+    },
+    {
+      "sweep_id": 17,
+      "kinc": 7,
+      "local_iterations": 90966,
+      "wall_us": 284000,
+      "start_call": 221185,
+      "end_call": 235008,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "nonfinal_or_rejected_trial_sweep"
+    },
+    {
+      "sweep_id": 18,
+      "kinc": 7,
+      "local_iterations": 91942,
+      "wall_us": 296000,
+      "start_call": 235009,
+      "end_call": 248832,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "nonfinal_or_rejected_trial_sweep"
+    },
+    {
+      "sweep_id": 19,
+      "kinc": 7,
+      "local_iterations": 91914,
+      "wall_us": 306000,
+      "start_call": 248833,
+      "end_call": 262656,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "nonfinal_or_rejected_trial_sweep"
+    },
+    {
+      "sweep_id": 20,
+      "kinc": 7,
+      "local_iterations": 91915,
+      "wall_us": 300000,
+      "start_call": 262657,
+      "end_call": 276480,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "accepted_final_sweep"
+    },
+    {
+      "sweep_id": 21,
+      "kinc": 8,
+      "local_iterations": 81451,
+      "wall_us": 300000,
+      "start_call": 276481,
+      "end_call": 290304,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "nonfinal_or_rejected_trial_sweep"
+    },
+    {
+      "sweep_id": 22,
+      "kinc": 8,
+      "local_iterations": 82902,
+      "wall_us": 272000,
+      "start_call": 290305,
+      "end_call": 304128,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "nonfinal_or_rejected_trial_sweep"
+    },
+    {
+      "sweep_id": 23,
+      "kinc": 8,
+      "local_iterations": 82920,
+      "wall_us": 282000,
+      "start_call": 304129,
+      "end_call": 317952,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "accepted_final_sweep"
+    },
+    {
+      "sweep_id": 24,
+      "kinc": 9,
+      "local_iterations": 76256,
+      "wall_us": 270000,
+      "start_call": 317953,
+      "end_call": 331776,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "nonfinal_or_rejected_trial_sweep"
+    },
+    {
+      "sweep_id": 25,
+      "kinc": 9,
+      "local_iterations": 77273,
+      "wall_us": 282000,
+      "start_call": 331777,
+      "end_call": 345600,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "nonfinal_or_rejected_trial_sweep"
+    },
+    {
+      "sweep_id": 26,
+      "kinc": 9,
+      "local_iterations": 77297,
+      "wall_us": 269000,
+      "start_call": 345601,
+      "end_call": 359424,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "accepted_final_sweep"
+    },
+    {
+      "sweep_id": 27,
+      "kinc": 10,
+      "local_iterations": 72861,
+      "wall_us": 269000,
+      "start_call": 359425,
+      "end_call": 373248,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "nonfinal_or_rejected_trial_sweep"
+    },
+    {
+      "sweep_id": 28,
+      "kinc": 10,
+      "local_iterations": 73543,
+      "wall_us": 253000,
+      "start_call": 373249,
+      "end_call": 387072,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "nonfinal_or_rejected_trial_sweep"
+    },
+    {
+      "sweep_id": 29,
+      "kinc": 10,
+      "local_iterations": 73553,
+      "wall_us": 265000,
+      "start_call": 387073,
+      "end_call": 400896,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "accepted_final_sweep"
+    },
+    {
+      "sweep_id": 30,
+      "kinc": 11,
+      "local_iterations": 70767,
+      "wall_us": 265000,
+      "start_call": 400897,
+      "end_call": 414720,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "nonfinal_or_rejected_trial_sweep"
+    },
+    {
+      "sweep_id": 31,
+      "kinc": 11,
+      "local_iterations": 71031,
+      "wall_us": 268000,
+      "start_call": 414721,
+      "end_call": 428544,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "nonfinal_or_rejected_trial_sweep"
+    },
+    {
+      "sweep_id": 32,
+      "kinc": 11,
+      "local_iterations": 71032,
+      "wall_us": 252000,
+      "start_call": 428545,
+      "end_call": 442368,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "accepted_final_sweep"
+    },
+    {
+      "sweep_id": 33,
+      "kinc": 12,
+      "local_iterations": 69713,
+      "wall_us": 263000,
+      "start_call": 442369,
+      "end_call": 456192,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "nonfinal_or_rejected_trial_sweep"
+    },
+    {
+      "sweep_id": 34,
+      "kinc": 12,
+      "local_iterations": 69781,
+      "wall_us": 262000,
+      "start_call": 456193,
+      "end_call": 470016,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "nonfinal_or_rejected_trial_sweep"
+    },
+    {
+      "sweep_id": 35,
+      "kinc": 12,
+      "local_iterations": 69781,
+      "wall_us": 250000,
+      "start_call": 470017,
+      "end_call": 483840,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "accepted_final_sweep"
+    },
+    {
+      "sweep_id": 36,
+      "kinc": 13,
+      "local_iterations": 69234,
+      "wall_us": 247000,
+      "start_call": 483841,
+      "end_call": 497664,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "nonfinal_or_rejected_trial_sweep"
+    },
+    {
+      "sweep_id": 37,
+      "kinc": 13,
+      "local_iterations": 69228,
+      "wall_us": 240000,
+      "start_call": 497665,
+      "end_call": 511488,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "nonfinal_or_rejected_trial_sweep"
+    },
+    {
+      "sweep_id": 38,
+      "kinc": 13,
+      "local_iterations": 69229,
+      "wall_us": 245000,
+      "start_call": 511489,
+      "end_call": 525312,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "accepted_final_sweep"
+    },
+    {
+      "sweep_id": 39,
+      "kinc": 14,
+      "local_iterations": 69055,
+      "wall_us": 266000,
+      "start_call": 525313,
+      "end_call": 539136,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "nonfinal_or_rejected_trial_sweep"
+    },
+    {
+      "sweep_id": 40,
+      "kinc": 14,
+      "local_iterations": 69053,
+      "wall_us": 274000,
+      "start_call": 539137,
+      "end_call": 552960,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "accepted_final_sweep"
+    },
+    {
+      "sweep_id": 41,
+      "kinc": 15,
+      "local_iterations": 68998,
+      "wall_us": 255000,
+      "start_call": 552961,
+      "end_call": 566784,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "nonfinal_or_rejected_trial_sweep"
+    },
+    {
+      "sweep_id": 42,
+      "kinc": 15,
+      "local_iterations": 68991,
+      "wall_us": 277000,
+      "start_call": 566785,
+      "end_call": 580608,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "accepted_final_sweep"
+    },
+    {
+      "sweep_id": 43,
+      "kinc": 16,
+      "local_iterations": 68960,
+      "wall_us": 246000,
+      "start_call": 580609,
+      "end_call": 594432,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "nonfinal_or_rejected_trial_sweep"
+    },
+    {
+      "sweep_id": 44,
+      "kinc": 16,
+      "local_iterations": 68955,
+      "wall_us": 262000,
+      "start_call": 594433,
+      "end_call": 608256,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "accepted_final_sweep"
+    },
+    {
+      "sweep_id": 45,
+      "kinc": 17,
+      "local_iterations": 68938,
+      "wall_us": 254000,
+      "start_call": 608257,
+      "end_call": 622080,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "nonfinal_or_rejected_trial_sweep"
+    },
+    {
+      "sweep_id": 46,
+      "kinc": 17,
+      "local_iterations": 68934,
+      "wall_us": 264000,
+      "start_call": 622081,
+      "end_call": 635904,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "accepted_final_sweep"
+    },
+    {
+      "sweep_id": 47,
+      "kinc": 18,
+      "local_iterations": 68910,
+      "wall_us": 258000,
+      "start_call": 635905,
+      "end_call": 649728,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "nonfinal_or_rejected_trial_sweep"
+    },
+    {
+      "sweep_id": 48,
+      "kinc": 18,
+      "local_iterations": 68915,
+      "wall_us": 247000,
+      "start_call": 649729,
+      "end_call": 663552,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "accepted_final_sweep"
+    },
+    {
+      "sweep_id": 49,
+      "kinc": 19,
+      "local_iterations": 68864,
+      "wall_us": 277000,
+      "start_call": 663553,
+      "end_call": 677376,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "nonfinal_or_rejected_trial_sweep"
+    },
+    {
+      "sweep_id": 50,
+      "kinc": 19,
+      "local_iterations": 68875,
+      "wall_us": 242000,
+      "start_call": 677377,
+      "end_call": 691200,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "accepted_final_sweep"
+    },
+    {
+      "sweep_id": 51,
+      "kinc": 20,
+      "local_iterations": 68816,
+      "wall_us": 243000,
+      "start_call": 691201,
+      "end_call": 705024,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "nonfinal_or_rejected_trial_sweep"
+    },
+    {
+      "sweep_id": 52,
+      "kinc": 20,
+      "local_iterations": 68833,
+      "wall_us": 264000,
+      "start_call": 705025,
+      "end_call": 718848,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "accepted_final_sweep"
+    },
+    {
+      "sweep_id": 53,
+      "kinc": 21,
+      "local_iterations": 68757,
+      "wall_us": 265000,
+      "start_call": 718849,
+      "end_call": 732672,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "nonfinal_or_rejected_trial_sweep"
+    },
+    {
+      "sweep_id": 54,
+      "kinc": 21,
+      "local_iterations": 68782,
+      "wall_us": 247000,
+      "start_call": 732673,
+      "end_call": 746496,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "accepted_final_sweep"
+    },
+    {
+      "sweep_id": 55,
+      "kinc": 22,
+      "local_iterations": 68689,
+      "wall_us": 265000,
+      "start_call": 746497,
+      "end_call": 760320,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "nonfinal_or_rejected_trial_sweep"
+    },
+    {
+      "sweep_id": 56,
+      "kinc": 22,
+      "local_iterations": 68716,
+      "wall_us": 257000,
+      "start_call": 760321,
+      "end_call": 774144,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "accepted_final_sweep"
+    },
+    {
+      "sweep_id": 57,
+      "kinc": 23,
+      "local_iterations": 68591,
+      "wall_us": 241000,
+      "start_call": 774145,
+      "end_call": 787968,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "nonfinal_or_rejected_trial_sweep"
+    },
+    {
+      "sweep_id": 58,
+      "kinc": 23,
+      "local_iterations": 68644,
+      "wall_us": 245000,
+      "start_call": 787969,
+      "end_call": 801792,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "accepted_final_sweep"
+    },
+    {
+      "sweep_id": 59,
+      "kinc": 24,
+      "local_iterations": 68485,
+      "wall_us": 241000,
+      "start_call": 801793,
+      "end_call": 815616,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "nonfinal_or_rejected_trial_sweep"
+    },
+    {
+      "sweep_id": 60,
+      "kinc": 24,
+      "local_iterations": 68542,
+      "wall_us": 239000,
+      "start_call": 815617,
+      "end_call": 829440,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "accepted_final_sweep"
+    },
+    {
+      "sweep_id": 61,
+      "kinc": 25,
+      "local_iterations": 67958,
+      "wall_us": 235000,
+      "start_call": 829441,
+      "end_call": 843264,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "nonfinal_or_rejected_trial_sweep"
+    },
+    {
+      "sweep_id": 62,
+      "kinc": 25,
+      "local_iterations": 68032,
+      "wall_us": 260000,
+      "start_call": 843265,
+      "end_call": 857088,
+      "accepted_event_seen_for_kinc": true,
+      "sweep_tag": "accepted_final_sweep"
+    }
+  ],
+  "per_increment_status_table": "results/polycrystal_w6/w6_iter_by_increment_status.csv"
+}

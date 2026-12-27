@@ -1,0 +1,116 @@
+{
+  "schema_version": "polycrystal_w10_d08_compact_students_v1",
+  "status": "five_fixed_configuration_student_seeds_complete_validation_only",
+  "architecture": "distilled compact GRU hidden32, 6342 parameters, same teacher ensemble and train-only normalizer",
+  "selection": "all five seeds retained; validation mean/SD reported, no final002 used for selection",
+  "rows": [
+    {
+      "seed": 20261224,
+      "parameters": 6342,
+      "best_epoch": 108,
+      "epochs_run": 110,
+      "elapsed_s": 188.91524267196655,
+      "model": "models/polycrystal_w9/compact_gru32_seed20261224/student.pt",
+      "model_sha256": "a71ec396d70ee7fe454d64043b3d66d9f7239767f821a0c1218d7de03eee48d9",
+      "validation_component_RMSE_MPa": 1.0177925825119019,
+      "validation_component_MAE_MPa": 0.4885924756526947,
+      "validation_mises_of_error_RMSE_MPa": 2.0962822437286377,
+      "validation_max_abs_MPa": 16.884044647216797,
+      "train_rve_ids": [
+        "PC-RVE-TRAIN-A-001",
+        "PC-RVE-TRAIN-A-002"
+      ],
+      "validation_rve_ids": [
+        "PC-RVE-TRAIN-A-003"
+      ]
+    },
+    {
+      "seed": 20261225,
+      "parameters": 6342,
+      "best_epoch": 110,
+      "epochs_run": 110,
+      "elapsed_s": 185.88469552993774,
+      "model": "models/polycrystal_w9/compact_gru32_seed20261225/student.pt",
+      "model_sha256": "221b05b7defd4c9acd972b91d4d8732d0a8540143887d62318c59122565bc164",
+      "validation_component_RMSE_MPa": 1.0522702932357788,
+      "validation_component_MAE_MPa": 0.5348241925239563,
+      "validation_mises_of_error_RMSE_MPa": 2.1159110069274902,
+      "validation_max_abs_MPa": 17.424821853637695,
+      "train_rve_ids": [
+        "PC-RVE-TRAIN-A-001",
+        "PC-RVE-TRAIN-A-002"
+      ],
+      "validation_rve_ids": [
+        "PC-RVE-TRAIN-A-003"
+      ]
+    },
+    {
+      "seed": 20261226,
+      "parameters": 6342,
+      "best_epoch": 110,
+      "epochs_run": 110,
+      "elapsed_s": 193.13571763038635,
+      "model": "models/polycrystal_w9/compact_gru32_seed20261226/student.pt",
+      "model_sha256": "0c42afdb1eb1c20ceb4174cf95b1b5fecfd4f52eecbb0c79fdd32c18c1e28cdc",
+      "validation_component_RMSE_MPa": 1.0465221405029297,
+      "validation_component_MAE_MPa": 0.5332838892936707,
+      "validation_mises_of_error_RMSE_MPa": 2.1251769065856934,
+      "validation_max_abs_MPa": 17.77910614013672,
+      "train_rve_ids": [
+        "PC-RVE-TRAIN-A-001",
+        "PC-RVE-TRAIN-A-002"
+      ],
+      "validation_rve_ids": [
+        "PC-RVE-TRAIN-A-003"
+      ]
+    },
+    {
+      "seed": 20261227,
+      "parameters": 6342,
+      "best_epoch": 110,
+      "epochs_run": 110,
+      "elapsed_s": 178.64746975898743,
+      "model": "models/polycrystal_w9/compact_gru32_seed20261227/student.pt",
+      "model_sha256": "1151c2746348e836b5e8a3ee0c0e080fc1b2656490077185e7518cb5f6db5408",
+      "validation_component_RMSE_MPa": 1.0435360670089722,
+      "validation_component_MAE_MPa": 0.5269996523857117,
+      "validation_mises_of_error_RMSE_MPa": 2.1486170291900635,
+      "validation_max_abs_MPa": 18.345096588134766,
+      "train_rve_ids": [
+        "PC-RVE-TRAIN-A-001",
+        "PC-RVE-TRAIN-A-002"
+      ],
+      "validation_rve_ids": [
+        "PC-RVE-TRAIN-A-003"
+      ]
+    },
+    {
+      "seed": 20261228,
+      "parameters": 6342,
+      "best_epoch": 110,
+      "epochs_run": 110,
+      "elapsed_s": 175.81768202781677,
+      "model": "models/polycrystal_w9/compact_gru32_seed20261228/student.pt",
+      "model_sha256": "c48376d20500e16fa6d7165a7b75965d9792b58590f4afe583b1e1d45b662e75",
+      "validation_component_RMSE_MPa": 1.0460319519042969,
+      "validation_component_MAE_MPa": 0.520894467830658,
+      "validation_mises_of_error_RMSE_MPa": 2.1407310962677,
+      "validation_max_abs_MPa": 17.824779510498047,
+      "train_rve_ids": [
+        "PC-RVE-TRAIN-A-001",
+        "PC-RVE-TRAIN-A-002"
+      ],
+      "validation_rve_ids": [
+        "PC-RVE-TRAIN-A-003"
+      ]
+    }
+  ],
+  "validation_component_RMSE_MPa": {
+    "mean": 1.041230607032776,
+    "sample_sd_ddof1": 0.013486882976106332,
+    "min": 1.0177925825119019,
+    "max": 1.0522702932357788,
+    "range": 0.03447771072387695
+  },
+  "interpretation": "Model random seed is a nuisance source, not an independent RVE replicate. W9 selected seed20261224 was the best of five validation values; using only that seed would overstate typical student accuracy. All five must be carried into W12-W13 multipath retraining/reporting."
+}

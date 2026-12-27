@@ -1,0 +1,38 @@
+{
+  "schema_version": "polycrystal_w15_real_newton_run_v1",
+  "label": "cal_compression_inherited_single_hybrid",
+  "path_key": "compression",
+  "mode": "hybrid",
+  "expert": "inherited_single",
+  "success": true,
+  "elapsed_wall_including_compile_s": 119.34045577049255,
+  "abaqus_solver_summary": {
+    "completed_increments": 25,
+    "cutbacks": 1,
+    "global_newton_iterations_including_contact": 42,
+    "equation_solves": 42,
+    "user_cpu_s": 32.0,
+    "total_cpu_s": 38.0,
+    "wallclock_reported_s": 42.0
+  },
+  "prediction_and_local_newton": {
+    "rows": 345600,
+    "used_calls": 345600,
+    "used_fraction": 1.0,
+    "local_newton_work_sum": 4545166,
+    "local_newton_work_mean": 13.15152199074074,
+    "local_newton_work_max": 56,
+    "finite_prediction": true
+  },
+  "solution_check": {
+    "max_abs_final_stress_vs_original_capture_MPa": 3.814697272730427e-06,
+    "rmse_final_MPa": 2.150063295095154e-08,
+    "within_1e_4_MPa": true
+  },
+  "logs": {
+    "gzip_sha256": "f881a707c5e1ffa262a64cd8cbae90106121fefb91e31470cb6e167929fab530",
+    "raw_sha256": "f5674f7cf4be89e0d8a069c10862abcd800594495a1e58dcbaa537ed1fe789a3",
+    "raw_deleted": true
+  },
+  "scope": "calibration-only diagnostic; path label selects expert; no final or production speed claim"
+}

@@ -1,0 +1,78 @@
+{
+  "schema_version": "polycrystal_w16_alternating_timing_v1",
+  "status": "historical_w9_h32_not_w16_path_expert",
+  "rve": "PC-RVE-CALIBRATION-A-001",
+  "pairs": [
+    {
+      "pair": 1,
+      "order": [
+        "on",
+        "off"
+      ],
+      "optimized": {
+        "total_cpu_s": 26.0,
+        "wall_s": 30.0,
+        "counters": {
+          "accepted_states": 345600,
+          "accepted_local_newton_work": 3846334,
+          "cache_hits": 552960,
+          "cache_misses": 345600,
+          "predictor_calls": 898560
+        }
+      },
+      "off": {
+        "total_cpu_s": 25.0,
+        "wall_s": 29.0
+      }
+    },
+    {
+      "pair": 2,
+      "order": [
+        "on",
+        "off"
+      ],
+      "optimized": {
+        "total_cpu_s": 26.0,
+        "wall_s": 30.0,
+        "counters": {
+          "accepted_states": 345600,
+          "accepted_local_newton_work": 3846334,
+          "cache_hits": 552960,
+          "cache_misses": 345600,
+          "predictor_calls": 898560
+        }
+      },
+      "off": {
+        "total_cpu_s": 26.0,
+        "wall_s": 29.0
+      }
+    },
+    {
+      "pair": 3,
+      "order": [
+        "on",
+        "off"
+      ],
+      "optimized": {
+        "total_cpu_s": 25.0,
+        "wall_s": 30.0,
+        "counters": {
+          "accepted_states": 345600,
+          "accepted_local_newton_work": 3846334,
+          "cache_hits": 552960,
+          "cache_misses": 345600,
+          "predictor_calls": 898560
+        }
+      },
+      "off": {
+        "total_cpu_s": 25.0,
+        "wall_s": 29.0
+      }
+    }
+  ],
+  "actual_candidate": "W9 distilled GRU32 seed20261224 cached asset loaded by W10 run_optimized",
+  "not_w16_path_expert": true,
+  "superseded_for_w16_claims_by": "results/polycrystal_w19/tension_matched_timing_report.json",
+  "scope": "historical serial cpus=1 W9/W10 H32+once cache+fixed counters versus precompiled predictor-off; not the W16 path expert; no production-grid or parallel claim",
+  "note": "Each optimized job is compiled before analysis; compile time excluded by Abaqus analysis.msg summary and included only in separate process wall field."
+}

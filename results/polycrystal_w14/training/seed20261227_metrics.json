@@ -1,0 +1,53 @@
+{
+  "schema_version": "polycrystal_w14_distill_student_v1",
+  "seed": 20261227,
+  "parameters": 6342,
+  "model": "models/polycrystal_w14/distill_gru32_seed20261227/student.pt",
+  "model_sha256": "83633cbe7d236b27d048b7d9bffe42e53352321e0ce93d90012e24eb3c7e0cc2",
+  "best_epoch": 80,
+  "epochs_run": 80,
+  "elapsed_s": 62.49801278114319,
+  "teacher_generation_s": 0.5570008754730225,
+  "validation_equal_path_score": 0.46556951026699445,
+  "validation_paths": {
+    "tension": {
+      "component_RMSE_MPa": 2.779754638671875,
+      "component_MAE_MPa": 1.6085290908813477,
+      "max_abs_component_MPa": 25.078996658325195
+    },
+    "compression": {
+      "component_RMSE_MPa": 2.818737745285034,
+      "component_MAE_MPa": 1.6465857028961182,
+      "max_abs_component_MPa": 25.170867919921875
+    },
+    "shear": {
+      "component_RMSE_MPa": 2.222038984298706,
+      "component_MAE_MPa": 1.2312263250350952,
+      "max_abs_component_MPa": 23.139665603637695
+    },
+    "nonprop": {
+      "component_RMSE_MPa": 7.2282514572143555,
+      "component_MAE_MPa": 4.919897556304932,
+      "max_abs_component_MPa": 60.8653564453125
+    }
+  },
+  "validation_overall": {
+    "component_RMSE_MPa": 4.887387752532959,
+    "component_MAE_MPa": 2.779616117477417,
+    "max_abs_component_MPa": 60.8653564453125,
+    "all_finite": true
+  },
+  "persistence_paths": {
+    "tension": 4.824418067932129,
+    "compression": 4.8279337882995605,
+    "shear": 3.526749610900879,
+    "nonprop": 100.11248779296875
+  },
+  "path_energy": {
+    "tension": 0.20509517192840576,
+    "compression": 0.2051287442445755,
+    "shear": 0.12367788702249527,
+    "nonprop": 2.447880268096924
+  },
+  "recipe": "new train-only multipath normalization; inherited single-cell five-teacher soft targets only for tension/compression/shear; accepted hard targets for nonprop; inverse trajectory target-energy loss weights; no augmentation; validation equal-path relative RMSE early stop"
+}

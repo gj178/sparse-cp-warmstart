@@ -1,0 +1,122 @@
+{
+  "schema_version": "polycrystal_w1_manifest_v1",
+  "artifacts": [
+    {
+      "path": "configs/polycrystal_w1_rve30.json",
+      "bytes": 2523,
+      "sha256": "977615cdbbc4f6afba1a601ea345671e247698ed811b533fd14fc0e99e7fe072"
+    },
+    {
+      "path": "configs/polycrystal_w1_scope.json",
+      "bytes": 4719,
+      "sha256": "e5f3079c0d27e7eca6865edfbb56b346c1d15822a29cf4b7ec391086ff075f7e"
+    },
+    {
+      "path": "experiments/polycrystal_w1/rve30/PC-W1-RVE30-001_B_weak_cube30_C3D8_10x10x10.inp",
+      "bytes": 134544,
+      "sha256": "18b85ab88713eff182f4a8895f3e7217a85d77c44574ccd1bd4d3fb1e7b2a788"
+    },
+    {
+      "path": "experiments/polycrystal_w1/rve30/PC-W1-RVE30-001_C3D8_10x10x10.inp",
+      "bytes": 134541,
+      "sha256": "5142bd48d8b149f4b8069586090480a351ffbdd2db0b2ad99532eb9b92d641f5"
+    },
+    {
+      "path": "results/polycrystal_w1/abaqus_datacheck_summary.json",
+      "bytes": 3164,
+      "sha256": "8ba431e137981f01cabc13dd08358ebc5eb6882a5abeca72a45cced2e7b1cf82"
+    },
+    {
+      "path": "results/polycrystal_w1/fig_w1_orientation_candidates.pdf",
+      "bytes": 38139,
+      "sha256": "26bb6b8d9f85945744201b68c4becceaa71acba9993d61802b4c61b0fb391015"
+    },
+    {
+      "path": "results/polycrystal_w1/fig_w1_orientation_candidates.png",
+      "bytes": 460957,
+      "sha256": "04b7281e41f66b0cda768ae01b21f6f9a0d1c45f9b8386ad2714cb86ef5344e8"
+    },
+    {
+      "path": "results/polycrystal_w1/fig_w1_rve30_morphology.pdf",
+      "bytes": 22969,
+      "sha256": "f1cb1b92bada534cf247a86670a24d3123a9520ef00bb5ce12996fe558052db2"
+    },
+    {
+      "path": "results/polycrystal_w1/fig_w1_rve30_morphology.png",
+      "bytes": 148706,
+      "sha256": "56a65a261fabf7c63441f5a5a56d16eea7c72f152532b3eb94bbe2dddf295eed"
+    },
+    {
+      "path": "results/polycrystal_w1/online_state_audit.json",
+      "bytes": 56242,
+      "sha256": "386f793442382eb188946467c2c18d56b40790b07aee1051c7d9a6eae5c76ed3"
+    },
+    {
+      "path": "results/polycrystal_w1/online_state_risk_register.csv",
+      "bytes": 4954,
+      "sha256": "e2bbbe494957ad47b5dcc81b03ebaca1ff68bfa4f517e41b3c886e489da86c59"
+    },
+    {
+      "path": "results/polycrystal_w1/orientations_A_uniform30.csv",
+      "bytes": 1891,
+      "sha256": "96965c99e67be21f0d4c0a628eb3681e0d80373b36612a53a189a8d673fb3a3b"
+    },
+    {
+      "path": "results/polycrystal_w1/orientations_B_weak_cube30.csv",
+      "bytes": 1891,
+      "sha256": "3b9ecbb52fa3ac81ddf6637f24f99f5a9635e3283e84dfb68583dae5dc2a7fb2"
+    },
+    {
+      "path": "results/polycrystal_w1/rve30_geometry_summary.json",
+      "bytes": 4738,
+      "sha256": "20a39d9bd1aceed0475fc8903476f3a54e92762662489a0e1cf2100df52be61e"
+    },
+    {
+      "path": "results/polycrystal_w1/rve30_grain_sites_and_volumes.csv",
+      "bytes": 2478,
+      "sha256": "99ea559e49399eac3d4a071b58123bf22c21220e3551264a1f53f586cc1b1109"
+    },
+    {
+      "path": "src_polycrystal/__init__.py",
+      "bytes": 325,
+      "sha256": "796c33dac7a1d80b9446e9c4a0b1cd1635915dd312ae490d01fd2b79d8dfcfdc"
+    },
+    {
+      "path": "src_polycrystal/abaqus_export.py",
+      "bytes": 11160,
+      "sha256": "cbe0c1fc9f7a0ebcda0462d42679067cb26baec8b82aaaf13ac7a1091fd05ef4"
+    },
+    {
+      "path": "src_polycrystal/audit_online_state.py",
+      "bytes": 17847,
+      "sha256": "c733bf85fc4892d5477f985b8f8152237d2a94a3a61d84724475d5ea2d822e68"
+    },
+    {
+      "path": "src_polycrystal/build_w1.py",
+      "bytes": 14277,
+      "sha256": "15a78d280bd7facda6ae66cb86ba22c6cbeb9b32f6c7b686d9af2053e8febe30"
+    },
+    {
+      "path": "src_polycrystal/figures.py",
+      "bytes": 7786,
+      "sha256": "01dee28079f34f5a71992dbc62dd41c2a83438a678892e20c792b4a46abfb867"
+    },
+    {
+      "path": "src_polycrystal/orientations.py",
+      "bytes": 8464,
+      "sha256": "dd86a19e8609757161ca4d8126f43fcb7ccb4afd812ec3ba33a4d8c63e49fe50"
+    },
+    {
+      "path": "src_polycrystal/rve.py",
+      "bytes": 6308,
+      "sha256": "d3a078b1c6124d0e427f9117a8c38d2964c2c32fc2b861735cf0a56f064de709"
+    }
+  ],
+  "runtime": {
+    "python": "3.12.10",
+    "numpy": "2.1.3",
+    "matplotlib": "3.9.2",
+    "platform": "Windows-11-10.0.26200-SP0"
+  },
+  "environment_note": "PCG64 streams are seeded explicitly; measured source values are serialized to CSV so the RVE and orientations are reconstructible from evidence even without rerunning the sampler."
+}

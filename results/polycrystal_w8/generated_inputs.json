@@ -1,0 +1,181 @@
+{
+  "schema_version": "polycrystal_w8_generated_inputs_v1",
+  "d03_split_sha256": "d1665bfca98d1df2d132d33b73dcce45a268b15a4782f5e3676c8ee36e594598",
+  "records": [
+    {
+      "rve_id": "PC-RVE-TRAIN-A-001",
+      "d03_role": "train",
+      "geometry_deck": "experiments/polycrystal_w8/geometry/PC-RVE-TRAIN-A-001_C3D8.inp",
+      "geometry_sha256": "1a865bb9de3fa1240e22ba6848b8537d34e213aa2d7ce61f7aeac280bf04f468",
+      "loaded_input": "experiments/polycrystal_w8/loaded_inputs/PC-RVE-TRAIN-A-001__W5_UNIAXIAL_TENSION.inp",
+      "loaded_input_sha256": "69fb6afa112631ba565d332917ca52de09a617a38b53f7a3c57df598ee94b6dc",
+      "elements": 1728,
+      "ip_per_element": 8,
+      "morphology_seed": 1182266408,
+      "orientation_seed": 1771845613,
+      "raw_extra_components": 2,
+      "relocation_events": 2,
+      "moved_voxels": 2,
+      "equations": 1407,
+      "path_id": "W5_UNIAXIAL_TENSION",
+      "family": "uniaxial_macro_stress_tension",
+      "resolution": 12,
+      "regular_node_count": 2197,
+      "boundary_node_count": 866,
+      "orbit_count": 397,
+      "forest_edge_count": 469,
+      "equation_count": 1407,
+      "macro_node_ids": {
+        "X": 2198,
+        "Y": 2199,
+        "Z": 2200
+      },
+      "anchor_node_id": 1,
+      "macro_prescription_count": 1,
+      "used_amplitudes": [
+        "W5_RAMP"
+      ],
+      "base_text_sha256": "1a865bb9de3fa1240e22ba6848b8537d34e213aa2d7ce61f7aeac280bf04f468"
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-002",
+      "d03_role": "train",
+      "geometry_deck": "experiments/polycrystal_w8/geometry/PC-RVE-TRAIN-A-002_C3D8.inp",
+      "geometry_sha256": "f25a6fc29482ca351e3b836f08781d905d9721b2ab0eab35116ab70498122f93",
+      "loaded_input": "experiments/polycrystal_w8/loaded_inputs/PC-RVE-TRAIN-A-002__W5_UNIAXIAL_TENSION.inp",
+      "loaded_input_sha256": "58cadcab042f4e90fca9c45c8a795cbb0894893ef749498782c37d82fdac6ee2",
+      "elements": 1728,
+      "ip_per_element": 8,
+      "morphology_seed": 1356344757,
+      "orientation_seed": 486278970,
+      "raw_extra_components": 1,
+      "relocation_events": 1,
+      "moved_voxels": 1,
+      "equations": 1407,
+      "path_id": "W5_UNIAXIAL_TENSION",
+      "family": "uniaxial_macro_stress_tension",
+      "resolution": 12,
+      "regular_node_count": 2197,
+      "boundary_node_count": 866,
+      "orbit_count": 397,
+      "forest_edge_count": 469,
+      "equation_count": 1407,
+      "macro_node_ids": {
+        "X": 2198,
+        "Y": 2199,
+        "Z": 2200
+      },
+      "anchor_node_id": 1,
+      "macro_prescription_count": 1,
+      "used_amplitudes": [
+        "W5_RAMP"
+      ],
+      "base_text_sha256": "f25a6fc29482ca351e3b836f08781d905d9721b2ab0eab35116ab70498122f93"
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-003",
+      "d03_role": "validation",
+      "geometry_deck": "experiments/polycrystal_w8/geometry/PC-RVE-TRAIN-A-003_C3D8.inp",
+      "geometry_sha256": "5730d04c26760fc9438f7e40d8017857df56ae2499069826701ef641140c0291",
+      "loaded_input": "experiments/polycrystal_w8/loaded_inputs/PC-RVE-TRAIN-A-003__W5_UNIAXIAL_TENSION.inp",
+      "loaded_input_sha256": "2195eaad263b079edba949fb0c7768e7ba4a903df5ae9e593025bb00eeb2a3c2",
+      "elements": 1728,
+      "ip_per_element": 8,
+      "morphology_seed": 1683586101,
+      "orientation_seed": 408978688,
+      "raw_extra_components": 1,
+      "relocation_events": 1,
+      "moved_voxels": 1,
+      "equations": 1407,
+      "path_id": "W5_UNIAXIAL_TENSION",
+      "family": "uniaxial_macro_stress_tension",
+      "resolution": 12,
+      "regular_node_count": 2197,
+      "boundary_node_count": 866,
+      "orbit_count": 397,
+      "forest_edge_count": 469,
+      "equation_count": 1407,
+      "macro_node_ids": {
+        "X": 2198,
+        "Y": 2199,
+        "Z": 2200
+      },
+      "anchor_node_id": 1,
+      "macro_prescription_count": 1,
+      "used_amplitudes": [
+        "W5_RAMP"
+      ],
+      "base_text_sha256": "5730d04c26760fc9438f7e40d8017857df56ae2499069826701ef641140c0291"
+    },
+    {
+      "rve_id": "PC-RVE-CALIBRATION-A-001",
+      "d03_role": "calibration",
+      "geometry_deck": "experiments/polycrystal_w8/geometry/PC-RVE-CALIBRATION-A-001_C3D8.inp",
+      "geometry_sha256": "694c21d1734fc56736e346bada345fbe2ae6ec5382ef82d32c1337ef17034489",
+      "loaded_input": "experiments/polycrystal_w8/loaded_inputs/PC-RVE-CALIBRATION-A-001__W5_UNIAXIAL_TENSION.inp",
+      "loaded_input_sha256": "c512b18894678196fd62803c8713d2b233886260d95261df7094fd7184ab4097",
+      "elements": 1728,
+      "ip_per_element": 8,
+      "morphology_seed": 549002546,
+      "orientation_seed": 329062616,
+      "raw_extra_components": 2,
+      "relocation_events": 2,
+      "moved_voxels": 2,
+      "equations": 1407,
+      "path_id": "W5_UNIAXIAL_TENSION",
+      "family": "uniaxial_macro_stress_tension",
+      "resolution": 12,
+      "regular_node_count": 2197,
+      "boundary_node_count": 866,
+      "orbit_count": 397,
+      "forest_edge_count": 469,
+      "equation_count": 1407,
+      "macro_node_ids": {
+        "X": 2198,
+        "Y": 2199,
+        "Z": 2200
+      },
+      "anchor_node_id": 1,
+      "macro_prescription_count": 1,
+      "used_amplitudes": [
+        "W5_RAMP"
+      ],
+      "base_text_sha256": "694c21d1734fc56736e346bada345fbe2ae6ec5382ef82d32c1337ef17034489"
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-A-001",
+      "d03_role": "final",
+      "geometry_deck": "experiments/polycrystal_w8/geometry/PC-RVE-FINAL-A-001_C3D8.inp",
+      "geometry_sha256": "e36c25731e2dabfc91fd4034e5c8efdb266f235d4e95fb4362a80f305c4ace15",
+      "loaded_input": "experiments/polycrystal_w8/loaded_inputs/PC-RVE-FINAL-A-001__W5_UNIAXIAL_TENSION.inp",
+      "loaded_input_sha256": "207970b624d53bcce96e08a13cb399f3d720194f7cac5a1dbda7d2595601b83c",
+      "elements": 1728,
+      "ip_per_element": 8,
+      "morphology_seed": 18317430,
+      "orientation_seed": 1891271372,
+      "raw_extra_components": 1,
+      "relocation_events": 1,
+      "moved_voxels": 2,
+      "equations": 1407,
+      "path_id": "W5_UNIAXIAL_TENSION",
+      "family": "uniaxial_macro_stress_tension",
+      "resolution": 12,
+      "regular_node_count": 2197,
+      "boundary_node_count": 866,
+      "orbit_count": 397,
+      "forest_edge_count": 469,
+      "equation_count": 1407,
+      "macro_node_ids": {
+        "X": 2198,
+        "Y": 2199,
+        "Z": 2200
+      },
+      "anchor_node_id": 1,
+      "macro_prescription_count": 1,
+      "used_amplitudes": [
+        "W5_RAMP"
+      ],
+      "base_text_sha256": "e36c25731e2dabfc91fd4034e5c8efdb266f235d4e95fb4362a80f305c4ace15"
+    }
+  ]
+}

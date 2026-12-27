@@ -1,0 +1,21 @@
+{
+  "schema_version": "polycrystal_w16_path_expert_v1",
+  "path_key": "tension",
+  "seed": 20261224,
+  "parameters": 6342,
+  "model": "models/polycrystal_w16/tension/compact_gru32_seed20261224/student.pt",
+  "model_sha256": "f7d3dc95314c25700ea72cc25acb7921ffbaa883d832efef607568a193ff4475",
+  "best_epoch": 90,
+  "epochs_run": 90,
+  "elapsed_s": 34.53710961341858,
+  "validation": {
+    "component_RMSE_MPa": 1.4238052368164062,
+    "component_MAE_MPa": 0.8310745358467102,
+    "max_abs_component_MPa": 18.61138153076172,
+    "all_finite": true
+  },
+  "train_sequences": 6912,
+  "validation_sequences": 3456,
+  "normalizer": "data_polycrystal_w16/normalizer_tension.json",
+  "recipe": "hard accepted target MSE + 0.15 Mises mismatch + 0.10 inherited teacher soft MSE; cubic augmentation; per-path train-only normalizer"
+}

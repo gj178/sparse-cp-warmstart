@@ -1,0 +1,52 @@
+{
+  "schema_version": "polycrystal_environment_lock_v1",
+  "captured_date": "2026-12-27",
+  "python": "3.12.10",
+  "python_executable": "D:\\lunwen\\.venv\\Scripts\\python.exe",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "machine": "AMD64",
+  "packages": {
+    "numpy": "2.1.3",
+    "scipy": "1.14.1",
+    "pandas": "2.2.3",
+    "matplotlib": "3.9.2",
+    "h5py": "3.12.1",
+    "torch": "2.5.1+cu121"
+  },
+  "matplotlib": "3.9.2",
+  "numpy_runtime": "2.1.3",
+  "requirements_frozen": {
+    "path": "requirements_frozen.txt",
+    "sha256": "0ffc7174f6479349cf4bd3c4b7a06c5161a0893b4eddfd62f380cf845e139e3c"
+  },
+  "git_head_at_capture": "2aef84315faf26fbceca64dbf01433bc34dde225",
+  "git_status_was_dirty": true,
+  "git_status_lines": [
+    " M .gitignore",
+    " M manuscript/JCS_manuscript_editable.docx",
+    " M manuscript/integrated_warmstart_paper_en.md",
+    "?? configs/polycrystal_w1_rve30.json",
+    "?? configs/polycrystal_w1_scope.json",
+    "?? configs/polycrystal_w2_m03_candidates.json",
+    "?? configs/polycrystal_w3_m04_displacement_paths.json",
+    "?? docs/polycrystal_extension_plan_zh.md",
+    "?? docs/polycrystal_task_tracker.csv",
+    "?? docs/polycrystal_w1/",
+    "?? docs/polycrystal_w2/",
+    "?? docs/polycrystal_w3/",
+    "?? experiments/polycrystal_w1/",
+    "?? experiments/polycrystal_w2/",
+    "?? experiments/polycrystal_w3/",
+    "?? results/polycrystal_w1/",
+    "?? results/polycrystal_w2/",
+    "?? results/polycrystal_w3/",
+    "?? src_polycrystal/",
+    "?? tests/"
+  ],
+  "external_solver": {
+    "abaqus": "2024",
+    "fortran": "Intel Fortran Classic 2021.13.1",
+    "note": "Locally licensed solver is not redistributed; exact evidence is recorded with each validated run."
+  },
+  "note": "This is a point-in-time local reproduction lock. Existing dirty manuscript changes are recorded as workspace state and are not part of the polycrystal W3 deliverables."
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "polycrystal_w12_path_capture_v1",
+  "rve_id": "PC-RVE-CALIBRATION-A-001",
+  "role": "calibration",
+  "path_key": "nonprop",
+  "path_id": "W45_PBC_NONPROP_CYCLE",
+  "family": "nonproportional_cyclic",
+  "status": "accepted_live_capture_converted_to_hdf5",
+  "hdf5": "data_polycrystal_w12/multipath/PC-RVE-CALIBRATION-A-001__nonprop-accepted-v1.h5",
+  "hdf5_bytes": 122129123,
+  "hdf5_sha256": "3ccc79981cc396671f2c61fb08a2d979200f06deef2a398eaf8b1f68996e631b",
+  "shape": {
+    "accepted_increments": 45,
+    "elements": 1728,
+    "ip_per_element": 8,
+    "rows": 622080
+  },
+  "checks": {
+    "all_finite": true,
+    "previous_stress_vs_next_truth_max_abs_MPa": 0.0,
+    "element_ip_order_verified": true
+  },
+  "source": {
+    "input_sha256": "65868b4f5e6200f1023d89f415e3f47179e0854169f95f2ca957af62bec269b4",
+    "raw_capture_sha256": "5afa6028c285d6d8d1aa4c3ebefd78b925d0b57a5c65c2f7dd1e4f627882b14b",
+    "raw_bytes": 1033996775,
+    "raw_deleted": true
+  },
+  "target_global_increment_mean_MPa": [
+    -1.8919565121586004,
+    2.5618530074863672,
+    -0.8880201208264961,
+    0.2264703459896156,
+    0.035273475199871326,
+    0.11828141220209558
+  ],
+  "target_global_increment_rms_MPa": [
+    151.1356843815759,
+    137.70782856905348,
+    135.78489814114042,
+    4.925917203026373,
+    5.174387897690957,
+    5.1788077884899195
+  ]
+}

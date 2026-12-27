@@ -1,0 +1,52 @@
+{
+  "schema_version": "polycrystal_w19_matched_silent_run_v1",
+  "label": "w19_tension_on_p04",
+  "path_key": "tension",
+  "mode": "on",
+  "candidate": "validation-best W16 compact path expert",
+  "success": true,
+  "order_in_pair": null,
+  "elapsed_process_wall_including_compile_s": 102.95421075820923,
+  "abaqus_solver_summary": {
+    "completed_increments": 25,
+    "cutbacks": 1,
+    "global_newton_iterations_including_contact": 42,
+    "equation_solves": 42,
+    "user_cpu_s": 26.0,
+    "total_cpu_s": 26.0,
+    "wallclock_reported_s": 30.0
+  },
+  "counters": {
+    "accepted_states": 345600,
+    "accepted_local_newton_work": 4184317,
+    "cache_hits": 552960,
+    "cache_misses": 345600,
+    "predictor_calls": 898560
+  },
+  "candidate_identity_check": {
+    "expected_w16_local_work": 4184317,
+    "observed_local_work": 4184317,
+    "passed": true
+  },
+  "solution_check": {
+    "max_abs_final_stress_vs_original_capture_MPa": 3.814697265625e-06,
+    "rmse_final_MPa": 1.3502098883368878e-08,
+    "within_1e_5_MPa": true
+  },
+  "asset_manifest": {
+    "schema_version": "polycrystal_w16_asset_v1",
+    "kind": "path_compact_gru32",
+    "path_key": "tension",
+    "selected_seed": 20261224,
+    "selection": "lowest validation component RMSE among five seeds",
+    "model_sha256": "f7d3dc95314c25700ea72cc25acb7921ffbaa883d832efef607568a193ff4475",
+    "gru_model_0_bin_sha256": "d3b9ed239c7da6f82a44d7974522e33736a9737775d266077a23a2da99cdcbfb",
+    "residual_normalizer_bin_sha256": "d34dbfe5c3019fd8305f9a33a06f54f5eff9498cada10b4ed34cce3e28857103"
+  },
+  "asset_manifest_sha256": "9593eaf7dd0a8ffb52c78ce2e7f465c9159d27b94034dbb57f1741a80cdebc75",
+  "source_hashes": {
+    "online_predict.f": "236ffe7f57a7cee8901bdd66dfb1523bd0c2f4256646bfb3fb5fbc468e3393e1",
+    "cpsolver.f": "0e5fd2afcc53d908615c42edb462bd7e4a69299b89f5b053370ca5d84814c558",
+    "onlineU.f": "21abd1c9167b9b0af46a33e2693e08703bf4bfa1fc7bcd0a6ea0c8ffe4b38612"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": "polycrystal_w16_path_expert_v1",
+  "path_key": "shear",
+  "seed": 20261227,
+  "parameters": 6342,
+  "model": "models/polycrystal_w16/shear/compact_gru32_seed20261227/student.pt",
+  "model_sha256": "b1ba8fbc33b70cec57eaf1151c87c18304acc005a275ec08100f530f76450263",
+  "best_epoch": 89,
+  "epochs_run": 90,
+  "elapsed_s": 34.29896855354309,
+  "validation": {
+    "component_RMSE_MPa": 1.3238074779510498,
+    "component_MAE_MPa": 0.7887457609176636,
+    "max_abs_component_MPa": 18.255661010742188,
+    "all_finite": true
+  },
+  "train_sequences": 6912,
+  "validation_sequences": 3456,
+  "normalizer": "data_polycrystal_w16/normalizer_shear.json",
+  "recipe": "hard accepted target MSE + 0.15 Mises mismatch + 0.10 inherited teacher soft MSE; cubic augmentation; per-path train-only normalizer"
+}

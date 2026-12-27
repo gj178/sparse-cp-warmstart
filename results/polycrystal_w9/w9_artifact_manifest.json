@@ -1,0 +1,507 @@
+{
+  "schema_version": "polycrystal_w9_manifest_v1",
+  "scope": "inference-cost optimization after W8; compact distilled GRU32 + early per-increment cache + silent production; reserved FINAL-A-002 single confirmation",
+  "artifacts": [
+    {
+      "path": "data_polycrystal_w9/final/PC-RVE-FINAL-A-002-UNIAXIAL-accepted-v1.h5",
+      "bytes": 68033676,
+      "sha256": "b5369437e5ebdc33197cb3df0e06ed706aaf290a5fd59625d91addb68c33bdf9"
+    },
+    {
+      "path": "docs/polycrystal_task_tracker.csv",
+      "bytes": 18255,
+      "sha256": "a512e38a1c8875199236bff8c7e85a5fcce8e4a11593b77f4682680c911b764a"
+    },
+    {
+      "path": "docs/polycrystal_w9/w9_inference_optimization_zh.md",
+      "bytes": 7132,
+      "sha256": "e7fe070c3e3159401f23612e92edb513c0bf7bf6106d1a6be4039b187173d93c"
+    },
+    {
+      "path": "models/polycrystal_w9/compact_gru16_seed20261224/student.pt",
+      "bytes": 12052,
+      "sha256": "36f0bf506401df2b5c2b911c297beb13db4a749fdb0d1354815486c18ebb5d6e"
+    },
+    {
+      "path": "models/polycrystal_w9/compact_gru32_seed20261224/student.pt",
+      "bytes": 27796,
+      "sha256": "a71ec396d70ee7fe454d64043b3d66d9f7239767f821a0c1218d7de03eee48d9"
+    },
+    {
+      "path": "models/polycrystal_w9/compact_gru32_seed20261225/student.pt",
+      "bytes": 27796,
+      "sha256": "221b05b7defd4c9acd972b91d4d8732d0a8540143887d62318c59122565bc164"
+    },
+    {
+      "path": "models/polycrystal_w9/compact_gru32_seed20261226/student.pt",
+      "bytes": 27796,
+      "sha256": "0c42afdb1eb1c20ceb4174cf95b1b5fecfd4f52eecbb0c79fdd32c18c1e28cdc"
+    },
+    {
+      "path": "models/polycrystal_w9/compact_gru32_seed20261227/student.pt",
+      "bytes": 27796,
+      "sha256": "1151c2746348e836b5e8a3ee0c0e080fc1b2656490077185e7518cb5f6db5408"
+    },
+    {
+      "path": "models/polycrystal_w9/compact_gru32_seed20261228/student.pt",
+      "bytes": 27796,
+      "sha256": "c48376d20500e16fa6d7165a7b75965d9792b58590f4afe583b1e1d45b662e75"
+    },
+    {
+      "path": "results/polycrystal_w8/assets/poly_gru_ensemble5/asset_manifest.json",
+      "bytes": 2146,
+      "sha256": "76d4621fc4be3ce360497a36ebf4913e0afbd0d55f3d523b060fb91d84e00e4f"
+    },
+    {
+      "path": "results/polycrystal_w8/newton/real_newton_summary.json",
+      "bytes": 25929,
+      "sha256": "fa0844ec4433df4f923fc5936939c4dc9746d2c75119e3393e56c61b490ac753"
+    },
+    {
+      "path": "results/polycrystal_w9/assets/poly_compact_gru16_seed20261224/asset_manifest.json",
+      "bytes": 502,
+      "sha256": "4f58ae4998c2e07e796f64f2310d4d9f0bfca4c65466e6bc7af1a9e4e59e9981"
+    },
+    {
+      "path": "results/polycrystal_w9/assets/poly_compact_gru16_seed20261224/gru_model_0.bin",
+      "bytes": 19248,
+      "sha256": "e928c3d1749581b0a2817dc51fc23913f7c95fd2b2aff5adfdc10ae5a499efb7"
+    },
+    {
+      "path": "results/polycrystal_w9/assets/poly_compact_gru16_seed20261224/residual_normalizer.bin",
+      "bytes": 576,
+      "sha256": "d34dbfe5c3019fd8305f9a33a06f54f5eff9498cada10b4ed34cce3e28857103"
+    },
+    {
+      "path": "results/polycrystal_w9/assets/poly_compact_gru32_seed20261224/asset_manifest.json",
+      "bytes": 502,
+      "sha256": "8c4e29d16f89583bd711188e125929289190039b4020e81cc9cc3ce1935fa3dc"
+    },
+    {
+      "path": "results/polycrystal_w9/assets/poly_compact_gru32_seed20261224/gru_model_0.bin",
+      "bytes": 50736,
+      "sha256": "2726d4c5b9b27527d49414e7cddb88491901594bb207b88a46233135a3ec6404"
+    },
+    {
+      "path": "results/polycrystal_w9/assets/poly_compact_gru32_seed20261224/residual_normalizer.bin",
+      "bytes": 576,
+      "sha256": "d34dbfe5c3019fd8305f9a33a06f54f5eff9498cada10b4ed34cce3e28857103"
+    },
+    {
+      "path": "results/polycrystal_w9/assets/poly_gru_single_seed20261225/asset_manifest.json",
+      "bytes": 628,
+      "sha256": "1a30f84e64ad8f5e6b9e3f02ddf38fc993cc33e4a9c04591f84ddab3ce92baa8"
+    },
+    {
+      "path": "results/polycrystal_w9/assets/poly_gru_single_seed20261225/gru_model_0.bin",
+      "bytes": 150576,
+      "sha256": "8f7281229f62258c2d7ded580a42be748545f4e091b50f81a3dbb5e1fc279b90"
+    },
+    {
+      "path": "results/polycrystal_w9/assets/poly_gru_single_seed20261225/residual_normalizer.bin",
+      "bytes": 576,
+      "sha256": "d34dbfe5c3019fd8305f9a33a06f54f5eff9498cada10b4ed34cce3e28857103"
+    },
+    {
+      "path": "results/polycrystal_w9/capture/PC-RVE-FINAL-A-002/capture_summary.json",
+      "bytes": 1238,
+      "sha256": "e3d09c72f1782f368666f836e967f90021617996175f036b583cb50dab2ea6ee"
+    },
+    {
+      "path": "results/polycrystal_w9/capture/PC-RVE-FINAL-A-002/final_stress_ip.csv",
+      "bytes": 1657725,
+      "sha256": "5fb21d02a2746eabb4d0bc31d1111123c6540fc7fab25a19da7139061fca4657"
+    },
+    {
+      "path": "results/polycrystal_w9/capture/PC-RVE-FINAL-A-002/run_status.json",
+      "bytes": 334,
+      "sha256": "c174667f4385c065f1c0cb3ee3d227a2249abb84854cbb12d8e2bafc7bb9d77d"
+    },
+    {
+      "path": "results/polycrystal_w9/generated_confirmation_input.json",
+      "bytes": 1140,
+      "sha256": "2296408eae0cf42ce8deb17a1099e6d1ffca3baa26c8484104630574076efe1e"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/cal_ensemble_cached/analysis.msg",
+      "bytes": 59302,
+      "sha256": "ae7e54595463646faaf2210558c1f274d5254f0d3ec3795990f56abfd3688493"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/cal_ensemble_cached/analysis.sta",
+      "bytes": 2143,
+      "sha256": "40f28bd9964cec61cb8ec77d29c6bf9c25cf63960bbdac44f7c46c3ad86dab37"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/cal_ensemble_cached/final_stress_ip.csv.gz",
+      "bytes": 702682,
+      "sha256": "92963a93dc8dd7a24da4078b6133bbe721d20a8f415b8a618cbc4ed76235a88f"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/cal_ensemble_cached/job_summary.json",
+      "bytes": 1809,
+      "sha256": "d9dbadcc4a683bfcb3974e46e034e10bbf34fecc3d528f809fba389af946414b"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/cal_ensemble_cached/predict_log.csv.gz",
+      "bytes": 16243043,
+      "sha256": "d6e83a90e3226b1369b5e1ab84ccb9d6e1077414ca36a576caea22e4ae9d7f25"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/cal_single25_cached/analysis.msg",
+      "bytes": 59314,
+      "sha256": "c69a7acf2d4561cc87a8b9dbed101c091561a216b584e635e8010f3417453f71"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/cal_single25_cached/analysis.sta",
+      "bytes": 2143,
+      "sha256": "e20f9c3e819be5313a5f23d4a05cccaaa70d38f51e03df6113a7b3133e12374d"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/cal_single25_cached/final_stress_ip.csv.gz",
+      "bytes": 702675,
+      "sha256": "bc2d8ddbc744377791201a8c1001ce70f7fbbc4cfaa3bb39e60378542e905a98"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/cal_single25_cached/job_summary.json",
+      "bytes": 1807,
+      "sha256": "22fc626998fd3734bd80553d530df0de55a0724db8ca97bc8b8c06643fe2f7fc"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/cal_single25_cached/predict_log.csv.gz",
+      "bytes": 14551261,
+      "sha256": "5aca8c18759d88a169a178668b81ebc3dcd624bc99a1383f93ca33fd52740c61"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/cal_single25_once/analysis.msg",
+      "bytes": 59333,
+      "sha256": "e2c574b43dcbd5037d185ad491b1f2321f89338435b728241a805bd7deaac7ac"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/cal_single25_once/analysis.sta",
+      "bytes": 2143,
+      "sha256": "b26caa4df5b24edc8bb2a92b2e23596dc4e88045f93138084fec2cd799ea4848"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/cal_single25_once/final_stress_ip.csv.gz",
+      "bytes": 702675,
+      "sha256": "a395550534a40e4b0201f90f285135d4a319ac1ab1417ee5a93398a1bbf8a67e"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/cal_single25_once/job_summary.json",
+      "bytes": 1871,
+      "sha256": "9878ad7e742b7136d2de93c6c4c1829592e1fe05fa5e40c15e8e6add48a0e384"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/cal_single25_once/predict_log.csv.gz",
+      "bytes": 14555739,
+      "sha256": "2a29a94006445e4339fde978fd54df70af1917871edcaa4b24112f83cef36d1b"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/cal_single25_u/analysis.msg",
+      "bytes": 59311,
+      "sha256": "46b607ca23552a60b4de1099e55597e8b497c522691e574a604a8ba6615a2eda"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/cal_single25_u/analysis.sta",
+      "bytes": 2143,
+      "sha256": "5b6cf51f1c1ada184f755bd17d60826c4548d5492b1469f701cf23c361ccaee7"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/cal_single25_u/final_stress_ip.csv.gz",
+      "bytes": 702675,
+      "sha256": "8dbbb25ac1e09a5130932a8982545edeabdaf3a21ad311250103e719577390d8"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/cal_single25_u/job_summary.json",
+      "bytes": 1713,
+      "sha256": "c5c5a1fc8baf91cbdcd53aa10d56969c1c51c4416c14a89fee745b8ec7f279bf"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/cal_single25_u/predict_log.csv.gz",
+      "bytes": 14551261,
+      "sha256": "02dbf01500c375aeb8d7753a041b2497fcf05b072748b6c57d847604ed482596"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/cal_student16_once/analysis.msg",
+      "bytes": 59337,
+      "sha256": "25da918be94e3b4e1dff30564ba05747c0abf36607ce48cbbab06ef7191f14ac"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/cal_student16_once/analysis.sta",
+      "bytes": 2143,
+      "sha256": "6924ac5a6da6186c32b724fd6557377af3caf0e4695d9e93463bfe0d488d8b8a"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/cal_student16_once/final_stress_ip.csv.gz",
+      "bytes": 702672,
+      "sha256": "beff0d387b8069accc62f443edb1bb47a2850aa93f37d1909cadebf855052315"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/cal_student16_once/job_summary.json",
+      "bytes": 1879,
+      "sha256": "e791cb2feaeaa118103836c7c592461d1b3608052acacbc8d372d42fb3ac36b4"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/cal_student16_once/predict_log.csv.gz",
+      "bytes": 14563528,
+      "sha256": "a95c595163e0414c28e4883331a864d7dfb776002f9f82f95bdf2ee5c11a557b"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/cal_student32_early/analysis.msg",
+      "bytes": 59295,
+      "sha256": "47fa2e973ee31dc6b9a31188cb75070a57be2ed275344380c03cbb2e7abc3c82"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/cal_student32_early/analysis.sta",
+      "bytes": 2143,
+      "sha256": "3b9e5ed9a12ad2f681b3570438da27ee56c353a30ce5cdc8c9d6844516d4a838"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/cal_student32_early/final_stress_ip.csv.gz",
+      "bytes": 702684,
+      "sha256": "78dcdc269117e56601ea0ec68234e20c80d5acdaeb63a162266cd0551601ede0"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/cal_student32_early/job_summary.json",
+      "bytes": 1880,
+      "sha256": "5cde75eb4968e865e8fbf8f93dcebde1b10520105b3657fbdcda678625ea7859"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/cal_student32_early/predict_log.csv.gz",
+      "bytes": 14553407,
+      "sha256": "b03dbf342e3bf1dee59fddc8e414657707c685f022ac697420f3e1a116fc0d7d"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/cal_student32_once/analysis.msg",
+      "bytes": 59297,
+      "sha256": "2c74e773da3a120bb221489f79948b49b49e489c0961d7cdba7f4e8859deea97"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/cal_student32_once/analysis.sta",
+      "bytes": 2143,
+      "sha256": "39c38ddbc7158cf5cbd3a70620755ec1efc4fa152e9994bea50538f817e95069"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/cal_student32_once/final_stress_ip.csv.gz",
+      "bytes": 702684,
+      "sha256": "f3a7cd229cbf057fc17fb965db865f80f0af5cf5aaaa0aa6baf1874686be89d8"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/cal_student32_once/job_summary.json",
+      "bytes": 1879,
+      "sha256": "b91c1d64c2e0d90ae985c83b5aa204a2c8eec69683349d76c0ce63ffc8ad2ec4"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/cal_student32_once/predict_log.csv.gz",
+      "bytes": 14553407,
+      "sha256": "0cb200653be04ff02b9a90871c61a30a849de3c22b9c321a78f22641d0822061"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/cal_student32_silent/analysis.msg",
+      "bytes": 59299,
+      "sha256": "ef6c126cf4721d1b4eec1e1d780449178e651e0adb337fb2ddf4bfe3e0ab4c5f"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/cal_student32_silent/analysis.sta",
+      "bytes": 2143,
+      "sha256": "9c9e1ddf6cf8f8bfd92708b8b8e31e98d7a16a961f74508bcc6a8ad1fdb48e30"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/cal_student32_silent/final_stress_ip.csv.gz",
+      "bytes": 702684,
+      "sha256": "e865c06206a0bff399b7e67afd687b1390738f2f032df2d88085741cfb318529"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/cal_student32_silent/job_summary.json",
+      "bytes": 1495,
+      "sha256": "e0f8108bcb1ffa9997732c6ca8a0ea277487b8d6e2c1acf20cfc8afe01c2fbe6"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/cal_student32_skip2/analysis.msg",
+      "bytes": 59295,
+      "sha256": "88c539762a54fc996d25f9cb43c76010fedb460dbae3a494be75dd6d4527e01f"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/cal_student32_skip2/analysis.sta",
+      "bytes": 2143,
+      "sha256": "d4e2fdb0432a6addba894564938803154a4853ff632455eb8bfb7241d4bad618"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/cal_student32_skip2/final_stress_ip.csv.gz",
+      "bytes": 702679,
+      "sha256": "d3051f7f8768038f9fe8c3e2855c790ca1ed49a13c9ede08d47b88d20c519daf"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/cal_student32_skip2/job_summary.json",
+      "bytes": 1879,
+      "sha256": "9a022da2664edbed0a3a2f93ef0fcf4a1deb32daf9dfac460cde01240a844f9e"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/cal_student32_skip2/predict_log.csv.gz",
+      "bytes": 13443111,
+      "sha256": "096dff53332dfc2889ec1eb6eeb4c83417c262c79b9dc0ea328f9ab8beb2656e"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/confirm_student32_silent/analysis.msg",
+      "bytes": 58268,
+      "sha256": "98480074cd46552744d45a2eaaceba1101f4f3a62dc23e5c04943dba5db5b08c"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/confirm_student32_silent/analysis.sta",
+      "bytes": 2143,
+      "sha256": "c0b47256f1ad4630a7f3eacb190d725743d7c53743570ce5e83c4cc5933f012f"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/confirm_student32_silent/final_stress_ip.csv.gz",
+      "bytes": 703507,
+      "sha256": "699982aef54fbf175e2a26ffbfc1e9fefe06b035942b5a13f74ee9837e4059a1"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/confirm_student32_silent/job_summary.json",
+      "bytes": 1474,
+      "sha256": "98ec593b061df492c2574c7fb664573b2e3418b2e372cfd5aa3dafc69a3093a6"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/final002_off/analysis.msg",
+      "bytes": 58279,
+      "sha256": "e98ca1dc817c7790645a9fe546781717e10b76abe47e4913110d73c5b1a3318a"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/final002_off/analysis.sta",
+      "bytes": 2143,
+      "sha256": "bd1b5663a01e1218a7a57783f02c4a53f9aadb3e36e2fffa106deab706291f8f"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/final002_off/final_stress_ip.csv.gz",
+      "bytes": 703510,
+      "sha256": "23631f4fbdfadbd23341d0303471c13bd1750ddcf5e5413b4d7f493d80ffa89c"
+    },
+    {
+      "path": "results/polycrystal_w9/newton/final002_off/job_summary.json",
+      "bytes": 1023,
+      "sha256": "d56dba74bae58b0e04234810a7646f3caa70be6e721783868ec585aafd0294dc"
+    },
+    {
+      "path": "results/polycrystal_w9/optimization_summary.json",
+      "bytes": 11692,
+      "sha256": "b69b5facc6e7d5f99d3dcb161dd95e0753f3d5fd4579dc31863f1cfdb7f7c2e2"
+    },
+    {
+      "path": "results/polycrystal_w9/students/compact_gru16_offline_evaluation.json",
+      "bytes": 672,
+      "sha256": "62a8b1e07b64178723e1ff8f3c7a9dbec518da919e5f09b1f66428c61b70782c"
+    },
+    {
+      "path": "results/polycrystal_w9/students/compact_gru16_seed20261224_history.csv",
+      "bytes": 9353,
+      "sha256": "970d3ceea5519a574c5627cc9d9d74291495e5fe77be94d2ad9e849da9e15f8e"
+    },
+    {
+      "path": "results/polycrystal_w9/students/compact_gru16_seed20261224_metrics.json",
+      "bytes": 913,
+      "sha256": "420e66ea62bcb44663f95a28af84ea6b3b5cce0fb917a758ecea383615cbda37"
+    },
+    {
+      "path": "results/polycrystal_w9/students/compact_gru32_offline_evaluation.json",
+      "bytes": 673,
+      "sha256": "2f1498f915d37a12c032d2feed7fc26cdff3301c1c363d205117d3e5e04ff867"
+    },
+    {
+      "path": "results/polycrystal_w9/students/compact_gru32_seed20261224_history.csv",
+      "bytes": 9465,
+      "sha256": "5fafb9c45a2cab05d5d8163adaf5309cdc3567552f00b2a96accd25d54b1ab8e"
+    },
+    {
+      "path": "results/polycrystal_w9/students/compact_gru32_seed20261224_metrics.json",
+      "bytes": 915,
+      "sha256": "c42f1fb56febc1976827f88652888c071f5c14c67314e88265cc238cb604581f"
+    },
+    {
+      "path": "results/polycrystal_w9/students/compact_gru32_seed20261225_history.csv",
+      "bytes": 9459,
+      "sha256": "2a6bcd044a50754bc53a8fd645da5faa448b692882c12474994bf9df514c3612"
+    },
+    {
+      "path": "results/polycrystal_w9/students/compact_gru32_seed20261225_metrics.json",
+      "bytes": 915,
+      "sha256": "b9180c5376bf906f0a6358e718ef70bfb73d96967053b826a9aee69103e5b56e"
+    },
+    {
+      "path": "results/polycrystal_w9/students/compact_gru32_seed20261226_history.csv",
+      "bytes": 9466,
+      "sha256": "7c8dcdcd54a81f472da6f95796219eef144bc9f3d3bbae35e108a92460990f38"
+    },
+    {
+      "path": "results/polycrystal_w9/students/compact_gru32_seed20261226_metrics.json",
+      "bytes": 914,
+      "sha256": "02e8c60527b6cfdb41a80a19f17ebfdebbcb6c5467002caf861e21668cc1a18e"
+    },
+    {
+      "path": "results/polycrystal_w9/students/compact_gru32_seed20261227_history.csv",
+      "bytes": 9445,
+      "sha256": "9fc40d20272b3f5f8acba77fbd71bba8dae44112affd9a031924cf00e43667de"
+    },
+    {
+      "path": "results/polycrystal_w9/students/compact_gru32_seed20261227_metrics.json",
+      "bytes": 915,
+      "sha256": "d6e16b4dfb8083ac160437a50bc52eb8cbed0f1f68d93f4e623860369b0092a3"
+    },
+    {
+      "path": "results/polycrystal_w9/students/compact_gru32_seed20261228_history.csv",
+      "bytes": 9449,
+      "sha256": "807d2c4ba2fc31c23c457a533984c5ebcd179a7166e746a6386692e370108d74"
+    },
+    {
+      "path": "results/polycrystal_w9/students/compact_gru32_seed20261228_metrics.json",
+      "bytes": 911,
+      "sha256": "5375b46ac468d440553684a21fde32ae56a22666df3ef658f9f66bdf402589c1"
+    },
+    {
+      "path": "results/polycrystal_w9/w9_optimization_protocol.json",
+      "bytes": 3114,
+      "sha256": "08edda9270112afe47fb9e61e5e7012d938de9a2d367d41d6ac4e5daae7a3c8a"
+    },
+    {
+      "path": "src_polycrystal/build_w9.py",
+      "bytes": 2963,
+      "sha256": "c3e0b3f95575650cb39ea8816f0886338bbeb5b6212f38d2ed878e89b70f56a3"
+    },
+    {
+      "path": "src_polycrystal/w9_analyze.py",
+      "bytes": 6412,
+      "sha256": "c313c66d8106aadeca9832cc2e77881923a836c788315f8d5c98a980a2b14a22"
+    },
+    {
+      "path": "src_polycrystal/w9_capture.py",
+      "bytes": 11092,
+      "sha256": "ddb4465e6a58da84033ceeb8bb85b615201475e9408a0732de4119e15ecdf061"
+    },
+    {
+      "path": "src_polycrystal/w9_inference.py",
+      "bytes": 21385,
+      "sha256": "e962ba4ca35211a551b518c4aef951caf02e6465e23373cb998bb71d1f793522"
+    },
+    {
+      "path": "src_polycrystal/w9_protocol.py",
+      "bytes": 4399,
+      "sha256": "262afc50d24436b19553065d3d63304155185bd9a4e6d3039cde74749e9603c3"
+    },
+    {
+      "path": "src_polycrystal/w9_student.py",
+      "bytes": 9014,
+      "sha256": "621e14a4f3021bfcb77d917b3c690383aed656bc1ff67443a7331a8db7e61b4d"
+    },
+    {
+      "path": "tests/test_polycrystal_w9.py",
+      "bytes": 6694,
+      "sha256": "5de806cfc22909e11bb3b9e138c594738961ea0996a236969d373b0837ba6d01"
+    }
+  ],
+  "large_ignored_local_only": [
+    "temp_w9_capture",
+    "temp_w9_online",
+    "results/polycrystal_w9/raw (deleted after hash)",
+    "results/polycrystal_w9/newton/*/console.log"
+  ]
+}

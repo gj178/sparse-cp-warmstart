@@ -1,0 +1,110 @@
+{
+  "schema_version": "polycrystal_w3_solver_summary_v1",
+  "status": "all_four_datachecks_passed_and_tension_smoke_completed",
+  "date_local": "2026-12-27",
+  "solver": {
+    "name": "Abaqus/Standard 2024",
+    "user_library": "local precompiled offline Oxford library abaqus/compiled_oracle/standardU.dll",
+    "cpus": 1,
+    "scope": "No online predictor was enabled. This validates the W3 displacement inputs with the offline crystal-plasticity UMAT."
+  },
+  "datachecks": [
+    {
+      "path_id": "W3_TENSION",
+      "job": "w3tchk",
+      "input_sha256": "b268a56e4df58df7f2b2c5fba3af6769038cf18cab217eb3ad1964ad020f6fb5",
+      "abaqus_job_completed": true,
+      "elements": 1728,
+      "nodes": 2197,
+      "model_variables": 6591,
+      "reported_cpu_s": 0.2,
+      "reported_wallclock_s": 0,
+      "local_evidence_sha256": {
+        "console.log": "5e230b2599583a9ac584f81ae1c26b0f5b1aab4ecb54b3d859444fcc31395a42",
+        "w3tchk.dat": "606f21385d999322af10d6248dafee96bff744b8d29c285b2ff8a74feac1caf4",
+        "w3tchk.msg": "92cf90d32a13e2016f4ed9b138e2b69f30d85b80cfd5c859d2993fdb5651bd51"
+      }
+    },
+    {
+      "path_id": "W3_COMPRESSION",
+      "job": "w3cchk",
+      "input_sha256": "24f563ba66552723af67c06d206e0fd7601a574a81e032cbfce9562ee256528d",
+      "abaqus_job_completed": true,
+      "elements": 1728,
+      "nodes": 2197,
+      "model_variables": 6591,
+      "reported_cpu_s": 0.2,
+      "reported_wallclock_s": 0,
+      "local_evidence_sha256": {
+        "console.log": "4ac42def0ce051f07f6f0e4e4b78713920f7c86e1950971247dfbb92d45427f9",
+        "w3cchk.dat": "cb4b7bb18c264758ecee1f5cd8fa4faf89c3bc89c9d315f43832070f11461a24",
+        "w3cchk.msg": "83b7eafc24e49912c4a43a95952968289a3359be304ae942efba29c772849b1f"
+      }
+    },
+    {
+      "path_id": "W3_SHEAR",
+      "job": "w3schk",
+      "input_sha256": "798a7e08fbe327e1281ce21260b16187caa149c417e902f56e347c562972e028",
+      "abaqus_job_completed": true,
+      "elements": 1728,
+      "nodes": 2197,
+      "model_variables": 6591,
+      "reported_cpu_s": 0.2,
+      "reported_wallclock_s": 0,
+      "local_evidence_sha256": {
+        "console.log": "c442ca13326ffda36396ebbb41b3b6bb3285c67ed0c8c85717da6f3969c3ad19",
+        "w3schk.dat": "859da826973cf8e30d05714435180262feeb3279494e4ce09e0e6d47df76da2b",
+        "w3schk.msg": "83b7eafc24e49912c4a43a95952968289a3359be304ae942efba29c772849b1f"
+      }
+    },
+    {
+      "path_id": "W3_NONPROP_CYCLE",
+      "job": "w3nchk",
+      "input_sha256": "5cc3a6ffac6ed6615936de2db79dc960940de1ff5fa55a77a2d08236ad937bfa",
+      "abaqus_job_completed": true,
+      "elements": 1728,
+      "nodes": 2197,
+      "model_variables": 6591,
+      "reported_cpu_s": 0.2,
+      "reported_wallclock_s": 0,
+      "local_evidence_sha256": {
+        "console.log": "909547d5d84dbdba2e939a94c3130b4347b75523c95c2b5cb2ab2cf1f09581fb",
+        "w3nchk.dat": "f4a430329733f276b2caaac95a19d57f3a6e80494fce56f89a6b5445254d7968",
+        "w3nchk.msg": "0e3bd0d3d9442a240902ebc886f1f17e13eb551ec12ca8d05d2ee21efa991bd2"
+      }
+    }
+  ],
+  "tension_full_smoke": {
+    "job": "w3ten",
+    "path_id": "W3_TENSION",
+    "input_sha256": "b268a56e4df58df7f2b2c5fba3af6769038cf18cab217eb3ad1964ad020f6fb5",
+    "abaqus_job_completed": true,
+    "sta_analysis_completed_successfully": true,
+    "accepted_frames_including_initial": 26,
+    "completed_increments": 25,
+    "cutbacks": 1,
+    "error_messages": 0,
+    "reported_total_cpu_s": 23,
+    "reported_wallclock_s": 25,
+    "all_requested_outputs_finite": true,
+    "final_step_time": 1.0,
+    "final_loaded_face_mean_U1": 0.019999999552965164,
+    "max_abs_loaded_U1_path_error": 1.4156103129991937e-09,
+    "max_abs_lower_symmetry_plane_error": 1.3864427275747362e-36,
+    "final_axial_reaction_magnitude": 162.04327832907438,
+    "final_mean_pointwise_mises_MPa": 196.09174148963336,
+    "final_max_pointwise_mises_MPa": 338.53316915377286,
+    "final_max_abs_sdv1_to_sdv12": 0.0744679644703865,
+    "odb_summary": "results/polycrystal_w3/tension_smoke_odb_summary.json",
+    "odb_sha256": "c402bdbfedb61dd4bd0f861f4d5bd13b4d6a187f25ba0fafb2c570766e3135dc",
+    "local_evidence_sha256": {
+      "console.log": "3924fa0eb4183219898b76305b458672ed395742766e15e90187cf12301ba110",
+      "w3ten.dat": "8c93e8d2f6f5ad506b8d7a7cd69024fa5a12690d29a3486e3324d3fc89644ca4",
+      "w3ten.msg": "740f219a0e8c8a2e419001ffd19cd89b3bc317d9e5844e275229052581892c09",
+      "w3ten.sta": "8dc3a24a75f9bfc325d9f541e1c86684c2568a0bfae606186cdb2c6115449779",
+      "w3ten.odb": "c402bdbfedb61dd4bd0f861f4d5bd13b4d6a187f25ba0fafb2c570766e3135dc"
+    }
+  },
+  "interpretation": "All four provisional displacement paths pass Abaqus input processing and datacheck. One full coarse 30-grain tension path reaches t=1 with finite fields, prescribed boundary motion, nonzero crystal slip, and one automatic cutback. Compression, shear, and non-proportional cyclic paths were not solved to completion in W3, so no response, convergence-rate, or performance comparison among paths is claimed.",
+  "limits": "One smoke solve on one coarse candidate. It is not mesh/RVE convergence evidence, not a production timing benchmark, and not a protocol freeze. The reported 25 s wall time is a single local run with a precompiled offline library."
+}

@@ -1,72 +1,138 @@
-# From stress accuracy to solver utility: neural warm starts in crystal plasticity
+# From stress accuracy to solver utility
 
-This repository is the reproducible software, model and evidence release accompanying the integrated manuscript *From stress accuracy to solver utility: a controlled boundary study of recurrent and event-driven neural warm starts in crystal plasticity*. It studies when a neural initial guess changes the work of an implicit crystal-plasticity Newton solve and where the required inference is executed.
+This repository is the public software and evidence release accompanying the
+three-stage crystal-plasticity warm-start study. It asks when a learned stress
+prediction supplies useful Newton-solver initialization rather than merely
+lowering prediction error.
 
-The first stage shows that an online-consistent recurrent predictor can be more accurate than persistence while increasing local Newton work. A live cosine gate recovers conditional local value, but a cheap classical extrapolator has a lower aggregate point estimate and the recurrent network still pays its inference cost at every state. The second stage therefore predicts a stress-space residual over a strong classical extrapolation. A stateless 30–24–6 network with 894 parameters is evaluated only at live strain reversals whose tensor cosine is at most 0.90. When the gate closes, feature rotations and network evaluation are skipped. The original constitutive Newton correction, tolerances and governing equations are retained.
+The current release is **v2.0.0**. It adds a controlled 3D polycrystal study to
+the corrected single-element recurrent and event-driven sparse-residual work
+released in v1.0.1. The immutable v1.0.0 and v1.0.1 tags and releases remain
+available.
 
 ## Main results
 
-On 21 trajectories completed by all methods in the internally frozen held-out cohort:
+- On one C3D8 element, an online-consistent recurrent predictor improves
+  stress accuracy yet increases local Newton work by 5.37% ± 1.32% across five
+  seeds on 24 trajectories.
+- A live cosine gate yields a small conditional benefit, but a cheap damped
+  extrapolator is at least as good in aggregate; direct neural-minus-classical
+  intervals include zero.
+- A stateless 30–24–6 residual executes at 160 of 16,128 states. Its complete
+  configuration uses 151,713 local iterations, but the residual adds only 484
+  iterations beyond a strong step-scaled classical base and the corresponding
+  95% interval crosses zero.
+- In a periodic 30-grain polycrystal RVE, validation-selected compact W16
+  GRU32 experts reduce calibration inner-Newton work by 9.95%, 9.95% and 7.10%
+  on tension, compression and shear. A damped, pre-gated W14 ensemble reduces
+  non-proportional work by 0.87%. Global equilibrium iterations and cutbacks do
+  not change.
+- Four counterbalanced silent measurements of the actual W16 tension expert
+  reproduce its 4,184,317 local-work counter and show 26.50 versus 25.00 s
+  reported CPU time and 30.50 versus 29.25 s wall time against predictor-off.
+  This is a small single-RVE implementation boundary, not a general timing
+  estimate.
 
-| Method | Local Newton iterations |
-|---|---:|
-| Persistence | 159,791 |
-| Fixed classical extrapolation, beta = 0.50 | 152,664 |
-| Step-scaled classical base | 152,197 |
-| Original GRU at every state | 173,514 |
-| Original GRU with cosine write gate, full recurrence | 156,746 |
-| Step-scaled base + event-driven sparse residual | **151,713** |
+No result establishes a universal or production-scale speedup. The matched
+silent trial still has positive total overhead, and the positive polycrystal
+Newton findings are limited to named validation and calibration RVEs, known
+path routing, one material and a coarse mesh.
 
-The sparse method used the residual network at 160 of 16,128 states. Relative to its step-scaled base it saved 484 local iterations (−0.318%; trajectory-bootstrap 95% CI −1,419 to +342). Relative to the gated recurrent comparator it saved 5,033 iterations (95% CI −7,542 to −2,805); the classical base alone already accounts for 4,549 iterations of that complete-method contrast. Across 21 alternating timing pairs, wall-time and Abaqus-CPU intervals included zero. The results establish compute-skipping sparse inference and a local-work advantage over the tested recurrent implementation; they do not establish resolved end-to-end acceleration or a resolved incremental neural benefit over the strong classical base.
+## Manuscript and review package
 
-## Repository layout
+- `manuscript/warmstart_boundary_triptych_paper_en.pdf` — 31-page review copy.
+- `manuscript/warmstart_boundary_triptych_paper_en.docx` — editable manuscript.
+- `manuscript/warmstart_boundary_triptych_paper_en.md` — source text.
+- `manuscript/warmstart_boundary_triptych_highlights.txt` — five highlights.
+- `manuscript/graphical_abstract_triptych.png` and `.pdf` — three-stage
+  graphical abstract.
+- `manuscript/warmstart_boundary_triptych_claim_map.csv` — claim-to-evidence
+  map.
+- `manuscript/integrated_warmstart_paper_en.md` — corrected Stage I–II source
+  draft retained from v1.0.1 and updated with journal-facing methods details.
 
-- `manuscript/`: integrated English submission draft, corrected standalone sparse-residual draft, Chinese research reports, claim maps, submission checklist and figures.
-- `src_model/`: model training, residual-target construction, statistical analysis, auditing and figure rendering.
-- `src_data/`: input rendering, Abaqus orchestration and timing scripts.
-- `fortran/`: the authors' custom `online_predict.f` modules. Commercial/vendor UMAT sources and compiled libraries are not included.
-- `configs/`: development, profiling and final frozen protocols.
-- `models/`: train-only normalizers and trained model checkpoints/exported assets.
-- `results/`: compact summaries, per-state evidence, timing measurements and manifests.
-- `data/raw/`: extracted Abaqus histories for training, validation and calibration in HDF5 format.
-- `data/processed/online_v3/`: live-UMAT feature sequences and train-only normalizer used to train the residual regressor.
-- `docs/`: data context and literature review.
-- `archive/`: corrected boundary-study draft and compact supporting summaries, retained for provenance.
+Author names, affiliations, CRediT roles, funding, competing interests,
+acknowledgements and final journal-specific declarations remain for the
+accountable human authors. “The Authors” is a collective placeholder.
 
-The large HDF5 files are stored with Git LFS. A self-contained source-data snapshot is attached to the `v1.0.1` GitHub Release. Release `v1.0.0` remains available as the earlier standalone sparse-residual snapshot.
+## Polycrystal code and evidence
+
+- `src_polycrystal/` contains project-owned RVE construction, loading paths,
+  live capture, training, evaluation, matched timing, analysis and figure code.
+- `tests/test_polycrystal*.py` contains the regression and evidence-integrity
+  suites.
+- `configs/polycrystal*.json` contains model, role, protocol and analysis
+  configurations.
+- `models/polycrystal_w*/` contains small project-owned PyTorch checkpoints.
+- `results/polycrystal_w16/` contains the final path-expert validation report,
+  non-silent calibration Newton report and exported scalar assets.
+- `results/polycrystal_w19/` contains all four matched silent on/off pairs,
+  identity and solution checks and the aggregate report.
+- `results/polycrystal_closure/` contains claims, statistical scope, figures,
+  source data, the internal sanitized ZIP and release-candidate metadata.
+- `docs/polycrystal_closure/` and `docs/polycrystal_w19/` provide the detailed
+  methods/boundary report and the cost-accounting correction.
+
+Earlier-week polycrystal results are included as compact JSON, CSV, PNG, PDF,
+ZIP and manifest evidence. Some original manifests also describe local-only
+raw logs that are intentionally absent from Git. Such a manifest is provenance
+for the full private workspace, not a promise that every listed binary is in
+this repository.
+
+## Raw-data scope
+
+The five HDF5 files from the single-element online-consistent study remain
+stored with Git LFS and are available in v1.0.1 and later tags. The large
+project-owned polycrystal accepted-state HDF5 files (about 1.4 GiB), per-state
+gzip prediction logs and commercial solver databases are not committed here.
+Their shapes, roles, selection logic and SHA-256 values remain recorded in the
+versioned normalizers, compact summaries and manifests. Reproducing the
+polycrystal solver jobs requires the project author's local data workspace plus
+separately licensed Abaqus/Standard 2024, the Oxford crystal-plasticity UMAT,
+Intel Fortran Classic 2021.13, Visual Studio 2022 and Intel oneAPI.
+
+No Oxford/Abaqus vendor source, compiled library, executable, object file or
+ODB database is redistributed.
 
 ## Quick verification
 
 ```bash
 python -m venv .venv
-.venv/Scripts/python -m pip install -r requirements_frozen.txt   # Windows
+.venv/Scripts/python -m pip install -r requirements_frozen.txt
 .venv/Scripts/python -m src_model.audit_public_release
-.venv/Scripts/python -m src_model.render_sparse_residual_figures
 ```
 
-The public-release audit checks every file in `PUBLIC_RELEASE_MANIFEST.json`, HDF5 metadata, model counts, held-out totals, direct paired contrasts and claim-map structure. The original workspace provenance manifest is retained in `results/sparse_residual_2026/` and documents the larger private working tree. Figures can be regenerated from `results/sparse_residual_2026/summary.json`.
+The public audit checks every entry in `PUBLIC_RELEASE_MANIFEST.json`, the
+single-element headline totals, the three-stage manuscript package and the W19
+counter/timing identity. It does not require Abaqus. Full polycrystal model
+training and solver replay additionally require the local HDF5 datasets and
+licensed tools described above.
 
-Offline residual training can be restarted from the published data:
+## Architecture of the public snapshot
 
-```bash
-.venv/Scripts/python src_model/train_sparse_residual.py \
-  --seed 20261226 --hidden 24 --epochs 500 --patience 60 --batch 256 \
-  --lr 0.003 --weight-decay 0.0001 --beta 0.5 --base-rule step_size \
-  --step-scale 0.004 --event-cos-max 0.99 \
-  --out /tmp/sparse_residual_reproduction
-```
+The original v1.0.0/v1.0.1 layout is preserved:
 
-Paths in the original frozen configuration files are retained as provenance. Re-running the commercial-solver experiments also requires licensed Abaqus/Standard 2024, the separately licensed Oxford crystal-plasticity UMAT, Intel Fortran Classic 2021.13, Visual Studio 2022 and Intel oneAPI. Users must obtain those components independently and adapt `fortran/run_abaqus_with_compilers.example.cmd` to their installation.
+- `src_model/` and `src_data/` — single-element training, analysis and capture.
+- `fortran/` — the authors' custom predictor modules.
+- `archive/` — superseded standalone boundary draft retained for provenance.
+- `results/` — compact single-element and polycrystal evidence.
 
-## What is deliberately excluded
-
-This public release contains no Abaqus/Standard binaries, Abaqus database files, compiled `standardU.dll` libraries, vendor Oxford UMAT sources or licensed documentation. The custom Fortran predictor modules are included to document the online calculation, while the host constitutive implementation remains subject to its own licence.
+The v2.0.0 addition follows the actual research layout rather than flattening
+it: project-owned polycrystal code remains under `src_polycrystal/`, while
+models, results, docs, tests and configs use their W-week or closure names so
+that a number in the manuscript can be traced to its exact artifact.
 
 ## Data and licensing
 
-The authors' source code is released under the MIT License. Derived scientific data, trained weights, figures and manuscripts are released under Creative Commons Attribution 4.0 International, subject to the rights and licences of third-party software used to generate them. See `LICENSE`, `DATA_LICENSE.md` and `NOTICE.md`.
+The authors' source code is released under the MIT License. Derived scientific
+data, trained weights, figures and manuscripts are released under Creative
+Commons Attribution 4.0 International, subject to the rights and licences of
+third-party software used to generate them. See `LICENSE`, `DATA_LICENSE.md`
+and `NOTICE.md`.
 
 ## Citation
 
-Release metadata are provided in `CITATION.cff`. It uses the collective placeholder “The Authors”; personal author names, affiliations and the final article citation remain reserved for the accountable manuscript authors. The software release is maintained under the authenticated GitHub account `gj178`.
-
+Release metadata are provided in `CITATION.cff`. The collective placeholder
+“The Authors” is used until accountable authors supply personal names,
+affiliations and final article metadata. A persistent archive DOI is not yet
+registered.

@@ -1,0 +1,136 @@
+{
+  "schema_version": "polycrystal_w6_validation_inputs_v1",
+  "study_id": "PC-W6-UNIAXIAL-MACRO-STRESS-VALIDATION-V1",
+  "config_sha256": "38f828221fa1b80d179d700465972c313c4d103f8daa5c65b66fda87bec3b8a5",
+  "records": [
+    {
+      "case_type": "mesh_existing",
+      "level": "coarse",
+      "grain_count": 30,
+      "resolution": 12,
+      "elements": 1728,
+      "base_deck": "experiments/polycrystal_w2/candidates/PC-W2-RVE030-C12_C3D8.inp",
+      "morphology_seed": 20261227,
+      "orientation_seed": 2026122701,
+      "reuse_existing_result": "results/polycrystal_w5/uniaxial_tension_odb.json",
+      "reuse_existing_result_sha256": "70409a826acca0c3bdc4d2365defe0c0634023c6a7c5ebc7b26d61c29fd61048"
+    },
+    {
+      "case_type": "mesh",
+      "level": "medium",
+      "grain_count": 30,
+      "resolution": 18,
+      "elements": 5832,
+      "base_deck": "experiments/polycrystal_w2/candidates/PC-W2-RVE030-M18_C3D8.inp",
+      "morphology_seed": 20261227,
+      "orientation_seed": 2026122701,
+      "deck_path": "experiments/polycrystal_w6/uniaxial_mesh/PC-W6-UNI-RVE030-MEDIUM18.inp",
+      "deck_sha256": "4a0b639a24911036a1c39d271c7c6fed43874c3f3ff62c1cd40f749a7609c2d9",
+      "equations": 3081,
+      "path_id": "W5_UNIAXIAL_TENSION",
+      "family": "uniaxial_macro_stress_tension",
+      "regular_node_count": 6859,
+      "boundary_node_count": 1946,
+      "orbit_count": 919,
+      "forest_edge_count": 1027,
+      "equation_count": 3081,
+      "macro_node_ids": {
+        "X": 6860,
+        "Y": 6861,
+        "Z": 6862
+      },
+      "anchor_node_id": 1,
+      "macro_prescription_count": 1,
+      "used_amplitudes": [
+        "W5_RAMP"
+      ],
+      "base_text_sha256": "442bc1af8cc5159f83fd796195721b7bdc60a111e5c2c7159fdd5912539dd867"
+    },
+    {
+      "case_type": "mesh",
+      "level": "fine",
+      "grain_count": 30,
+      "resolution": 24,
+      "elements": 13824,
+      "base_deck": "experiments/polycrystal_w2/candidates/PC-W2-RVE030-F24_C3D8.inp",
+      "morphology_seed": 20261227,
+      "orientation_seed": 2026122701,
+      "deck_path": "experiments/polycrystal_w6/uniaxial_mesh/PC-W6-UNI-RVE030-FINE24.inp",
+      "deck_sha256": "2367fb46b89b54d96da0a872fd25b2daf829e563cc74c173f75cc343d1511e11",
+      "equations": 5403,
+      "path_id": "W5_UNIAXIAL_TENSION",
+      "family": "uniaxial_macro_stress_tension",
+      "regular_node_count": 15625,
+      "boundary_node_count": 3458,
+      "orbit_count": 1657,
+      "forest_edge_count": 1801,
+      "equation_count": 5403,
+      "macro_node_ids": {
+        "X": 15626,
+        "Y": 15627,
+        "Z": 15628
+      },
+      "anchor_node_id": 1,
+      "macro_prescription_count": 1,
+      "used_amplitudes": [
+        "W5_RAMP"
+      ],
+      "base_text_sha256": "3e2fead11aa9df18e0c0bcf351fc3edbb3dcd7ecc8616029608c6c4b3a088083"
+    },
+    {
+      "case_type": "independent",
+      "case_id": "IND-I1-C12",
+      "morphology_seed": 20269901,
+      "orientation_seed": 20269902,
+      "base_deck": "experiments/polycrystal_w5/independent/PC-W5-IND-RVE030-I1_C3D8.inp",
+      "note": "same independent implementation introduced in W5 but evaluated here on new uniaxial macro-stress path",
+      "base_deck_sha256": "3984cd170893562d8cc99e9ad6b020595ec278e6d257706dbd636a635585e6ff",
+      "deck_path": "experiments/polycrystal_w6/independent/PC-W6-IND-I1-C12_W5_UNIAXIAL_TENSION.inp",
+      "deck_sha256": "61e697769b1aa50ae2626dffbe9803fdd2b2890484d1c477a071dc09bf8802d0",
+      "equations": 1407,
+      "free_macro_dofs": [
+        "Y1",
+        "Y2",
+        "Z1",
+        "Z2",
+        "Z3"
+      ]
+    },
+    {
+      "case_type": "independent",
+      "case_id": "IND-I2-C12",
+      "morphology_seed": 20269903,
+      "orientation_seed": 20269904,
+      "base_deck": "experiments/polycrystal_w6/independent/PC-W6-IND-RVE030-I2_C3D8.inp",
+      "base_deck_sha256": "10a0fd98ed695edf0bb41738d515ebcebee50046c74b03ee5d014b2ab6c8769c",
+      "deck_path": "experiments/polycrystal_w6/independent/PC-W6-IND-I2-C12_W5_UNIAXIAL_TENSION.inp",
+      "deck_sha256": "b2c352a2153a4ff18669f32f1af14b0efb1d9703c1fa584059fed3acabcaef30",
+      "equations": 1407,
+      "free_macro_dofs": [
+        "Y1",
+        "Y2",
+        "Z1",
+        "Z2",
+        "Z3"
+      ]
+    },
+    {
+      "case_type": "independent",
+      "case_id": "IND-I3-C12",
+      "morphology_seed": 20269905,
+      "orientation_seed": 20269906,
+      "base_deck": "experiments/polycrystal_w6/independent/PC-W6-IND-RVE030-I3_C3D8.inp",
+      "base_deck_sha256": "bdb44580c2609be3331160a5a107ac359a84aea9f290c5b74417d19fa395f758",
+      "deck_path": "experiments/polycrystal_w6/independent/PC-W6-IND-I3-C12_W5_UNIAXIAL_TENSION.inp",
+      "deck_sha256": "64b42b00e6b8ee5a55c5e7bc4b6d6afff0fa37805619c12854577f88b2e95ee0",
+      "equations": 1407,
+      "free_macro_dofs": [
+        "Y1",
+        "Y2",
+        "Z1",
+        "Z2",
+        "Z3"
+      ]
+    }
+  ]
+}

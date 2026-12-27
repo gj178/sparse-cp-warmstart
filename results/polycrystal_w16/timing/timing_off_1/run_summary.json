@@ -1,0 +1,15 @@
+{
+  "label": "timing_off_1",
+  "kind": "off",
+  "success": true,
+  "abaqus_solver_summary": {
+    "completed_increments": 25,
+    "cutbacks": 1,
+    "global_newton_iterations_including_contact": 42,
+    "equation_solves": 42,
+    "user_cpu_s": 24.0,
+    "total_cpu_s": 25.0,
+    "wallclock_reported_s": 29.0
+  },
+  "process_wall_including_driver_s": 40.52061104774475
+}

@@ -1,0 +1,1784 @@
+{
+  "schema_version": "polycrystal_m06_pool_reservations_v1",
+  "status": "w5_seed_reservations_only_not_final_split_or_sample_size",
+  "note": "Reservations prevent accidental reuse of planned RVE seeds. D03 will freeze the actual split manifest and D07 the sample size; no RVE data or trajectory exist under these reservations yet.",
+  "reserved_capacity_per_texture": {
+    "development": 8,
+    "train": 32,
+    "calibration": 16,
+    "final": 32
+  },
+  "texture_candidates": [
+    "A_uniform_reference",
+    "B_weak_cube_sensitivity"
+  ],
+  "total_reserved_rves": 176,
+  "checks": {
+    "unique_rve_ids": true,
+    "unique_morphology_seeds": true,
+    "unique_orientation_seeds": true,
+    "morphology_and_orientation_namespaces_disjoint": true
+  },
+  "records": [
+    {
+      "rve_id": "PC-RVE-DEVELOPMENT-A-001",
+      "split_role": "development",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 1,
+      "morphology_seed": 1946593379,
+      "orientation_seed": 625510833,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-DEVELOPMENT-A-002",
+      "split_role": "development",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 2,
+      "morphology_seed": 963396975,
+      "orientation_seed": 327909806,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-DEVELOPMENT-A-003",
+      "split_role": "development",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 3,
+      "morphology_seed": 595873438,
+      "orientation_seed": 133743964,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-DEVELOPMENT-A-004",
+      "split_role": "development",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 4,
+      "morphology_seed": 191430199,
+      "orientation_seed": 11749510,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-DEVELOPMENT-A-005",
+      "split_role": "development",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 5,
+      "morphology_seed": 1431541494,
+      "orientation_seed": 1623784819,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-DEVELOPMENT-A-006",
+      "split_role": "development",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 6,
+      "morphology_seed": 1771915705,
+      "orientation_seed": 738261579,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-DEVELOPMENT-A-007",
+      "split_role": "development",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 7,
+      "morphology_seed": 1837176229,
+      "orientation_seed": 1324272243,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-DEVELOPMENT-A-008",
+      "split_role": "development",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 8,
+      "morphology_seed": 1045565451,
+      "orientation_seed": 388689187,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-DEVELOPMENT-B-001",
+      "split_role": "development",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 1,
+      "morphology_seed": 1703830060,
+      "orientation_seed": 1039338626,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-DEVELOPMENT-B-002",
+      "split_role": "development",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 2,
+      "morphology_seed": 1088319198,
+      "orientation_seed": 171315739,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-DEVELOPMENT-B-003",
+      "split_role": "development",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 3,
+      "morphology_seed": 1722018732,
+      "orientation_seed": 1128340576,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-DEVELOPMENT-B-004",
+      "split_role": "development",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 4,
+      "morphology_seed": 1506359904,
+      "orientation_seed": 1243355165,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-DEVELOPMENT-B-005",
+      "split_role": "development",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 5,
+      "morphology_seed": 542868055,
+      "orientation_seed": 1635632634,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-DEVELOPMENT-B-006",
+      "split_role": "development",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 6,
+      "morphology_seed": 1723591971,
+      "orientation_seed": 1942303180,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-DEVELOPMENT-B-007",
+      "split_role": "development",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 7,
+      "morphology_seed": 436212386,
+      "orientation_seed": 1428444462,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-DEVELOPMENT-B-008",
+      "split_role": "development",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 8,
+      "morphology_seed": 1846005678,
+      "orientation_seed": 1962283972,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-001",
+      "split_role": "train",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 1,
+      "morphology_seed": 1182266408,
+      "orientation_seed": 1771845613,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-002",
+      "split_role": "train",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 2,
+      "morphology_seed": 1356344757,
+      "orientation_seed": 486278970,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-003",
+      "split_role": "train",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 3,
+      "morphology_seed": 1683586101,
+      "orientation_seed": 408978688,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-004",
+      "split_role": "train",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 4,
+      "morphology_seed": 18893937,
+      "orientation_seed": 934448191,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-005",
+      "split_role": "train",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 5,
+      "morphology_seed": 550507132,
+      "orientation_seed": 385264161,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-006",
+      "split_role": "train",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 6,
+      "morphology_seed": 1704030978,
+      "orientation_seed": 1449844935,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-007",
+      "split_role": "train",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 7,
+      "morphology_seed": 944667451,
+      "orientation_seed": 229276638,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-008",
+      "split_role": "train",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 8,
+      "morphology_seed": 87868324,
+      "orientation_seed": 983223865,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-009",
+      "split_role": "train",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 9,
+      "morphology_seed": 1096239966,
+      "orientation_seed": 1261140801,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-010",
+      "split_role": "train",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 10,
+      "morphology_seed": 1135146260,
+      "orientation_seed": 1799398737,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-011",
+      "split_role": "train",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 11,
+      "morphology_seed": 1347425518,
+      "orientation_seed": 550288136,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-012",
+      "split_role": "train",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 12,
+      "morphology_seed": 266191665,
+      "orientation_seed": 466997497,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-013",
+      "split_role": "train",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 13,
+      "morphology_seed": 35589783,
+      "orientation_seed": 1700144566,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-014",
+      "split_role": "train",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 14,
+      "morphology_seed": 1372372024,
+      "orientation_seed": 423872992,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-015",
+      "split_role": "train",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 15,
+      "morphology_seed": 812970638,
+      "orientation_seed": 49792182,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-016",
+      "split_role": "train",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 16,
+      "morphology_seed": 1257748248,
+      "orientation_seed": 216204208,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-017",
+      "split_role": "train",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 17,
+      "morphology_seed": 1269093564,
+      "orientation_seed": 206737194,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-018",
+      "split_role": "train",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 18,
+      "morphology_seed": 1334333755,
+      "orientation_seed": 177230668,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-019",
+      "split_role": "train",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 19,
+      "morphology_seed": 1612322310,
+      "orientation_seed": 1558206838,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-020",
+      "split_role": "train",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 20,
+      "morphology_seed": 313492295,
+      "orientation_seed": 206886953,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-021",
+      "split_role": "train",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 21,
+      "morphology_seed": 452621486,
+      "orientation_seed": 692460029,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-022",
+      "split_role": "train",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 22,
+      "morphology_seed": 1572948918,
+      "orientation_seed": 808827625,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-023",
+      "split_role": "train",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 23,
+      "morphology_seed": 402565502,
+      "orientation_seed": 971198604,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-024",
+      "split_role": "train",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 24,
+      "morphology_seed": 624984316,
+      "orientation_seed": 149476876,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-025",
+      "split_role": "train",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 25,
+      "morphology_seed": 786284688,
+      "orientation_seed": 1465598593,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-026",
+      "split_role": "train",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 26,
+      "morphology_seed": 376428292,
+      "orientation_seed": 434161624,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-027",
+      "split_role": "train",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 27,
+      "morphology_seed": 692988222,
+      "orientation_seed": 1966514728,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-028",
+      "split_role": "train",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 28,
+      "morphology_seed": 1498485107,
+      "orientation_seed": 717018306,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-029",
+      "split_role": "train",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 29,
+      "morphology_seed": 1303621821,
+      "orientation_seed": 403518839,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-030",
+      "split_role": "train",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 30,
+      "morphology_seed": 483996845,
+      "orientation_seed": 204547398,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-031",
+      "split_role": "train",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 31,
+      "morphology_seed": 1354356763,
+      "orientation_seed": 731885097,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-032",
+      "split_role": "train",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 32,
+      "morphology_seed": 773003512,
+      "orientation_seed": 1635086543,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-B-001",
+      "split_role": "train",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 1,
+      "morphology_seed": 1851431244,
+      "orientation_seed": 1836272467,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-B-002",
+      "split_role": "train",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 2,
+      "morphology_seed": 976981380,
+      "orientation_seed": 1683253846,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-B-003",
+      "split_role": "train",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 3,
+      "morphology_seed": 745790898,
+      "orientation_seed": 206639175,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-B-004",
+      "split_role": "train",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 4,
+      "morphology_seed": 1780480340,
+      "orientation_seed": 278578264,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-B-005",
+      "split_role": "train",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 5,
+      "morphology_seed": 403551058,
+      "orientation_seed": 348909777,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-B-006",
+      "split_role": "train",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 6,
+      "morphology_seed": 1870621425,
+      "orientation_seed": 1798180239,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-B-007",
+      "split_role": "train",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 7,
+      "morphology_seed": 280002445,
+      "orientation_seed": 219364468,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-B-008",
+      "split_role": "train",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 8,
+      "morphology_seed": 1275979032,
+      "orientation_seed": 1232204938,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-B-009",
+      "split_role": "train",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 9,
+      "morphology_seed": 736168890,
+      "orientation_seed": 1692796602,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-B-010",
+      "split_role": "train",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 10,
+      "morphology_seed": 1890938662,
+      "orientation_seed": 1132973240,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-B-011",
+      "split_role": "train",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 11,
+      "morphology_seed": 970535311,
+      "orientation_seed": 400410627,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-B-012",
+      "split_role": "train",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 12,
+      "morphology_seed": 977651027,
+      "orientation_seed": 401612709,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-B-013",
+      "split_role": "train",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 13,
+      "morphology_seed": 600116018,
+      "orientation_seed": 633119497,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-B-014",
+      "split_role": "train",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 14,
+      "morphology_seed": 1999808236,
+      "orientation_seed": 1990186635,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-B-015",
+      "split_role": "train",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 15,
+      "morphology_seed": 721048573,
+      "orientation_seed": 860297792,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-B-016",
+      "split_role": "train",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 16,
+      "morphology_seed": 1367426109,
+      "orientation_seed": 1213788351,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-B-017",
+      "split_role": "train",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 17,
+      "morphology_seed": 734232038,
+      "orientation_seed": 1881072522,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-B-018",
+      "split_role": "train",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 18,
+      "morphology_seed": 1302085743,
+      "orientation_seed": 852725508,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-B-019",
+      "split_role": "train",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 19,
+      "morphology_seed": 1165454527,
+      "orientation_seed": 877894663,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-B-020",
+      "split_role": "train",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 20,
+      "morphology_seed": 1020518168,
+      "orientation_seed": 866785632,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-B-021",
+      "split_role": "train",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 21,
+      "morphology_seed": 667068454,
+      "orientation_seed": 1078504295,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-B-022",
+      "split_role": "train",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 22,
+      "morphology_seed": 1561099191,
+      "orientation_seed": 1415782350,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-B-023",
+      "split_role": "train",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 23,
+      "morphology_seed": 1122055659,
+      "orientation_seed": 589310869,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-B-024",
+      "split_role": "train",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 24,
+      "morphology_seed": 1305305014,
+      "orientation_seed": 905604095,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-B-025",
+      "split_role": "train",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 25,
+      "morphology_seed": 755753142,
+      "orientation_seed": 724397415,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-B-026",
+      "split_role": "train",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 26,
+      "morphology_seed": 1590156796,
+      "orientation_seed": 891009324,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-B-027",
+      "split_role": "train",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 27,
+      "morphology_seed": 171878019,
+      "orientation_seed": 130005059,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-B-028",
+      "split_role": "train",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 28,
+      "morphology_seed": 1529814400,
+      "orientation_seed": 702778397,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-B-029",
+      "split_role": "train",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 29,
+      "morphology_seed": 846251711,
+      "orientation_seed": 1243560007,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-B-030",
+      "split_role": "train",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 30,
+      "morphology_seed": 1960229456,
+      "orientation_seed": 276260809,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-B-031",
+      "split_role": "train",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 31,
+      "morphology_seed": 112056245,
+      "orientation_seed": 488823542,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-B-032",
+      "split_role": "train",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 32,
+      "morphology_seed": 1921244336,
+      "orientation_seed": 1057566227,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-CALIBRATION-A-001",
+      "split_role": "calibration",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 1,
+      "morphology_seed": 549002546,
+      "orientation_seed": 329062616,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-CALIBRATION-A-002",
+      "split_role": "calibration",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 2,
+      "morphology_seed": 1543538320,
+      "orientation_seed": 1875377215,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-CALIBRATION-A-003",
+      "split_role": "calibration",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 3,
+      "morphology_seed": 57561355,
+      "orientation_seed": 1362391734,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-CALIBRATION-A-004",
+      "split_role": "calibration",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 4,
+      "morphology_seed": 1818683657,
+      "orientation_seed": 84577860,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-CALIBRATION-A-005",
+      "split_role": "calibration",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 5,
+      "morphology_seed": 1511971562,
+      "orientation_seed": 837459719,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-CALIBRATION-A-006",
+      "split_role": "calibration",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 6,
+      "morphology_seed": 1569803553,
+      "orientation_seed": 1156626513,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-CALIBRATION-A-007",
+      "split_role": "calibration",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 7,
+      "morphology_seed": 540349609,
+      "orientation_seed": 1369089219,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-CALIBRATION-A-008",
+      "split_role": "calibration",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 8,
+      "morphology_seed": 1143035658,
+      "orientation_seed": 787287886,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-CALIBRATION-A-009",
+      "split_role": "calibration",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 9,
+      "morphology_seed": 251110213,
+      "orientation_seed": 65960568,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-CALIBRATION-A-010",
+      "split_role": "calibration",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 10,
+      "morphology_seed": 1162853207,
+      "orientation_seed": 197064325,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-CALIBRATION-A-011",
+      "split_role": "calibration",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 11,
+      "morphology_seed": 98766363,
+      "orientation_seed": 1417021478,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-CALIBRATION-A-012",
+      "split_role": "calibration",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 12,
+      "morphology_seed": 498899452,
+      "orientation_seed": 1937681604,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-CALIBRATION-A-013",
+      "split_role": "calibration",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 13,
+      "morphology_seed": 1870184947,
+      "orientation_seed": 1515547563,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-CALIBRATION-A-014",
+      "split_role": "calibration",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 14,
+      "morphology_seed": 374405152,
+      "orientation_seed": 1410482452,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-CALIBRATION-A-015",
+      "split_role": "calibration",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 15,
+      "morphology_seed": 864929895,
+      "orientation_seed": 276056874,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-CALIBRATION-A-016",
+      "split_role": "calibration",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 16,
+      "morphology_seed": 267641728,
+      "orientation_seed": 704159089,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-CALIBRATION-B-001",
+      "split_role": "calibration",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 1,
+      "morphology_seed": 33253425,
+      "orientation_seed": 83711899,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-CALIBRATION-B-002",
+      "split_role": "calibration",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 2,
+      "morphology_seed": 1797392587,
+      "orientation_seed": 809704698,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-CALIBRATION-B-003",
+      "split_role": "calibration",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 3,
+      "morphology_seed": 1879230885,
+      "orientation_seed": 955123012,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-CALIBRATION-B-004",
+      "split_role": "calibration",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 4,
+      "morphology_seed": 56773373,
+      "orientation_seed": 1194555420,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-CALIBRATION-B-005",
+      "split_role": "calibration",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 5,
+      "morphology_seed": 1624022708,
+      "orientation_seed": 1041610792,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-CALIBRATION-B-006",
+      "split_role": "calibration",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 6,
+      "morphology_seed": 1595874374,
+      "orientation_seed": 1278465352,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-CALIBRATION-B-007",
+      "split_role": "calibration",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 7,
+      "morphology_seed": 185298938,
+      "orientation_seed": 163712521,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-CALIBRATION-B-008",
+      "split_role": "calibration",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 8,
+      "morphology_seed": 1753343502,
+      "orientation_seed": 159317612,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-CALIBRATION-B-009",
+      "split_role": "calibration",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 9,
+      "morphology_seed": 614819169,
+      "orientation_seed": 1107569901,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-CALIBRATION-B-010",
+      "split_role": "calibration",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 10,
+      "morphology_seed": 1989580887,
+      "orientation_seed": 1556200145,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-CALIBRATION-B-011",
+      "split_role": "calibration",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 11,
+      "morphology_seed": 992182755,
+      "orientation_seed": 893902630,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-CALIBRATION-B-012",
+      "split_role": "calibration",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 12,
+      "morphology_seed": 242432422,
+      "orientation_seed": 1688253901,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-CALIBRATION-B-013",
+      "split_role": "calibration",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 13,
+      "morphology_seed": 1059152569,
+      "orientation_seed": 363102399,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-CALIBRATION-B-014",
+      "split_role": "calibration",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 14,
+      "morphology_seed": 31378166,
+      "orientation_seed": 1073315974,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-CALIBRATION-B-015",
+      "split_role": "calibration",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 15,
+      "morphology_seed": 854635092,
+      "orientation_seed": 740801134,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-CALIBRATION-B-016",
+      "split_role": "calibration",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 16,
+      "morphology_seed": 441324702,
+      "orientation_seed": 987317886,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-A-001",
+      "split_role": "final",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 1,
+      "morphology_seed": 18317430,
+      "orientation_seed": 1891271372,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-A-002",
+      "split_role": "final",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 2,
+      "morphology_seed": 1972649428,
+      "orientation_seed": 611595240,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-A-003",
+      "split_role": "final",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 3,
+      "morphology_seed": 301245733,
+      "orientation_seed": 1304554257,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-A-004",
+      "split_role": "final",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 4,
+      "morphology_seed": 1877437512,
+      "orientation_seed": 1300391387,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-A-005",
+      "split_role": "final",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 5,
+      "morphology_seed": 569442090,
+      "orientation_seed": 415753083,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-A-006",
+      "split_role": "final",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 6,
+      "morphology_seed": 117215370,
+      "orientation_seed": 1536674205,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-A-007",
+      "split_role": "final",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 7,
+      "morphology_seed": 677468008,
+      "orientation_seed": 1245955000,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-A-008",
+      "split_role": "final",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 8,
+      "morphology_seed": 397729911,
+      "orientation_seed": 1033182948,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-A-009",
+      "split_role": "final",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 9,
+      "morphology_seed": 1567272334,
+      "orientation_seed": 1278490889,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-A-010",
+      "split_role": "final",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 10,
+      "morphology_seed": 133222089,
+      "orientation_seed": 421793035,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-A-011",
+      "split_role": "final",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 11,
+      "morphology_seed": 1125977547,
+      "orientation_seed": 46047995,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-A-012",
+      "split_role": "final",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 12,
+      "morphology_seed": 1915108192,
+      "orientation_seed": 144930789,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-A-013",
+      "split_role": "final",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 13,
+      "morphology_seed": 21188748,
+      "orientation_seed": 1967314672,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-A-014",
+      "split_role": "final",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 14,
+      "morphology_seed": 211752151,
+      "orientation_seed": 1201834717,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-A-015",
+      "split_role": "final",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 15,
+      "morphology_seed": 1138710156,
+      "orientation_seed": 1489466185,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-A-016",
+      "split_role": "final",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 16,
+      "morphology_seed": 1997555720,
+      "orientation_seed": 921243286,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-A-017",
+      "split_role": "final",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 17,
+      "morphology_seed": 1611663635,
+      "orientation_seed": 1167699163,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-A-018",
+      "split_role": "final",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 18,
+      "morphology_seed": 1787512773,
+      "orientation_seed": 306681929,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-A-019",
+      "split_role": "final",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 19,
+      "morphology_seed": 1039493807,
+      "orientation_seed": 1060240464,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-A-020",
+      "split_role": "final",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 20,
+      "morphology_seed": 491358028,
+      "orientation_seed": 782153317,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-A-021",
+      "split_role": "final",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 21,
+      "morphology_seed": 238374784,
+      "orientation_seed": 1679902482,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-A-022",
+      "split_role": "final",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 22,
+      "morphology_seed": 960164876,
+      "orientation_seed": 1930619658,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-A-023",
+      "split_role": "final",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 23,
+      "morphology_seed": 1045031669,
+      "orientation_seed": 484336699,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-A-024",
+      "split_role": "final",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 24,
+      "morphology_seed": 1556317162,
+      "orientation_seed": 916578627,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-A-025",
+      "split_role": "final",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 25,
+      "morphology_seed": 475553540,
+      "orientation_seed": 1381594798,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-A-026",
+      "split_role": "final",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 26,
+      "morphology_seed": 865326911,
+      "orientation_seed": 1828532504,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-A-027",
+      "split_role": "final",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 27,
+      "morphology_seed": 1217070664,
+      "orientation_seed": 1859669551,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-A-028",
+      "split_role": "final",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 28,
+      "morphology_seed": 684583928,
+      "orientation_seed": 21687045,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-A-029",
+      "split_role": "final",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 29,
+      "morphology_seed": 703556602,
+      "orientation_seed": 586225473,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-A-030",
+      "split_role": "final",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 30,
+      "morphology_seed": 911022983,
+      "orientation_seed": 335551280,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-A-031",
+      "split_role": "final",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 31,
+      "morphology_seed": 1614790920,
+      "orientation_seed": 1715141826,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-A-032",
+      "split_role": "final",
+      "texture_candidate": "A_uniform_reference",
+      "slot": 32,
+      "morphology_seed": 339129289,
+      "orientation_seed": 1104467534,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-B-001",
+      "split_role": "final",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 1,
+      "morphology_seed": 297974329,
+      "orientation_seed": 600736587,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-B-002",
+      "split_role": "final",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 2,
+      "morphology_seed": 1975891115,
+      "orientation_seed": 793409624,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-B-003",
+      "split_role": "final",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 3,
+      "morphology_seed": 876255800,
+      "orientation_seed": 1384122111,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-B-004",
+      "split_role": "final",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 4,
+      "morphology_seed": 1805588127,
+      "orientation_seed": 1797442379,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-B-005",
+      "split_role": "final",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 5,
+      "morphology_seed": 1276872488,
+      "orientation_seed": 610758428,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-B-006",
+      "split_role": "final",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 6,
+      "morphology_seed": 1209054434,
+      "orientation_seed": 717502088,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-B-007",
+      "split_role": "final",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 7,
+      "morphology_seed": 1755242661,
+      "orientation_seed": 1968521485,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-B-008",
+      "split_role": "final",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 8,
+      "morphology_seed": 1073312102,
+      "orientation_seed": 611886729,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-B-009",
+      "split_role": "final",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 9,
+      "morphology_seed": 1352287825,
+      "orientation_seed": 107161180,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-B-010",
+      "split_role": "final",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 10,
+      "morphology_seed": 1313858268,
+      "orientation_seed": 1241302836,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-B-011",
+      "split_role": "final",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 11,
+      "morphology_seed": 1808525337,
+      "orientation_seed": 889360197,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-B-012",
+      "split_role": "final",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 12,
+      "morphology_seed": 1604488236,
+      "orientation_seed": 1297544099,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-B-013",
+      "split_role": "final",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 13,
+      "morphology_seed": 530800583,
+      "orientation_seed": 1904284886,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-B-014",
+      "split_role": "final",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 14,
+      "morphology_seed": 1147762622,
+      "orientation_seed": 416820618,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-B-015",
+      "split_role": "final",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 15,
+      "morphology_seed": 708505598,
+      "orientation_seed": 556854132,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-B-016",
+      "split_role": "final",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 16,
+      "morphology_seed": 922114023,
+      "orientation_seed": 1677078299,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-B-017",
+      "split_role": "final",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 17,
+      "morphology_seed": 1705842901,
+      "orientation_seed": 385872039,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-B-018",
+      "split_role": "final",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 18,
+      "morphology_seed": 897235637,
+      "orientation_seed": 736604455,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-B-019",
+      "split_role": "final",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 19,
+      "morphology_seed": 545409405,
+      "orientation_seed": 489302420,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-B-020",
+      "split_role": "final",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 20,
+      "morphology_seed": 86881985,
+      "orientation_seed": 652316446,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-B-021",
+      "split_role": "final",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 21,
+      "morphology_seed": 148708648,
+      "orientation_seed": 600419105,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-B-022",
+      "split_role": "final",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 22,
+      "morphology_seed": 101923729,
+      "orientation_seed": 1352331264,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-B-023",
+      "split_role": "final",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 23,
+      "morphology_seed": 1691240175,
+      "orientation_seed": 1812888792,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-B-024",
+      "split_role": "final",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 24,
+      "morphology_seed": 161683102,
+      "orientation_seed": 86946931,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-B-025",
+      "split_role": "final",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 25,
+      "morphology_seed": 140413129,
+      "orientation_seed": 15784401,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-B-026",
+      "split_role": "final",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 26,
+      "morphology_seed": 397061732,
+      "orientation_seed": 1780437689,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-B-027",
+      "split_role": "final",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 27,
+      "morphology_seed": 1068860490,
+      "orientation_seed": 1358291892,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-B-028",
+      "split_role": "final",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 28,
+      "morphology_seed": 1238834093,
+      "orientation_seed": 795832246,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-B-029",
+      "split_role": "final",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 29,
+      "morphology_seed": 971368197,
+      "orientation_seed": 1834246280,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-B-030",
+      "split_role": "final",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 30,
+      "morphology_seed": 1613153475,
+      "orientation_seed": 1939643583,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-B-031",
+      "split_role": "final",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 31,
+      "morphology_seed": 1956264749,
+      "orientation_seed": 175213462,
+      "selected_for_run": false,
+      "data_generated": false
+    },
+    {
+      "rve_id": "PC-RVE-FINAL-B-032",
+      "split_role": "final",
+      "texture_candidate": "B_weak_cube_sensitivity",
+      "slot": 32,
+      "morphology_seed": 756274313,
+      "orientation_seed": 1499719708,
+      "selected_for_run": false,
+      "data_generated": false
+    }
+  ]
+}

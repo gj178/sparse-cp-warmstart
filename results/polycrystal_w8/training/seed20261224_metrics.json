@@ -1,0 +1,41 @@
+{
+  "schema_version": "polycrystal_w8_trained_seed_v1",
+  "seed": 20261224,
+  "model": "models/polycrystal_w8/gru_poly_seed20261224/gru64.pt",
+  "model_sha256": "870d6e2116ba83683e830e67b4466114e6b544a35b450ec12d4418c44320d252",
+  "parameters": 18822,
+  "best_epoch": 78,
+  "epochs_run": 80,
+  "elapsed_s": 124.80064153671265,
+  "device": "cuda",
+  "train_sequences": 27648,
+  "validation_sequences": 13824,
+  "train_rve_ids": [
+    "PC-RVE-TRAIN-A-001",
+    "PC-RVE-TRAIN-A-002"
+  ],
+  "validation_rve_ids": [
+    "PC-RVE-TRAIN-A-003"
+  ],
+  "normalizer_sha256": "5f5114ada02e2431a16b21e6ebc0879684602747b1132328a41e3418cbfab541",
+  "best_and_final_validation": {
+    "component_RMSE_MPa": 1.0262436866760254,
+    "component_MAE_MPa": 0.4986308515071869,
+    "mises_of_error_RMSE_MPa": 1.987830638885498,
+    "max_abs_component_error_MPa": 17.233867645263672,
+    "all_finite": true
+  },
+  "best_validation_during_training": {
+    "component_RMSE_MPa": 1.0262436866760254,
+    "component_MAE_MPa": 0.4986308515071869,
+    "mises_of_error_RMSE_MPa": 1.987830638885498,
+    "max_abs_component_error_MPa": 17.233867645263672,
+    "all_finite": true
+  },
+  "variants": {
+    "normalizer_fit": "poly train RVEs only",
+    "early_stopping": "separate validation RVE only",
+    "cubic_augmentation": "deterministic seeded, first half identity"
+  },
+  "interpretation": "Polycrystal-specific five-seed retraining experiment on one uniaxial family; validation is RVE-disjoint but not a final-test estimate."
+}

@@ -1,0 +1,10 @@
+{
+  "schema_version": "polycrystal_w16_asset_v1",
+  "kind": "path_compact_gru32",
+  "path_key": "shear",
+  "selected_seed": 20261225,
+  "selection": "lowest validation component RMSE among five seeds",
+  "model_sha256": "ca3d9afb4cad996425582fd9fb5182f0f3ab1007fa08d257979b7720f281f8e6",
+  "gru_model_0_bin_sha256": "378f8f580bb5ed69340c67e7a0938c4657b46f795444031be3bc3839e0c8ed66",
+  "residual_normalizer_bin_sha256": "1841fef6468985a0ac397f2b47a0b6c2d6038ac565a4cfcdd50a0b87a52119b5"
+}

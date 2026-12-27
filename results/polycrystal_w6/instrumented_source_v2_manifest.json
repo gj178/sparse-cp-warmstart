@@ -1,0 +1,13 @@
+{
+  "schema_version": "polycrystal_w6_instrumented_source_build_v1",
+  "status": "prepared_local_ignored_derivative",
+  "original_source_dir": "experiments/corrected_online_v2",
+  "derived_source_dir": "temp_w6_instrumented/src",
+  "project_logger_source": "experiments/polycrystal_w6/instrumentation/w6_iter_logger.inc",
+  "project_logger_sha256": "9ba060f815a07c7775149b626d6182453d759931d27a8db5c2a352d45b834bb2",
+  "patched_derivative_sha256": {
+    "OXFORD-UMAT.f": "c091f74c777c4e306ab5a8f6ff761c9ceb894390d16659e1bcbe295836504245",
+    "cpsolver.f": "09c0707f2685e420a71f5901682a3e06cd714dbff2940e435248f9a071690033"
+  },
+  "purpose": "W5 local iteration count plus W6 accepted-increment event marker and per-call system_clock duration. Gate flag APIs exist but offline constitutive run leaves them zero. No physical equations changed."
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": "polycrystal_m03_candidate_matrix_v1",
+  "matrix_id": "PC-W2-M03-CANDIDATES-V1",
+  "status": "w2_design_and_model_only_candidates_complete_mechanical_screening_pending",
+  "inherits_scope": "configs/polycrystal_w1_scope.json",
+  "purpose": "Order-of-magnitude design matrix for grain-count and voxel-mesh sensitivity. It is not a frozen final evaluation cohort and no convergence claim is attached.",
+  "morphology": {
+    "algorithm": "periodic_nearest_site_voronoi_with_deterministic_face_connectivity_repair_v1",
+    "master_pcg64_seed": 20261227,
+    "seed_rule": "The same master seed is used for every grain count; generation consumes the first 3*g uniform variates, so the 30- and 60-nucleus site sets are nested prefixes of the 100-nucleus set, and mesh resolutions reuse exactly the same sites within a grain count.",
+    "site_distribution": "i.i.d. uniform on [0,1)^3",
+    "domain": "unit cube with periodic axes [0,1,2]",
+    "raw_tessellation": "nearest periodic site at each voxel center",
+    "repair_rule": "Keep each grain's largest periodic face-connected component. Move every satellite component to the unlike neighboring grain sharing the most faces with it; break ties by lower grain id. Restart the deterministic scan after each moved satellite.",
+    "repair_purpose": "Remove voxel-grid satellites without changing intended nucleation sites or assigning a disconnected grain body to a load path. The raw extra-component and relocation counts are reported per candidate.",
+    "grain_counts": [30, 60, 100]
+  },
+  "orientation_reference": {
+    "id": "A_uniform_reference",
+    "generator": "haar_bunge_zxz_v1",
+    "seed": 2026122701,
+    "rule": "For each grain count g, sample exactly g i.i.d. Haar orientations from a fresh PCG64 stream with the shared declared seed. Each set is deterministic from its own seed and g; vectorized sampling means the complete orientation sets across different g are not asserted to be prefixes. B weak-cube sensitivity is outside the W2 design matrix.",
+    "abaqus_convention": "Bunge ZXZ degrees as in Oxford utilities.f::Euler2ori; one material table per grain, feature id in PROPS(4), native Oxford material id 11 in PROPS(5), DEPVAR=12"
+  },
+  "mesh_levels": [
+    {"level": "coarse", "resolution_per_axis": 12},
+    {"level": "medium", "resolution_per_axis": 18},
+    {"level": "fine", "resolution_per_axis": 24}
+  ],
+  "element": {
+    "type": "C3D8",
+    "full_integration_points_per_element": 8,
+    "displacement_dofs_per_node": 3
+  },
+  "runtime_reference": {
+    "source": "results/baseline_7grain/baseline_metrics.json",
+    "description": "Measured historical seven-grain C3D8 baseline using the same Oxford FCC copper material path and a full tensile loading history. It is a planning anchor only.",
+    "elements": 1000,
+    "saved_frames": 23,
+    "total_cpu_time_s": 24.0,
+    "wallclock_time_reported_s": 26.0,
+    "peak_memory_reported_GB": 1.0
+  },
+  "estimate_policy": {
+    "cpu_s": "24.0 * candidate_elements / 1000",
+    "wall_s": "26.0 * candidate_elements / 1000",
+    "status": "unmeasured planning estimate assuming element-linear cost and comparable loading/iterations; polycrystal heterogeneity, grain count, local Newton effort, I/O and shared-machine load can change the actual duration. Replace with measured timings as soon as W3/W4 inputs run.",
+    "state_payload_policy": "Payload estimates linearly scale the W1 audited dense Fortran arrays to every active IP and add their fixed-weight payload. They exclude Oxford physics state, heap bookkeeping and compiler padding. They are capacity-planning bounds, not measured process memory.",
+    "oxford_startup_ip_count_payload_bytes": 1080000000
+  },
+  "candidate_id_pattern": "PC-W2-RVE{grain_count:03d}-{C|M|F}{resolution}",
+  "excluded_from_w2": [
+    "mechanical loading or boundary conditions",
+    "mesh/RVE convergence selection",
+    "train/calibration/final split assignment",
+    "neural model inference or predictor-speed claims"
+  ]
+}

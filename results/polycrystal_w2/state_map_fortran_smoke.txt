@@ -1,0 +1,7 @@
+PASS sparse_growth_keys=4 capacity=4 committed=0
+PASS repeated_call_from_committed_base revision=2
+PASS cutback_rollback_and_fresh_token_retry
+PASS invalid_latest_call_quarantine_reset_and_nonfinite_guard
+PASS global_reset_invalidates_open_token_and_history
+ALL_TESTS_PASSED case_groups=5
+EXPECTED_PROTOTYPE_SCOPE=dynamic_sparse_ledger_core_not_full_UMAT_integration

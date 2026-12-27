@@ -1,0 +1,65 @@
+{
+  "schema_version": "polycrystal_w5_elastic_patch_result_v1",
+  "study_id": "PC-W5-PATCH-CUBE-CU-v1",
+  "status": "passed",
+  "checks": {
+    "all_fields_finite": true,
+    "macro_reference_displacement_within_1e-10": true,
+    "periodic_equation_residual_within_1e-10": true,
+    "all_stress_components_within_tolerance": true,
+    "mises_within_tolerance": true,
+    "stress_spatial_uniformity_within_tolerance": true,
+    "no_plastic_slip_activated": true
+  },
+  "applied_H": {
+    "Hxx": 1e-05,
+    "Hxy": 2e-05,
+    "all_other_components": 0.0
+  },
+  "analytic_stress_MPa": {
+    "S11": 1.7,
+    "S22": 1.24,
+    "S33": 1.24,
+    "S12": 1.5,
+    "S13": 0.0,
+    "S23": 0.0
+  },
+  "measured_mean_stress_MPa": {
+    "S11": 1.7000149488449097,
+    "S22": 1.2399630546569824,
+    "S33": 1.2399907112121582,
+    "S12": 1.4999878406524658,
+    "S13": -9.585194335276642e-17,
+    "S23": 1.3554196835453404e-21
+  },
+  "absolute_difference_MPa": {
+    "S11": 1.4948844909712378e-05,
+    "S22": -3.694534301756924e-05,
+    "S33": -9.288787841787993e-06,
+    "S12": -1.2159347534179688e-05,
+    "S13": -9.585194335276642e-17,
+    "S23": 1.3554196835453404e-21
+  },
+  "max_abs_component_difference_MPa": 3.694534301756924e-05,
+  "analytic_mises_MPa": 2.638484413446477,
+  "measured_mean_pointwise_mises_MPa": 2.638470312316577,
+  "mises_absolute_difference_MPa": 1.4101129900190301e-05,
+  "max_abs_spatial_deviation_any_component_MPa": 1.6487716148766733e-11,
+  "stress_std_components_MPa": {
+    "S11": 0.0,
+    "S22": 0.0,
+    "S33": 0.0,
+    "S12": 0.0,
+    "S13": 3.98767120142738e-12,
+    "S23": 3.4802810943428666e-12
+  },
+  "max_abs_sdv": 1.0706578877719835e-38,
+  "macro_error": 5.052424983649582e-13,
+  "periodic_equation_residual": 1.3642420526593924e-12,
+  "frames_including_initial": 3,
+  "tolerance_MPa": 0.002,
+  "uniformity_tolerance_MPa": 0.003,
+  "source_summary": "results/polycrystal_w5/patch_odb_summary.json",
+  "source_summary_sha256": "01f8e05237236164bdf715c755b8d40fa9c7312ed5eee5a1f554fb92668262ad",
+  "interpretation": "Uniform single-crystal orientation under small combined normal/shear periodic macro-gradient reproduces cubic Hookean stresses and spatially uniform fields. This validates elastic kinematics, periodic transfer, orientation convention and stress sign/units; it does not validate finite plastic accuracy."
+}

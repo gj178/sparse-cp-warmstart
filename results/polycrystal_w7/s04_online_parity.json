@@ -1,0 +1,27 @@
+{
+  "schema_version": "polycrystal_w7_s04_online_parity_v1",
+  "status": "passed_numerical_tolerance",
+  "model": "cubic_seed20261224",
+  "model_best_epoch": 154,
+  "rows_compared": 345600,
+  "fortran_log": {
+    "path": "results/polycrystal_w7/fortran_zeroshot_record.csv",
+    "rows": 345600,
+    "sha256": "4de27065a5117e94380ab14eecd50a0bc7fca780e14d265e413d3d8a4fd78878",
+    "abaqus_job": "w7rec",
+    "mode": "record",
+    "compiled_capacity_temporary_ce": 2000,
+    "completed_increments": 25,
+    "cutbacks": 1,
+    "errors": 0
+  },
+  "frame_conversion": "PyTorch crystal-frame output rotated to global with G^T d_crystal G to match Fortran logged delta",
+  "max_abs_component_difference_MPa": 6.708885112605145e-05,
+  "RMSE_component_difference_MPa": 7.969150371293479e-06,
+  "mean_abs_component_difference_MPa": 5.958101287143601e-06,
+  "pearson_all_logged_components": 0.9999999999987258,
+  "all_finite": true,
+  "engineering_tolerance_MPa": 0.0001,
+  "passes_1e_minus_4_MPa": true,
+  "interpretation": "Same frozen model weights compared between Abaqus-compiled Fortran online record output and CPU PyTorch replay on corresponding accepted inputs. The earlier mismatch was traced to a missing 0.5 factor in diagnostic Hencky strain extraction; after correcting it, max component difference is below 1e-4 MPa. This is parity, not prediction accuracy or speed."
+}

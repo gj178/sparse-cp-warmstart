@@ -1,0 +1,183 @@
+{
+  "schema_version": "polycrystal_w45_manifest_v1",
+  "artifacts": [
+    {
+      "path": "configs/polycrystal_w45_m04_periodic_paths.json",
+      "bytes": 6170,
+      "sha256": "4bfa7b51bb61c5dcfa2448d93bd2a89c7cb423d381f64e9024835bb62e305b0a"
+    },
+    {
+      "path": "configs/polycrystal_w45_m05_mesh_study.json",
+      "bytes": 3681,
+      "sha256": "1c0c73070f7c32a694bc15ab5b06860ee59685e4e4350ee4597a07f94c52165e"
+    },
+    {
+      "path": "experiments/polycrystal_w45/mesh/PC-W45-M05-RVE030-F24_PBC_TENSION.inp",
+      "bytes": 2351007,
+      "sha256": "1c86c61942786324b1634c4519071e4dcd0e23acf84537f84e1c5b78e3210b16"
+    },
+    {
+      "path": "experiments/polycrystal_w45/mesh/PC-W45-M05-RVE030-M18_PBC_TENSION.inp",
+      "bytes": 1083562,
+      "sha256": "e977a2ac5df8266193375e039b1e5adc0130fb0263c14199bfa49361cce3c173"
+    },
+    {
+      "path": "experiments/polycrystal_w45/periodic/W45_PBC_COMPRESSION_RVE030_C12.inp",
+      "bytes": 346958,
+      "sha256": "4bcf8b755c9f41c44045cf2feb8076ba66a6b38aa0b7479ff38ebf7269fbee0f"
+    },
+    {
+      "path": "experiments/polycrystal_w45/periodic/W45_PBC_NONPROP_CYCLE_RVE030_C12.inp",
+      "bytes": 347831,
+      "sha256": "20f75616668df41a55908053406259bb6b62b18b01833e3b7b0900aa84fc2070"
+    },
+    {
+      "path": "experiments/polycrystal_w45/periodic/W45_PBC_SHEAR_RVE030_C12.inp",
+      "bytes": 346921,
+      "sha256": "707ffbe1c6b9f5ab6be8d0c251dfc417cd8f295f338c498bcd9085b2319f4f08"
+    },
+    {
+      "path": "experiments/polycrystal_w45/periodic/W45_PBC_TENSION_RVE030_C12.inp",
+      "bytes": 347015,
+      "sha256": "9b4852ff3bd7c65edbfa9cbc8a79ca33b60fbdff2328484861f7553cd92c6919"
+    },
+    {
+      "path": "experiments/polycrystal_w45/state_ledger_scale/test_ledger_scale_w45.f90",
+      "bytes": 5946,
+      "sha256": "e650c52680d09bfc21a3439939b8e94859f8f242d283921f38e13fc21152d28d"
+    },
+    {
+      "path": "results/polycrystal_w45/abaqus_w45_run_summary.json",
+      "bytes": 10158,
+      "sha256": "75ddb921427bcaf9b0a99600142aabff18779a9afdbab2b121c34aafa07dbfbb"
+    },
+    {
+      "path": "results/polycrystal_w45/fig_w45_mesh_tension.pdf",
+      "bytes": 29752,
+      "sha256": "03ccc1000cb5ff8145c532456fe93f16c82171a43b303d50f1b431a452a6e3f8"
+    },
+    {
+      "path": "results/polycrystal_w45/fig_w45_mesh_tension.png",
+      "bytes": 281173,
+      "sha256": "6418dfe727dce5a2a832011ff45496c05cdefc493e586bd8d1d73f76bf37dbb5"
+    },
+    {
+      "path": "results/polycrystal_w45/m04_periodic_boundary_checks.json",
+      "bytes": 8031,
+      "sha256": "53ed5a19ae3fb8952dbcf610d9b0d000e19f5806f962bdd49be856f501fbc713"
+    },
+    {
+      "path": "results/polycrystal_w45/m04_periodic_specs_resolved.json",
+      "bytes": 19644,
+      "sha256": "9e8d4e2bd5e7708c8662cbee5d2f6d142cad94d829cb6e538b6b4d0334f969b5"
+    },
+    {
+      "path": "results/polycrystal_w45/m05_mesh_analysis.json",
+      "bytes": 14100,
+      "sha256": "c430ebda43497d60bb5bb8878d20edefae7fce7e465842193c52b8084967b596"
+    },
+    {
+      "path": "results/polycrystal_w45/m05_mesh_input_checks.json",
+      "bytes": 1961,
+      "sha256": "2634da8cca0c0658e1eadfe92dc3555466d8eed1ae4255f1638ccd39c6ae1493"
+    },
+    {
+      "path": "results/polycrystal_w45/m06_pool_seed_reservations.csv",
+      "bytes": 15192,
+      "sha256": "471639927731b6e9053d07d263ba09f9d388cf0bc14f55413b48fc90456f8080"
+    },
+    {
+      "path": "results/polycrystal_w45/m06_pool_seed_reservations.json",
+      "bytes": 51765,
+      "sha256": "d2d758fe05139d9c83279d08875705179459456e75a566dcac18c8133316a089"
+    },
+    {
+      "path": "results/polycrystal_w45/pbc_coarse30_compression_odb.json",
+      "bytes": 24329,
+      "sha256": "f8f86683bb2dc25182b254a338eba29a6eff351532c2c26fa2a867c72c7d86bb"
+    },
+    {
+      "path": "results/polycrystal_w45/pbc_coarse30_nonprop_odb.json",
+      "bytes": 40882,
+      "sha256": "e52e4d27a47da44ea7c86024d6f107e9c15cff3325c159106509c1fac4037180"
+    },
+    {
+      "path": "results/polycrystal_w45/pbc_coarse30_shear_odb.json",
+      "bytes": 24287,
+      "sha256": "143499cefd79952aa549ad31815d02081be89cc5ea0170c76ab6f8b746741aba"
+    },
+    {
+      "path": "results/polycrystal_w45/pbc_coarse30_tension_odb.json",
+      "bytes": 24200,
+      "sha256": "3b873fe9544263d6a9db5495f005e94979cfd1ef0700fa01ce771103e6d8f654"
+    },
+    {
+      "path": "results/polycrystal_w45/pbc_fine30_tension_odb.json",
+      "bytes": 24224,
+      "sha256": "79e8c58255af24208bf3a8dee512b10ec8322daba6dd6a0a46b16ecc8e8acc16"
+    },
+    {
+      "path": "results/polycrystal_w45/pbc_medium30_tension_odb.json",
+      "bytes": 24212,
+      "sha256": "6e0eeb6b672edac90b83cc72dd2090c0762b9c31f53b81ea3d6e0a0a7221d5d8"
+    },
+    {
+      "path": "results/polycrystal_w45/periodic_forest_N12_edges.csv",
+      "bytes": 10171,
+      "sha256": "2f94c1a2fa8dfa08182a92586871d1076d0f97da9cd3fff2688889def512741e"
+    },
+    {
+      "path": "results/polycrystal_w45/state_ledger_scale_smoke.json",
+      "bytes": 1636,
+      "sha256": "462afda7f5e0dd66e5b63b87d6a234fd52dac57a8c0f1e8a188ab38b58111c17"
+    },
+    {
+      "path": "results/polycrystal_w45/state_ledger_scale_smoke.txt",
+      "bytes": 436,
+      "sha256": "27658b0d2a821f89776c8000850629c291d692b7e898c0e54a0daf6855548ddf"
+    },
+    {
+      "path": "src_polycrystal/analyze_w45_mesh.py",
+      "bytes": 9726,
+      "sha256": "79000a901e41bcda38fbd00a194c8ebe5e3a8639fe12b5e4454bee5133574132"
+    },
+    {
+      "path": "src_polycrystal/build_w45.py",
+      "bytes": 15603,
+      "sha256": "d7a906a71056c48fe7d0fa6efcfb9611ea1a807fd968fe7ca89e1c6cad553bad"
+    },
+    {
+      "path": "src_polycrystal/extract_periodic_odb.py",
+      "bytes": 11614,
+      "sha256": "401fff523b783cd9ccd2653ec46ab25eb78ed7ff583ef8df7cf4488c52f1e1e0"
+    },
+    {
+      "path": "src_polycrystal/pool_reservations.py",
+      "bytes": 3415,
+      "sha256": "e1b633655f873910b9c1b535b2a5166cb43cdec97443ecb99669b154eff926d6"
+    },
+    {
+      "path": "src_polycrystal/summarize_w45_runs.py",
+      "bytes": 5300,
+      "sha256": "7076ba78f5f4d1798075f7701ad45f9fe6a412e816797e6e2cfad30a1347c5ef"
+    },
+    {
+      "path": "src_polycrystal/w45_figures.py",
+      "bytes": 4369,
+      "sha256": "4c831979b9dedb242a1b7ca3799720affbc485a5034dd1cf4448680f5b3e4072"
+    },
+    {
+      "path": "src_polycrystal/w4_periodic.py",
+      "bytes": 14226,
+      "sha256": "2684f2312d7309ba2f5a75c013b66089eca7bd7bb32f26261c3a7008a0c436e3"
+    },
+    {
+      "path": "tests/test_polycrystal_w45.py",
+      "bytes": 10667,
+      "sha256": "8f6a730297dd933f58130db503a23f213edc9138bbb3251142393e229238800f"
+    }
+  ],
+  "runtime": {
+    "python": "3.12.10"
+  }
+}

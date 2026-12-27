@@ -1,0 +1,45 @@
+{
+  "schema_version": "polycrystal_w8_fortran_assets_v1",
+  "kind": "poly_gru_ensemble5",
+  "normalizer_source": "data_polycrystal_w8/normalizer_d03_train_only_v1.json",
+  "normalizer_sha256": "5f5114ada02e2431a16b21e6ebc0879684602747b1132328a41e3418cbfab541",
+  "residual_normalizer_bin_sha256": "d34dbfe5c3019fd8305f9a33a06f54f5eff9498cada10b4ed34cce3e28857103",
+  "members": [
+    {
+      "fortran_index": 0,
+      "seed": 20261224,
+      "checkpoint": "models/polycrystal_w8/gru_poly_seed20261224/gru64.pt",
+      "checkpoint_sha256": "870d6e2116ba83683e830e67b4466114e6b544a35b450ec12d4418c44320d252",
+      "binary_sha256": "fd291e2822edc1a0bf2dba78889dbdadf7027b357332bbfdc9c74eaad778710b"
+    },
+    {
+      "fortran_index": 1,
+      "seed": 20261225,
+      "checkpoint": "models/polycrystal_w8/gru_poly_seed20261225/gru64.pt",
+      "checkpoint_sha256": "30361c608b924d81376a94453991a95c83d03022079f8b907be72bed9335bf23",
+      "binary_sha256": "8f7281229f62258c2d7ded580a42be748545f4e091b50f81a3dbb5e1fc279b90"
+    },
+    {
+      "fortran_index": 2,
+      "seed": 20261226,
+      "checkpoint": "models/polycrystal_w8/gru_poly_seed20261226/gru64.pt",
+      "checkpoint_sha256": "dcac0b7a3b9f20e92fde7b3bd3c7347e19534ffb8217dc3d8fe7aa2cca673079",
+      "binary_sha256": "4f7857c3f31ea2eafd67eacbcb078f4bed272f63d8bee81b2c04a1f214803c49"
+    },
+    {
+      "fortran_index": 3,
+      "seed": 20261227,
+      "checkpoint": "models/polycrystal_w8/gru_poly_seed20261227/gru64.pt",
+      "checkpoint_sha256": "0bee071967787dfceacbdd42a59187b9339fd88053ee7f97a517aa9dcdd97522",
+      "binary_sha256": "1fe16ff203f859e39983b4f1a7b9715980594724a3f5527e97df019bd6a2ee59"
+    },
+    {
+      "fortran_index": 4,
+      "seed": 20261228,
+      "checkpoint": "models/polycrystal_w8/gru_poly_seed20261228/gru64.pt",
+      "checkpoint_sha256": "8ec196a3b4277a66f2c2fbfed054eabdd6c2789b57849096ea5a7f2c82c5ab97",
+      "binary_sha256": "339b85dee33b4d7beb54813f04893eb10fdb04905e8eafac4fc42f3b31036662"
+    }
+  ],
+  "note": "Runtime Fortran streams five independently seeded polycrystal-trained GRU states; it is not the inherited single-cell ensemble."
+}

@@ -1,0 +1,9 @@
+{
+  "rve_id": "PC-RVE-CALIBRATION-A-001",
+  "job": "w8_calibration_001",
+  "elapsed_wall_s": 121.03934121131897,
+  "returncode": 0,
+  "raw_capture": "D:\\lunwen\\results\\polycrystal_w8\\raw\\PC-RVE-CALIBRATION-A-001.csv",
+  "raw_capture_bytes": 574387655,
+  "sta_sha256": "b33b5d32269c0e6b477c210026a6551b35341b2c4a0000cc7dad42cad5dd534f"
+}

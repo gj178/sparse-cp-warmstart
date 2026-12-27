@@ -1,0 +1,5 @@
+Stress accuracy alone does not predict Newton-solver utility.
+Classical base gives 7,594 of 8,078 iterations saved by sparse method vs persistence.
+Gated recurrence still computes; event-driven residuals skip inference.
+The residual adds 0.318% over a strong base with unresolved uncertainty.
+Neither benchmark proves wall-time or CPU-time acceleration.

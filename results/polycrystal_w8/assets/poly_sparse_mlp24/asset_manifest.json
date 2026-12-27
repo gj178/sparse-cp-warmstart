@@ -1,0 +1,17 @@
+{
+  "schema_version": "polycrystal_w8_fortran_assets_v1",
+  "kind": "poly_sparse_mlp24",
+  "hidden": 24,
+  "seed": 20261226,
+  "checkpoint": "models/polycrystal_w8/sparse_mlp24_seed20261226.pt",
+  "checkpoint_sha256": "ec1a814aeba419b63321109fdd869094372e14dde139b718100b86b24271173a",
+  "mlp_model_bin_sha256": "09101617f5f7158e9be27d0067c97199cad5eb04a004691b139b9c82389be2bf",
+  "normalizer_sha256": "5f5114ada02e2431a16b21e6ebc0879684602747b1132328a41e3418cbfab541",
+  "residual_normalizer_bin_sha256": "d34dbfe5c3019fd8305f9a33a06f54f5eff9498cada10b4ed34cce3e28857103",
+  "streaming_order": [
+    "fc1.weight[24,30] row-major",
+    "fc1.bias[24]",
+    "fc2.weight[6,24] row-major",
+    "fc2.bias[6]"
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "schema_version": "polycrystal_w10_d07_power_plan_v1",
+  "status": "pilot_variance_and_proposed_final_replication_pending_R3",
+  "independent_unit": "whole RVE; four paths are paired fixed conditions within an RVE, model seeds are nested",
+  "paired_local_newton_pilot": [
+    {
+      "rve": "calibration_W5_RVE",
+      "method": "five_GRU64_unconditional",
+      "cold_five_logged_work": 4646879,
+      "hybrid_work": 3743632,
+      "paired_difference": -903247,
+      "relative_change": -0.19437712925169776
+    },
+    {
+      "rve": "final001_W5_RVE",
+      "method": "five_GRU64_unconditional",
+      "cold_five_logged_work": 4509059,
+      "hybrid_work": 3635793,
+      "paired_difference": -873266,
+      "relative_change": -0.19366923342542203
+    },
+    {
+      "rve": "calibration_W9_GRU32",
+      "method": "compact_GRU32_once_cache_silent",
+      "cold_five_logged_work": 4646879,
+      "hybrid_work": 3846334,
+      "paired_difference": -800545,
+      "relative_change": -0.17227584363612652
+    }
+  ],
+  "same_method_two_RVE_pilot": {
+    "pairs": [
+      {
+        "rve": "calibration_W5_RVE",
+        "method": "five_GRU64_unconditional",
+        "cold_five_logged_work": 4646879,
+        "hybrid_work": 3743632,
+        "paired_difference": -903247,
+        "relative_change": -0.19437712925169776
+      },
+      {
+        "rve": "final001_W5_RVE",
+        "method": "five_GRU64_unconditional",
+        "cold_five_logged_work": 4509059,
+        "hybrid_work": 3635793,
+        "paired_difference": -873266,
+        "relative_change": -0.19366923342542203
+      }
+    ],
+    "mean_difference": -888256.5,
+    "sd_difference_ddof1": 21199.768406753883,
+    "cv_of_difference": 0.02386671913659386,
+    "warning": "Only two independent RVE implementations and one method; SD and CV are highly uncertain and are not a confirmatory variance estimate."
+  },
+  "conservative_planning_target": {
+    "independent_rves_per_final_texture_path_stratum": 10,
+    "basis": "Carry W6 provisional minimum 10 to tolerate pilot CV underestimation; do not reduce n merely because two RVE local-work differences look similar.",
+    "same_ten_RVE_blocks": "Use the same ten independent RVEs for all four fixed path conditions with paired within-RVE path contrasts; do not count 10x4 path blocks as 40 independent RVE draws.",
+    "projected_paired_difference_ci95_halfwidth_using_pilot_sd": 15165.400735124818,
+    "warnings": [
+      "projection assumes SD from two RVEs is applicable",
+      "it addresses local Newton mechanism only, not CPU/wall engineering endpoint"
+    ]
+  },
+  "engineering_endpoint": {
+    "observed_W9_final002": {
+      "off_cpu_s": 25,
+      "optimized_cpu_s": 26,
+      "difference_cpu_s": 1,
+      "off_wall_s": 30,
+      "optimized_wall_s": 29,
+      "difference_wall_s": -1
+    },
+    "power_status": "not estimable as a positive effect: observed CPU effect is near zero/slightly adverse and only one paired RVE; must never select n from a favourable single wall-time difference.",
+    "planned_measurement": "After S06, alternate repeated off/optimized pairs within each final RVE, report paired mean difference and 95% CI across whole RVE; analysis CPU primary engineering endpoint, wall time co-primary only on frozen production mesh/hardware."
+  },
+  "final_pool_gap": {
+    "M06_final_A_uniform_total": 10,
+    "already_opened_not_confirmatory": [
+      "PC-RVE-FINAL-A-001",
+      "PC-RVE-FINAL-A-002"
+    ],
+    "remaining_unopened_A_uniform": 8,
+    "required_if_target10": 10,
+    "additional_preoutcome_A_uniform_RVEs_needed": 2,
+    "action": "Register and R3-sign at least two fresh A-uniform final RVE seeds before any of their outcomes; do not recycle A001/A002. Texture B remains out of confirmatory scope unless trained and separately powered."
+  },
+  "W6_implementation_variance_reference": {
+    "generalized_axial_reaction": {
+      "pilot_cv": 0.0374307621575065,
+      "n_for_3pct_relative_halfwidth": 9
+    },
+    "mean_S11_MPa": {
+      "pilot_cv": 0.037418708122001376,
+      "n_for_3pct_relative_halfwidth": 9
+    },
+    "mean_mises_MPa": {
+      "pilot_cv": 0.0336106129390728,
+      "n_for_3pct_relative_halfwidth": 8
+    },
+    "p95_mises_MPa": {
+      "pilot_cv": 0.022883697445763136,
+      "n_for_3pct_relative_halfwidth": 4
+    },
+    "p99_mises_MPa": {
+      "pilot_cv": 0.01902753153779842,
+      "n_for_3pct_relative_halfwidth": 4
+    },
+    "mean_abs_sdv": {
+      "pilot_cv": 0.03055966945425757,
+      "n_for_3pct_relative_halfwidth": 7
+    }
+  },
+  "R3_decision": {
+    "reviewer": null,
+    "decision": "pending",
+    "date": null
+  }
+}

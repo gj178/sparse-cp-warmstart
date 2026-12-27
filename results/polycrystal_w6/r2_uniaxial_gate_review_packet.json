@@ -1,0 +1,177 @@
+{
+  "schema_version": "polycrystal_w6_r2_uniaxial_gate_review_packet_v1",
+  "gate_id": "GRID30-UNIAXIAL-MACRO-STRESS-R2-PROPOSAL-V2",
+  "official_status": "pending_R2_R3_signature_no_official_pass",
+  "config": "configs/polycrystal_w6_uniaxial_gate_proposal.json",
+  "config_sha256": "71778eec81fc5c73edb2608355683ee62def7712f787ac083f1c2b38bd583d1b",
+  "evidence_sha256": "346d53a57eb6dff2029f6bd38a60de6173e912ec3b59a3f82326755bd6cf8288",
+  "provenance_warning": "Thresholds were proposed after observing W6 pilot differences. They are a review draft, not preregistered or signed. Independent RVE CV is comparable to or larger than some errors; R2/R3 should decide mesh gate jointly with sampling design.",
+  "W5_old_gate_not_applicable_without_review": "Old thresholds were fitted to fixed-lateral-contraction path; applying 0.25% global reaction threshold here would reject medium (1.118%). R2 must explicitly revise/supersede rather than silently switch.",
+  "evaluations": {
+    "coarse": {
+      "rows": [
+        {
+          "metric": "final_generalized_axial_reaction",
+          "observed_abs_relative_percent": 2.668317795082875,
+          "threshold_abs_relative_percent": 1.5,
+          "pass_if_signed": false,
+          "between_RVE_cv_percent": 3.74307621575065
+        },
+        {
+          "metric": "mean_S11_MPa",
+          "observed_abs_relative_percent": 2.667399978874818,
+          "threshold_abs_relative_percent": 1.5,
+          "pass_if_signed": false,
+          "between_RVE_cv_percent": 3.741870812200138
+        },
+        {
+          "metric": "mean_mises_MPa",
+          "observed_abs_relative_percent": 3.0780001473614815,
+          "threshold_abs_relative_percent": 2.0,
+          "pass_if_signed": false,
+          "between_RVE_cv_percent": 3.3610612939072797
+        },
+        {
+          "metric": "std_mises_MPa",
+          "observed_abs_relative_percent": 2.389091737426763,
+          "threshold_abs_relative_percent": 2.0,
+          "pass_if_signed": false,
+          "between_RVE_cv_percent": 4.500717928695819
+        },
+        {
+          "metric": "p95_mises_MPa",
+          "observed_abs_relative_percent": 2.709221270857043,
+          "threshold_abs_relative_percent": 1.75,
+          "pass_if_signed": false,
+          "between_RVE_cv_percent": 2.288369744576314
+        },
+        {
+          "metric": "p99_mises_MPa",
+          "observed_abs_relative_percent": 0.9347208156756492,
+          "threshold_abs_relative_percent": 1.0,
+          "pass_if_signed": true,
+          "between_RVE_cv_percent": 1.902753153779842
+        },
+        {
+          "metric": "max_mises_MPa",
+          "observed_abs_relative_percent": 8.323124034779038,
+          "threshold_abs_relative_percent": 6.0,
+          "pass_if_signed": false,
+          "between_RVE_cv_percent": 2.022060236461238
+        },
+        {
+          "metric": "mean_abs_sdv",
+          "observed_abs_relative_percent": 1.46151242844057,
+          "threshold_abs_relative_percent": 1.0,
+          "pass_if_signed": false,
+          "between_RVE_cv_percent": 3.055966945425757
+        },
+        {
+          "metric": "max_abs_sdv",
+          "observed_abs_relative_percent": 24.342051437695467,
+          "threshold_abs_relative_percent": 12.0,
+          "pass_if_signed": false,
+          "between_RVE_cv_percent": 3.485117807824377
+        }
+      ],
+      "all_pass_if_signed": false,
+      "failed_metrics": [
+        "final_generalized_axial_reaction",
+        "mean_S11_MPa",
+        "mean_mises_MPa",
+        "std_mises_MPa",
+        "p95_mises_MPa",
+        "max_mises_MPa",
+        "mean_abs_sdv",
+        "max_abs_sdv"
+      ]
+    },
+    "medium": {
+      "rows": [
+        {
+          "metric": "final_generalized_axial_reaction",
+          "observed_abs_relative_percent": 1.1182315471917503,
+          "threshold_abs_relative_percent": 1.5,
+          "pass_if_signed": true,
+          "between_RVE_cv_percent": 3.74307621575065
+        },
+        {
+          "metric": "mean_S11_MPa",
+          "observed_abs_relative_percent": 1.1178172363072614,
+          "threshold_abs_relative_percent": 1.5,
+          "pass_if_signed": true,
+          "between_RVE_cv_percent": 3.741870812200138
+        },
+        {
+          "metric": "mean_mises_MPa",
+          "observed_abs_relative_percent": 1.397960467357784,
+          "threshold_abs_relative_percent": 2.0,
+          "pass_if_signed": true,
+          "between_RVE_cv_percent": 3.3610612939072797
+        },
+        {
+          "metric": "std_mises_MPa",
+          "observed_abs_relative_percent": 1.1186420146975573,
+          "threshold_abs_relative_percent": 2.0,
+          "pass_if_signed": true,
+          "between_RVE_cv_percent": 4.500717928695819
+        },
+        {
+          "metric": "p95_mises_MPa",
+          "observed_abs_relative_percent": 1.2276503565954222,
+          "threshold_abs_relative_percent": 1.75,
+          "pass_if_signed": true,
+          "between_RVE_cv_percent": 2.288369744576314
+        },
+        {
+          "metric": "p99_mises_MPa",
+          "observed_abs_relative_percent": 0.7848354237701916,
+          "threshold_abs_relative_percent": 1.0,
+          "pass_if_signed": true,
+          "between_RVE_cv_percent": 1.902753153779842
+        },
+        {
+          "metric": "max_mises_MPa",
+          "observed_abs_relative_percent": 4.558023123643773,
+          "threshold_abs_relative_percent": 6.0,
+          "pass_if_signed": true,
+          "between_RVE_cv_percent": 2.022060236461238
+        },
+        {
+          "metric": "mean_abs_sdv",
+          "observed_abs_relative_percent": 0.6373284235002608,
+          "threshold_abs_relative_percent": 1.0,
+          "pass_if_signed": true,
+          "between_RVE_cv_percent": 3.055966945425757
+        },
+        {
+          "metric": "max_abs_sdv",
+          "observed_abs_relative_percent": 10.313707616989443,
+          "threshold_abs_relative_percent": 12.0,
+          "pass_if_signed": true,
+          "between_RVE_cv_percent": 3.485117807824377
+        }
+      ],
+      "all_pass_if_signed": true,
+      "failed_metrics": []
+    }
+  },
+  "medium_would_pass_all_if_signed": true,
+  "coarse_would_fail_metrics_if_signed": [
+    "final_generalized_axial_reaction",
+    "mean_S11_MPa",
+    "mean_mises_MPa",
+    "std_mises_MPa",
+    "p95_mises_MPa",
+    "max_mises_MPa",
+    "mean_abs_sdv",
+    "max_abs_sdv"
+  ],
+  "independent_RVE_context": "Between-RVE CV for global reaction 3.74%, mean Mises 3.36%, p99 1.90% exceeds medium-vs-fine differences; a mesh gate certifies discretization for a fixed RVE, not representativeness or generalization.",
+  "R2_signature": {
+    "reviewer": null,
+    "decision": "pending",
+    "date": null,
+    "approved_sha256": null
+  }
+}

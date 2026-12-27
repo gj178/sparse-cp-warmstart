@@ -1,0 +1,152 @@
+{
+  "schema_version": "polycrystal_w16_path_routed_experts_newton_v1",
+  "status": "calibration_only_all_four_paths_complete",
+  "rows": [
+    {
+      "path": "tension",
+      "expert": "W16 path-specific compact GRU32 best validation seed",
+      "seed": 20261224,
+      "off": {
+        "label": "w8_cal_off",
+        "cpu_s": 26.0,
+        "wall_s": 31.0,
+        "global_iters": 42,
+        "cutbacks": 1,
+        "local_work": null,
+        "used_fraction": null
+      },
+      "record": {
+        "label": "cal_tension_path32_record",
+        "cpu_s": 34.0,
+        "wall_s": 38.0,
+        "global_iters": 42,
+        "cutbacks": 1,
+        "local_work": 4646879,
+        "used_fraction": 0.0
+      },
+      "hybrid": {
+        "label": "cal_tension_path32_hybrid",
+        "cpu_s": 33.0,
+        "wall_s": 37.0,
+        "global_iters": 42,
+        "cutbacks": 1,
+        "local_work": 4184317,
+        "used_fraction": 1.0
+      },
+      "local_change_percent": -9.954251014498118
+    },
+    {
+      "path": "compression",
+      "expert": "W16 path-specific compact GRU32 best validation seed",
+      "seed": 20261228,
+      "off": {
+        "label": "cal_compression_off",
+        "cpu_s": 26.0,
+        "wall_s": 30.0,
+        "global_iters": 42,
+        "cutbacks": 1,
+        "local_work": null,
+        "used_fraction": null
+      },
+      "record": {
+        "label": "cal_compression_path32_record",
+        "cpu_s": 34.0,
+        "wall_s": 38.0,
+        "global_iters": 42,
+        "cutbacks": 1,
+        "local_work": 4654561,
+        "used_fraction": 0.0
+      },
+      "hybrid": {
+        "label": "cal_compression_path32_hybrid",
+        "cpu_s": 33.0,
+        "wall_s": 37.0,
+        "global_iters": 42,
+        "cutbacks": 1,
+        "local_work": 4191290,
+        "used_fraction": 1.0
+      },
+      "local_change_percent": -9.953054648977638
+    },
+    {
+      "path": "shear",
+      "expert": "W16 path-specific compact GRU32 best validation seed",
+      "seed": 20261225,
+      "off": {
+        "label": "cal_shear_off",
+        "cpu_s": 22.0,
+        "wall_s": 25.0,
+        "global_iters": 35,
+        "cutbacks": 1,
+        "local_work": null,
+        "used_fraction": null
+      },
+      "record": {
+        "label": "cal_shear_path32_record",
+        "cpu_s": 31.0,
+        "wall_s": 34.0,
+        "global_iters": 35,
+        "cutbacks": 1,
+        "local_work": 3779288,
+        "used_fraction": 0.0
+      },
+      "hybrid": {
+        "label": "cal_shear_path32_hybrid",
+        "cpu_s": 30.0,
+        "wall_s": 33.0,
+        "global_iters": 35,
+        "cutbacks": 1,
+        "local_work": 3511099,
+        "used_fraction": 1.0
+      },
+      "local_change_percent": -7.096283744451336
+    },
+    {
+      "path": "nonprop",
+      "expert": "W14 five-student ensemble alpha0.25 + pre-inference mean-abs-SDV gate",
+      "off": {
+        "label": "cal_nonprop_off",
+        "cpu_s": 50.0,
+        "wall_s": 59.0,
+        "global_iters": 83,
+        "cutbacks": 1,
+        "local_work": null,
+        "used_fraction": null
+      },
+      "record": {
+        "label": "cal_nonprop_distill5_record",
+        "cpu_s": 80.0,
+        "wall_s": 88.0,
+        "global_iters": 83,
+        "cutbacks": 1,
+        "local_work": 10235377,
+        "used_fraction": 0.0
+      },
+      "hybrid": {
+        "label": "cal_nonprop_distill5_hybrid_pre000478_a025",
+        "cpu_s": 64.0,
+        "wall_s": 72.0,
+        "global_iters": 83,
+        "cutbacks": 1,
+        "local_work": 10146098,
+        "used_fraction": 0.25
+      },
+      "local_change_percent": -0.872259028661084
+    }
+  ],
+  "summary": {
+    "all_four_paths_positive_local_work": true,
+    "global_iterations_unchanged_all": true,
+    "cutbacks_all_one": true,
+    "engineering_cpu_net_gain": false
+  },
+  "decision": {
+    "candidate": "known-path routed compact experts: tension seed20261224, compression seed20261228, shear seed20261225; nonprop damped+pre-gated ensemble fallback",
+    "local_mechanism": "positive all four: about -7 to -10 pct ordinary paths and -0.87 pct nonprop",
+    "engineering": "CPU remains above predictor-off on every path: +7,+7,+8,+14 s respectively",
+    "E01_final_freeze": false,
+    "E02_final_run": false,
+    "reason": "No final RVE opened; production repeated silent timing still required and current nonfinal CPU does not show net gain."
+  },
+  "scope": "Calibration real Abaqus paired record/hybrid; non-silent diagnostic logs in predictor jobs; path label selects expert; no production/final claim."
+}

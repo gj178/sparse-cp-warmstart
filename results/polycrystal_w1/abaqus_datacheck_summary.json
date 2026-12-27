@@ -1,0 +1,60 @@
+{
+  "schema_version": "polycrystal_w1_solver_validation_v1",
+  "status": "passed_both_orientation_candidates",
+  "date_local": "2026-12-27",
+  "deck": {
+    "path": "experiments/polycrystal_w1/rve30/PC-W1-RVE30-001_C3D8_10x10x10.inp",
+    "sha256": "5142bd48d8b149f4b8069586090480a351ffbdd2db0b2ad99532eb9b92d641f5"
+  },
+  "solver": {
+    "name": "Abaqus/Standard 2024",
+    "fortran_compiler": "Intel Fortran Classic 2021.13.1.20240703",
+    "user_subroutine": "licensed local experiments/corrected_online_v2/OXFORD-UMAT.f with its local modules; no vendor source was copied into public outputs",
+    "job": "w1_rve30_finalA",
+    "mode": "interactive datacheck, cpus=1"
+  },
+  "observed": {
+    "abaqus_job_completed": true,
+    "analysis_input_file_processor_completed": true,
+    "user_subroutine_compiled_and_linked": true,
+    "datacheck_analysis_stage_reached": true,
+    "reported_elements": 1000,
+    "reported_nodes": 1331,
+    "reported_user_nodes": 1331,
+    "reported_model_variables": 3993,
+    "reported_datacheck_wallclock_s": 0,
+    "reported_datacheck_total_cpu_s": 0.0,
+    "mechanical_step_time_completed": 0.0,
+    "abaqus_or_model_errors": 0
+  },
+  "second_orientation_candidate_run": {
+    "orientation_set": "B_weak_cube30",
+    "job": "w1_rve30_finalB",
+    "deck": {
+      "path": "experiments/polycrystal_w1/rve30/PC-W1-RVE30-001_B_weak_cube30_C3D8_10x10x10.inp",
+      "sha256": "18b85ab88713eff182f4a8895f3e7217a85d77c44574ccd1bd4d3fb1e7b2a788"
+    },
+    "abaqus_job_completed": true,
+    "analysis_input_file_processor_completed": true,
+    "user_subroutine_compiled_and_linked": true,
+    "datacheck_analysis_stage_reached": true,
+    "reported_elements": 1000,
+    "reported_nodes": 1331,
+    "reported_user_nodes": 1331,
+    "reported_model_variables": 3993,
+    "reported_datacheck_wallclock_s": 0,
+    "reported_datacheck_total_cpu_s": 0.1,
+    "mechanical_step_time_completed": 0.0,
+    "abaqus_or_model_errors": 0
+  },
+  "interpretation": "Abaqus accepted the node/element topology, 30 grain element sets and solid sections, 30 material tables per candidate with DEPVAR=12, six-property UMAT declarations, and the neutral input-processing step for both orientation sets. Compiler-deprecation and linker CRT notices were emitted; no model or input error was emitted in either passing run.",
+  "limits": "These are input/datacheck results only. The neutral step has no load and no boundary condition; no mechanical response, material update accuracy, convergence, or runtime claim follows from this validation.",
+  "local_log_hashes": {
+    "w1_rve30_finalA.console.log": "f74d3c7d399e68a3924269aa61f47fa64ca3d7685a8403d60d3e00d6602c9ade",
+    "w1_rve30_finalA.dat": "aad389855fa4d061c4bd96fc6865a3a8dffc856b7040fa543595b01468f7210e",
+    "w1_rve30_finalA.msg": "76b22df6cd74ccfda69a91fd7489f57676492a8a258d12d8b46e7767b3e597c9",
+    "w1_rve30_finalB.console.log": "e124183d712c8454163d0e6aaf94689dbf17c2b4ed574723e66c44ed0e4511d2",
+    "w1_rve30_finalB.dat": "842bedd2bb28bd6c88da8e12efbb156f963aabb389643206fda87d8db2db03ad",
+    "w1_rve30_finalB.msg": "f654d14d9b2dc1bc0480950374f4acbcfac38cd3d1073c6ca410c9ea397055a9"
+  }
+}

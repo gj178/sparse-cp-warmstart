@@ -1,0 +1,72 @@
+{
+  "schema_version": "polycrystal_w15_calibration_newton_diagnostic_v1",
+  "status": "complete_calibration_only_no_final_freeze",
+  "rows": [
+    {
+      "path": "tension",
+      "expert": "inherited_single",
+      "record_local": 4646879,
+      "hybrid_local": 4582487,
+      "local_change_percent": -1.3857042544038698,
+      "record_cpu_s": 37.0,
+      "hybrid_cpu_s": 37.0,
+      "record_global_iters": 42,
+      "hybrid_global_iters": 42,
+      "record_cutbacks": 1,
+      "hybrid_cutbacks": 1,
+      "hybrid_final_stress_max_abs_diff_MPa": 3.814697265625e-06
+    },
+    {
+      "path": "compression",
+      "expert": "inherited_single",
+      "record_local": 4654561,
+      "hybrid_local": 4545166,
+      "local_change_percent": -2.35027535357255,
+      "record_cpu_s": 37.0,
+      "hybrid_cpu_s": 38.0,
+      "record_global_iters": 42,
+      "hybrid_global_iters": 42,
+      "record_cutbacks": 1,
+      "hybrid_cutbacks": 1,
+      "hybrid_final_stress_max_abs_diff_MPa": 3.814697272730427e-06
+    },
+    {
+      "path": "shear",
+      "expert": "inherited_single",
+      "record_local": 3779288,
+      "hybrid_local": 3683953,
+      "local_change_percent": -2.5225650969177265,
+      "record_cpu_s": 33.0,
+      "hybrid_cpu_s": 33.0,
+      "record_global_iters": 35,
+      "hybrid_global_iters": 35,
+      "record_cutbacks": 1,
+      "hybrid_cutbacks": 1,
+      "hybrid_final_stress_max_abs_diff_MPa": 3.814697265625e-06
+    },
+    {
+      "path": "nonprop",
+      "expert": "distill5",
+      "record_local": 10235377,
+      "hybrid_local": 10966572,
+      "local_change_percent": 7.14380134703392,
+      "record_cpu_s": 80.0,
+      "hybrid_cpu_s": 78.0,
+      "record_global_iters": 83,
+      "hybrid_global_iters": 83,
+      "record_cutbacks": 1,
+      "hybrid_cutbacks": 1,
+      "hybrid_final_stress_max_abs_diff_MPa": 3.814697265625e-06
+    }
+  ],
+  "decision": {
+    "G13_unified_student": "not_passed",
+    "path_routed_validation_mixture": "validation_only_explicit_known_path_label",
+    "calibration_real_newton_local_utility": "not demonstrated: inherited single gives -1.39 to -2.52 pct on tension/compression/shear; W14 distill5 increases nonprop local work +7.14 pct",
+    "engineering_gain": "none: no global Newton/cutback reduction and CPU record vs hybrid not improved consistently",
+    "E01_final_protocol_frozen": false,
+    "E02_new_final_outcomes_run": false,
+    "reason": "Gate failed and calibration real Newton does not support routed hybrid; do not proceed to final A003+ or proposed A011/A012."
+  },
+  "scope": "Calibration-only paired record vs hybrid real Abaqus; non-silent diagnostic logs included in CPU; path label selects expert; no production speed claim."
+}

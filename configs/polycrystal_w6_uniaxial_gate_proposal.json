@@ -1,0 +1,21 @@
+{
+  "schema_version": "polycrystal_w6_uniaxial_gate_proposal_v1",
+  "gate_id": "GRID30-UNIAXIAL-MACRO-STRESS-R2-PROPOSAL-V2",
+  "status": "post_observation_R2_review_packet_pending_signature",
+  "supersedes_for_new_uniaxial_path": "W5 fixed-lateral-contraction proposal is path-specific and must not be silently reused; see results/polycrystal_w6/r2_uniaxial_gate_review_packet.json",
+  "evidence": "results/polycrystal_w6/uniaxial_validation_analysis.json",
+  "scope": "Fixed R0 implementation, 30 grains, new periodic uniaxial macro-stress tension at N=12/18/24; medium candidate compared with fine. RVE-to-RVE generalization not implied.",
+  "R2_signature": {"reviewer":null,"decision":"pending","date":null,"approved_sha256":null},
+  "requirements": [
+    {"metric":"final_generalized_axial_reaction","threshold_abs_relative_percent":1.5},
+    {"metric":"mean_S11_MPa","threshold_abs_relative_percent":1.5},
+    {"metric":"mean_mises_MPa","threshold_abs_relative_percent":2.0},
+    {"metric":"std_mises_MPa","threshold_abs_relative_percent":2.0},
+    {"metric":"p95_mises_MPa","threshold_abs_relative_percent":1.75},
+    {"metric":"p99_mises_MPa","threshold_abs_relative_percent":1.0},
+    {"metric":"max_mises_MPa","threshold_abs_relative_percent":6.0},
+    {"metric":"mean_abs_sdv","threshold_abs_relative_percent":1.0},
+    {"metric":"max_abs_sdv","threshold_abs_relative_percent":12.0}
+  ],
+  "provenance_warning": "Thresholds were proposed after observing W6 pilot differences. They are a review draft, not preregistered or signed. Independent RVE CV is comparable to or larger than some errors; R2/R3 should decide mesh gate jointly with sampling design."
+}

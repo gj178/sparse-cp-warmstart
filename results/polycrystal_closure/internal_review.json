@@ -1,0 +1,22 @@
+{
+  "schema_version": "polycrystal_w19_internal_review_v2",
+  "classification_proposed": "method and local-utility positive; engineering end-to-end boundary",
+  "human_signatures": {
+    "R2_mechanics": "pending",
+    "R3_statistics_ML": "pending",
+    "R4_scope": "pending"
+  },
+  "checks": {
+    "claim_ledger_complete": true,
+    "figures_have_source_data": true,
+    "no_new_final_RVE_opened": true,
+    "global_not_claimed_without_iteration_reduction": true,
+    "seeds_not_counted_as_independent_RVE": true,
+    "timing_not_generalized_beyond_one_RVE": true,
+    "matched_w16_candidate_identity_verified": true,
+    "nonsilent_and_silent_cost_separated": true,
+    "S06_restart_fault_stress": "not_complete_disclosed",
+    "production_mesh_parallel_claim": "not_made"
+  },
+  "release_status": "internal_release_candidate_not_external_publication"
+}

@@ -1,0 +1,9 @@
+{
+  "rve_id": "PC-RVE-TRAIN-A-002",
+  "path_key": "shear",
+  "job": "w12_TRAIN_A_002__shear",
+  "elapsed_wall_s": 119.54841470718384,
+  "raw_bytes": 574387655,
+  "raw_sha256": "c1088c5b4f6f18270e73d19db1f7e7898ef3ddd2f04bf51a1e152202c558bd77",
+  "sta_sha256": "3f595da2a51a8b4e4c3b94889881d03d11d751121f13880a4d2ab3482eb849ef"
+}

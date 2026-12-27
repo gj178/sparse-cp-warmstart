@@ -1,0 +1,9 @@
+{
+  "rve_id": "PC-RVE-TRAIN-A-002",
+  "path_key": "nonprop",
+  "job": "w12_TRAIN_A_002__nonprop",
+  "elapsed_wall_s": 163.9326093196869,
+  "raw_bytes": 1033996775,
+  "raw_sha256": "cfa9a65ac6b9e61b75b167c5824c95ae9fe4a4ecbf02047717757661c2f85381",
+  "sta_sha256": "871dae08fa58caf4d1754fa935f5677fc6467e2068521e088163d02cf04be7e3"
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": "polycrystal_s02_w3_fortran_contract_smoke_v1",
+  "status": "passed",
+  "compiler": "Intel Fortran Classic ifort (Windows x64)",
+  "compile_flags": [
+    "/standard-semantics",
+    "/Od",
+    "/traceback",
+    "/check:all",
+    "/libs:dll"
+  ],
+  "compiler_returncode": 0,
+  "smoke_returncode": 0,
+  "case_groups_passed": 5,
+  "pass_lines": [
+    "PASS required_keys_initial_accept_and_generation=1",
+    "PASS missing_required_key_is_atomic_and_retryable",
+    "PASS completed_required_keys_accept_in_same_attempt",
+    "PASS wrong_or_closed_required_accept_does_not_mutate",
+    "PASS required_key_present_but_invalid_is_quarantined_atomically"
+  ],
+  "output_text": "results/polycrystal_w3/state_contract_fortran_smoke.txt",
+  "output_sha256": "259ac3a5f6e08eeed08bfa0de45b506433e2ecb0ae98ed3c0a7564ae7b2126f3",
+  "sources": {
+    "w2_ledger": "experiments/polycrystal_w2/state_ledger/ip_state_ledger.f90",
+    "w2_ledger_sha256": "ed87089eeac99a4b409f7d70bd3e6902fbf41d11599415fa6f0574b0d6ba8453",
+    "w3_extension": "experiments/polycrystal_w3/state_ledger_contract/ip_state_ledger_w3.f90",
+    "w3_extension_sha256": "ad5e4753049f38ea55003f1763c7ccb2da367a9ce0d6b486c8ae744ba14c1500",
+    "w3_test": "experiments/polycrystal_w3/state_ledger_contract/test_state_ledger_w3.f90",
+    "w3_test_sha256": "b00d35015607f5b312fb004d76ac684252fa184b87bfde1c045fbee2a9633a70"
+  },
+  "scope": "Adds atomic required-key coverage precondition to the project-owned W2 sparse ledger. Missing required keys leave generation, committed state, staged candidates, and active token unchanged. Does not yet implement restart serialization, hash indexing, logging, concurrency, or UMAT integration."
+}

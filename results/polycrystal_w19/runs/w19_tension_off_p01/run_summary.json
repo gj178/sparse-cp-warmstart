@@ -1,0 +1,19 @@
+{
+  "schema_version": "polycrystal_w19_matched_silent_run_v1",
+  "label": "w19_tension_off_p01",
+  "path_key": "tension",
+  "mode": "off",
+  "candidate": "precompiled predictor off",
+  "success": true,
+  "order_in_pair": null,
+  "elapsed_process_wall_s": 42.66062021255493,
+  "abaqus_solver_summary": {
+    "completed_increments": 25,
+    "cutbacks": 1,
+    "global_newton_iterations_including_contact": 42,
+    "equation_solves": 42,
+    "user_cpu_s": 24.0,
+    "total_cpu_s": 25.0,
+    "wallclock_reported_s": 30.0
+  }
+}

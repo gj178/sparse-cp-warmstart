@@ -1,0 +1,156 @@
+{
+  "schema_version": "polycrystal_w12_d09_registry_v1",
+  "status": "four_paths_four_active_roles_complete",
+  "records": [
+    {
+      "rve_id": "PC-RVE-TRAIN-A-001",
+      "role": "train",
+      "path_key": "tension",
+      "family": "uniaxial_macro_stress_tension",
+      "trajectory_id": "PC-RVE-TRAIN-A-001",
+      "hdf5": "data_polycrystal_w8/train/PC-RVE-TRAIN-A-001-UNIAXIAL-accepted-v1.h5",
+      "sha256": "eb5d984ded89fe311ff7798d76d222eb186037a45c4a5f9df28cbe14eee72a2c"
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-001",
+      "role": "train",
+      "path_key": "compression",
+      "family": "uniaxial_macro_stress_compression",
+      "trajectory_id": "PC-RVE-TRAIN-A-001__W5_UNIAXIAL_COMPRESSION",
+      "hdf5": "data_polycrystal_w10/multipath/PC-RVE-TRAIN-A-001__W5_UNIAXIAL_COMPRESSION-accepted-v1.h5",
+      "sha256": "1924b85b048db033f08a98f36ff80d4a79ab0caecdfdf4d110d86eecc655717d"
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-001",
+      "role": "train",
+      "path_key": "shear",
+      "family": "shear",
+      "trajectory_id": "PC-RVE-TRAIN-A-001__shear",
+      "hdf5": "data_polycrystal_w12/multipath/PC-RVE-TRAIN-A-001__shear-accepted-v1.h5",
+      "sha256": "98fac2c75ede2917aae01467d3cf7b4c97b169e52fc87b49bfda6b2959b76874"
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-001",
+      "role": "train",
+      "path_key": "nonprop",
+      "family": "nonproportional_cyclic",
+      "trajectory_id": "PC-RVE-TRAIN-A-001__nonprop",
+      "hdf5": "data_polycrystal_w12/multipath/PC-RVE-TRAIN-A-001__nonprop-accepted-v1.h5",
+      "sha256": "2b705a000ac1eb7ed9e79797936f2fcd8db337f77485536115194119dd9f5e68"
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-002",
+      "role": "train",
+      "path_key": "tension",
+      "family": "uniaxial_macro_stress_tension",
+      "trajectory_id": "PC-RVE-TRAIN-A-002",
+      "hdf5": "data_polycrystal_w8/train/PC-RVE-TRAIN-A-002-UNIAXIAL-accepted-v1.h5",
+      "sha256": "543421c383526c66492739d8345f5584ff7965a66c80e5f692957afa69aa1e89"
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-002",
+      "role": "train",
+      "path_key": "compression",
+      "family": "uniaxial_macro_stress_compression",
+      "trajectory_id": "PC-RVE-TRAIN-A-002__compression",
+      "hdf5": "data_polycrystal_w12/multipath/PC-RVE-TRAIN-A-002__compression-accepted-v1.h5",
+      "sha256": "17fb6879c8226562a1c8a1eebf3ef80d8db91f8e1defdc9ec9ee5fa66e41da06"
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-002",
+      "role": "train",
+      "path_key": "shear",
+      "family": "shear",
+      "trajectory_id": "PC-RVE-TRAIN-A-002__shear",
+      "hdf5": "data_polycrystal_w12/multipath/PC-RVE-TRAIN-A-002__shear-accepted-v1.h5",
+      "sha256": "2d4d997391864127d55574c98d02d5690ab90af1c8548b50fc396d7dcf3ca2f3"
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-002",
+      "role": "train",
+      "path_key": "nonprop",
+      "family": "nonproportional_cyclic",
+      "trajectory_id": "PC-RVE-TRAIN-A-002__nonprop",
+      "hdf5": "data_polycrystal_w12/multipath/PC-RVE-TRAIN-A-002__nonprop-accepted-v1.h5",
+      "sha256": "a345c437f6c6c242a7fb29e9d2a51a521a0dcd65937cfd87e7138f66bf038a72"
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-003",
+      "role": "validation",
+      "path_key": "tension",
+      "family": "uniaxial_macro_stress_tension",
+      "trajectory_id": "PC-RVE-TRAIN-A-003",
+      "hdf5": "data_polycrystal_w8/validation/PC-RVE-TRAIN-A-003-UNIAXIAL-accepted-v1.h5",
+      "sha256": "348e6533db84c158a96df2b8a6dee738cf2fc2686ad75637814e93e583944a2e"
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-003",
+      "role": "validation",
+      "path_key": "compression",
+      "family": "uniaxial_macro_stress_compression",
+      "trajectory_id": "PC-RVE-TRAIN-A-003__compression",
+      "hdf5": "data_polycrystal_w12/multipath/PC-RVE-TRAIN-A-003__compression-accepted-v1.h5",
+      "sha256": "391ca6c30a1233af4ea8043cfb5008ce744e489a13c6ad0f648196ffc27bd9df"
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-003",
+      "role": "validation",
+      "path_key": "shear",
+      "family": "shear",
+      "trajectory_id": "PC-RVE-TRAIN-A-003__shear",
+      "hdf5": "data_polycrystal_w12/multipath/PC-RVE-TRAIN-A-003__shear-accepted-v1.h5",
+      "sha256": "201d1837695286e87b9473daafe1c1adf7e7140476ee50473d6c6a984b3a5dcd"
+    },
+    {
+      "rve_id": "PC-RVE-TRAIN-A-003",
+      "role": "validation",
+      "path_key": "nonprop",
+      "family": "nonproportional_cyclic",
+      "trajectory_id": "PC-RVE-TRAIN-A-003__nonprop",
+      "hdf5": "data_polycrystal_w12/multipath/PC-RVE-TRAIN-A-003__nonprop-accepted-v1.h5",
+      "sha256": "9d596f4fe69061cefef0d750255cf86325426e4ac7a2fd000f08bfaf428b5cf8"
+    },
+    {
+      "rve_id": "PC-RVE-CALIBRATION-A-001",
+      "role": "calibration",
+      "path_key": "tension",
+      "family": "uniaxial_macro_stress_tension",
+      "trajectory_id": "PC-RVE-CALIBRATION-A-001",
+      "hdf5": "data_polycrystal_w8/calibration/PC-RVE-CALIBRATION-A-001-UNIAXIAL-accepted-v1.h5",
+      "sha256": "8a1293823fec6a3e17a437c6e5507c6bd558b84bd8c559a864ee41902d4984dc"
+    },
+    {
+      "rve_id": "PC-RVE-CALIBRATION-A-001",
+      "role": "calibration",
+      "path_key": "compression",
+      "family": "uniaxial_macro_stress_compression",
+      "trajectory_id": "PC-RVE-CALIBRATION-A-001__compression",
+      "hdf5": "data_polycrystal_w12/multipath/PC-RVE-CALIBRATION-A-001__compression-accepted-v1.h5",
+      "sha256": "6400b7092117bfe04006064a343cab792a6725755bbb008775f26c12eb61709c"
+    },
+    {
+      "rve_id": "PC-RVE-CALIBRATION-A-001",
+      "role": "calibration",
+      "path_key": "shear",
+      "family": "shear",
+      "trajectory_id": "PC-RVE-CALIBRATION-A-001__shear",
+      "hdf5": "data_polycrystal_w12/multipath/PC-RVE-CALIBRATION-A-001__shear-accepted-v1.h5",
+      "sha256": "bbc1340c26760638d516572d6e52a2f10d267e1b222cafac25d1d1b3befe189a"
+    },
+    {
+      "rve_id": "PC-RVE-CALIBRATION-A-001",
+      "role": "calibration",
+      "path_key": "nonprop",
+      "family": "nonproportional_cyclic",
+      "trajectory_id": "PC-RVE-CALIBRATION-A-001__nonprop",
+      "hdf5": "data_polycrystal_w12/multipath/PC-RVE-CALIBRATION-A-001__nonprop-accepted-v1.h5",
+      "sha256": "3ccc79981cc396671f2c61fb08a2d979200f06deef2a398eaf8b1f68996e631b"
+    }
+  ],
+  "counts": {
+    "trajectories": 16,
+    "train": 8,
+    "validation": 4,
+    "calibration": 4
+  }
+}

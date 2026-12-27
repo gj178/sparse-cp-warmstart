@@ -1,0 +1,17 @@
+{
+  "schema_version": "polycrystal_w5_periodic_elastic_patch_v1",
+  "study_id": "PC-W5-PATCH-CUBE-CU-v1",
+  "status": "uniform_single_orientation_small_strain_periodic_patch",
+  "base_deck": "experiments/polycrystal_w2/candidates/PC-W2-RVE030-C12_C3D8.inp",
+  "base_deck_sha256": "6817c817fd3bf0e12d3f61f79e2e7e262e699c80ca4637e932b6210949192b1b",
+  "material_override": "All 30 grain material tables use Bunge Euler angles (0,0,0), retaining native Oxford material id 11 and grain feature ids. With identical orientations and affine periodic jumps the physical fields must be spatially uniform.",
+  "applied_macro_displacement_gradient": {
+    "Hxx": 1e-05,
+    "Hxy": 2e-05,
+    "all_other_components": 0.0
+  },
+  "linear_cubic_elasticity_MPa": {"C11": 170000.0, "C12": 124000.0, "C44": 75000.0},
+  "analytic_small_strain_stress_MPa": {"S11": 1.7, "S22": 1.24, "S33": 1.24, "S12": 1.5, "S13": 0.0, "S23": 0.0, "Mises": 2.638484413446477},
+  "tolerance_MPa": 0.002,
+  "uniformity_tolerance_MPa": 0.003
+}

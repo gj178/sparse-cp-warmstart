@@ -1,0 +1,34 @@
+{
+  "schema_version": "polycrystal_w18_release_candidate_v1",
+  "status": "internal_sanitized_code_report_candidate_pending_R1_R4_review",
+  "archive": "results/polycrystal_closure/polycrystal_boundary_release_candidate.zip",
+  "archive_bytes": 604707,
+  "archive_sha256": "469f35b0eab55ac50edd1eb0e050db2f9c7e00a1d6a4ffaec8a1256d19aeaba8",
+  "included_files": 126,
+  "includes": [
+    "closure report",
+    "figures/source data",
+    "closure JSON",
+    "project-owned polycrystal source",
+    "tests",
+    "polycrystal configs"
+  ],
+  "excludes": [
+    "licensed/vendor Fortran source and binaries",
+    "large H5/model weights",
+    "dirty manuscript files",
+    "private/internal raw logs"
+  ],
+  "license_and_doi": {
+    "vendor_sources_redistributed": false,
+    "doi": null,
+    "external_publication": false
+  },
+  "environment": {
+    "python": "3.12.10",
+    "numpy": "2.1.3",
+    "scipy": "1.14.1",
+    "matplotlib": "3.9.2",
+    "platform": "Windows-11-10.0.26200-SP0"
+  }
+}

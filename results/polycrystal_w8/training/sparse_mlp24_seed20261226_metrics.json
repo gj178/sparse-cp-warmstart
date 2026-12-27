@@ -1,0 +1,37 @@
+{
+  "schema_version": "polycrystal_w8_sparse_mlp_v1",
+  "status": "trained_early_stopped_validation_only",
+  "seed": 20261226,
+  "hidden": 24,
+  "parameters": 894,
+  "model": "models/polycrystal_w8/sparse_mlp24_seed20261226.pt",
+  "model_sha256": "ec1a814aeba419b63321109fdd869094372e14dde139b718100b86b24271173a",
+  "best_epoch": 216,
+  "epochs_run": 220,
+  "elapsed_s": 98.84778118133545,
+  "device": "cuda",
+  "train_point_states": 691200,
+  "validation_point_states": 345600,
+  "train_rve_ids": [
+    "PC-RVE-TRAIN-A-001",
+    "PC-RVE-TRAIN-A-002"
+  ],
+  "validation_rve_ids": [
+    "PC-RVE-TRAIN-A-003"
+  ],
+  "best_validation_during_training": {
+    "component_RMSE_MPa": 2.9702165126800537,
+    "component_MAE_MPa": 1.9262731075286865,
+    "mises_of_error_RMSE_MPa": 7.374733924865723,
+    "max_abs_component_error_MPa": 27.615280151367188,
+    "all_finite": true
+  },
+  "best_and_final_validation": {
+    "component_RMSE_MPa": 2.9702165126800537,
+    "component_MAE_MPa": 1.9262731075286865,
+    "mises_of_error_RMSE_MPa": 7.374733924865723,
+    "max_abs_component_error_MPa": 27.615280151367188,
+    "all_finite": true
+  },
+  "interpretation": "Compact pointwise direct-increment comparator, same features and train-only normalization as poly GRUs. It has no recurrent state and therefore cannot reconstruct history not present in current features."
+}

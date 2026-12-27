@@ -1,0 +1,28 @@
+{
+  "rve_id": "PC-RVE-TRAIN-A-001",
+  "role": "train",
+  "path_id": "W5_UNIAXIAL_COMPRESSION",
+  "family": "uniaxial_macro_stress_compression",
+  "loaded_input": "experiments/polycrystal_w10/d09/inputs/PC-RVE-TRAIN-A-001__W5_UNIAXIAL_COMPRESSION.inp",
+  "input_sha256": "0d1ff789af1fcc1a279e871aa9d13771c2df4c251c2e75e976ddb2064bbf6f29",
+  "geometry_source": "experiments/polycrystal_w8/geometry/PC-RVE-TRAIN-A-001_C3D8.inp",
+  "equations": 1407,
+  "resolution": 12,
+  "regular_node_count": 2197,
+  "boundary_node_count": 866,
+  "orbit_count": 397,
+  "forest_edge_count": 469,
+  "equation_count": 1407,
+  "macro_node_ids": {
+    "X": 2198,
+    "Y": 2199,
+    "Z": 2200
+  },
+  "anchor_node_id": 1,
+  "macro_prescription_count": 1,
+  "used_amplitudes": [
+    "W5_RAMP"
+  ],
+  "base_text_sha256": "1a865bb9de3fa1240e22ba6848b8537d34e213aa2d7ce61f7aeac280bf04f468",
+  "status": "input_ready"
+}

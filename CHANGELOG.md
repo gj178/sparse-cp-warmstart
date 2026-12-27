@@ -1,5 +1,28 @@
 # Changelog
 
+## 2.0.0 — 2026-12-27
+
+- Adds the three-stage English manuscript, editable Word file, PDF, highlights,
+  graphical abstract, claim map and checksum-bound manuscript package.
+- Adds the project-owned polycrystal RVE, capture, training, evaluation,
+  closure and matched-timing code, tests, configs, documentation, small models
+  and compact evidence.
+- Publishes W19 counterbalanced silent timing of the actual W16 tension expert.
+  All four runs reproduce the 4,184,317 local-work identity and show a
+  descriptive mean total overhead of +1.50 s reported CPU and +1.25 s wall time.
+- Corrects the cost narrative: non-silent W16 totals include per-state
+  diagnostics; the timing historically filed under W16 actually loaded the W9
+  H32 model and is now labelled accordingly.
+- Corrects polycrystal figures: W14 non-proportional fallback is hatched,
+  reduction labels are positive, and Figure 4 shows the matched W19 candidate.
+- Clarifies the 94% attribution as 7,594 of 8,078 iterations saved by the
+  sparse complete method relative to persistence, and updates the editable
+  Word figure and second-cohort label.
+- Retains the corrected v1.0.1 single-element materials and all v1 releases.
+- Keeps vendor UMAT sources, binaries, databases and large polycrystal raw
+  HDF5/per-state logs outside Git; compact summaries and SHA-256 provenance
+  are published instead.
+
 ## 1.0.1 — 2026-12-26
 
 - Adds the integrated recurrent-boundary and sparse-residual manuscript.

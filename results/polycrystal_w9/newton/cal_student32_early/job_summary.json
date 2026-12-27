@@ -1,0 +1,54 @@
+{
+  "schema_version": "polycrystal_w9_real_newton_job_v1",
+  "label": "cal_student32_early",
+  "kind": "student32_cached",
+  "rve_role": "calibration",
+  "rve_id": "PC-RVE-CALIBRATION-A-001",
+  "input": "experiments/polycrystal_w8/loaded_inputs/PC-RVE-CALIBRATION-A-001__W5_UNIAXIAL_TENSION.inp",
+  "input_sha256": "c512b18894678196fd62803c8713d2b233886260d95261df7094fd7184ab4097",
+  "success": true,
+  "abaqus_solver_summary": {
+    "completed_increments": 25,
+    "cutbacks": 1,
+    "global_newton_iterations_including_contact": 42,
+    "equation_solves": 42,
+    "user_cpu_s": 25.0,
+    "total_cpu_s": 30.0,
+    "wallclock_reported_s": 35.0
+  },
+  "prediction_and_local_newton": {
+    "rows": 345600,
+    "min_logged_increment": 1,
+    "used_calls": 345600,
+    "accepted_by_gate": 345600,
+    "used_fraction_of_logged": 1.0,
+    "local_newton_work_sum": 3846334,
+    "local_newton_work_mean": 11.129438657407407,
+    "local_newton_work_max": 48,
+    "finite_prediction": true
+  },
+  "settings": {
+    "alpha": 1.0,
+    "min_kinc": 1,
+    "stale_once_per_increment": true,
+    "asset": "results/polycrystal_w9/assets/poly_compact_gru32_seed20261224",
+    "asset_sha256": "8c4e29d16f89583bd711188e125929289190039b4020e81cc9cc3ce1935fa3dc"
+  },
+  "cache_stats": {
+    "hits": 552960,
+    "misses": 345600,
+    "calls": 898560,
+    "hit_fraction": 0.6153846153846154
+  },
+  "process_wall_including_compile_s": 107.06453251838684,
+  "logs": {
+    "predict_log_gzip_sha256": "b03dbf342e3bf1dee59fddc8e414657707c685f022ac697420f3e1a116fc0d7d",
+    "raw_log_sha256": "7d26287e65187cf5f0f8580995e5ef39a1bf574e14fc53382377a180b7a4582c",
+    "raw_log_deleted": true
+  },
+  "solution_check": {
+    "max_abs_final_stress_vs_original_abaqus_capture_MPa": 3.814697265625e-06,
+    "rmse_final_stress_vs_original_abaqus_capture_MPa": 1.3804836311299665e-08,
+    "within_1e_5_MPa": true
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "schema_version": "polycrystal_w16_asset_v1",
+  "kind": "path_compact_gru32",
+  "path_key": "compression",
+  "selected_seed": 20261228,
+  "selection": "lowest validation component RMSE among five seeds",
+  "model_sha256": "d04d736d50bf1f4c717d5336b9a8eec94718dd06a10bff845a6572351ccba3a2",
+  "gru_model_0_bin_sha256": "a0ec79f300f2255cc028932245bbfc089c9360b724348132fc6d1f8a6c90f5fe",
+  "residual_normalizer_bin_sha256": "18023f5db757b208bb1a83511d369f6438c4c2d9b1e008e62e1d133abc6e2ed3"
+}

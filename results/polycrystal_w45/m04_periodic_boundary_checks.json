@@ -1,0 +1,333 @@
+{
+  "schema_version": "polycrystal_m04_periodic_boundary_checks_v1",
+  "spanning_forest_is_independent_by_construction": true,
+  "macro_reference_dofs_prescribed_per_path": 9,
+  "anchor_node_id": 1,
+  "checks": [
+    {
+      "path_id": "W45_PBC_TENSION",
+      "family": "tension",
+      "resolution": 12,
+      "regular_node_count": 2197,
+      "boundary_node_count": 866,
+      "orbit_count": 397,
+      "forest_edge_count": 469,
+      "equation_count": 1407,
+      "macro_node_ids": {
+        "X": 2198,
+        "Y": 2199,
+        "Z": 2200
+      },
+      "anchor_node_id": 1,
+      "macro_prescription_count": 3,
+      "used_amplitudes": [
+        "W45_RAMP"
+      ],
+      "base_text_sha256": "6817c817fd3bf0e12d3f61f79e2e7e262e699c80ca4637e932b6210949192b1b",
+      "macro_jump_samples": {
+        "0.0": {
+          "X1": 0.0,
+          "X2": 0.0,
+          "X3": 0.0,
+          "Y1": 0.0,
+          "Y2": -0.0,
+          "Y3": 0.0,
+          "Z1": 0.0,
+          "Z2": 0.0,
+          "Z3": -0.0
+        },
+        "0.25": {
+          "X1": 0.005,
+          "X2": 0.0,
+          "X3": 0.0,
+          "Y1": 0.0,
+          "Y2": -0.0015,
+          "Y3": 0.0,
+          "Z1": 0.0,
+          "Z2": 0.0,
+          "Z3": -0.0015
+        },
+        "0.5": {
+          "X1": 0.01,
+          "X2": 0.0,
+          "X3": 0.0,
+          "Y1": 0.0,
+          "Y2": -0.003,
+          "Y3": 0.0,
+          "Z1": 0.0,
+          "Z2": 0.0,
+          "Z3": -0.003
+        },
+        "0.75": {
+          "X1": 0.015,
+          "X2": 0.0,
+          "X3": 0.0,
+          "Y1": 0.0,
+          "Y2": -0.0045000000000000005,
+          "Y3": 0.0,
+          "Z1": 0.0,
+          "Z2": 0.0,
+          "Z3": -0.0045000000000000005
+        },
+        "1.0": {
+          "X1": 0.02,
+          "X2": 0.0,
+          "X3": 0.0,
+          "Y1": 0.0,
+          "Y2": -0.006,
+          "Y3": 0.0,
+          "Z1": 0.0,
+          "Z2": 0.0,
+          "Z3": -0.006
+        }
+      },
+      "deck_path": "experiments/polycrystal_w45/periodic/W45_PBC_TENSION_RVE030_C12.inp",
+      "deck_sha256": "9b4852ff3bd7c65edbfa9cbc8a79ca33b60fbdff2328484861f7553cd92c6919",
+      "deck_bytes": 347015
+    },
+    {
+      "path_id": "W45_PBC_COMPRESSION",
+      "family": "compression",
+      "resolution": 12,
+      "regular_node_count": 2197,
+      "boundary_node_count": 866,
+      "orbit_count": 397,
+      "forest_edge_count": 469,
+      "equation_count": 1407,
+      "macro_node_ids": {
+        "X": 2198,
+        "Y": 2199,
+        "Z": 2200
+      },
+      "anchor_node_id": 1,
+      "macro_prescription_count": 3,
+      "used_amplitudes": [
+        "W45_RAMP"
+      ],
+      "base_text_sha256": "6817c817fd3bf0e12d3f61f79e2e7e262e699c80ca4637e932b6210949192b1b",
+      "macro_jump_samples": {
+        "0.0": {
+          "X1": -0.0,
+          "X2": 0.0,
+          "X3": 0.0,
+          "Y1": 0.0,
+          "Y2": 0.0,
+          "Y3": 0.0,
+          "Z1": 0.0,
+          "Z2": 0.0,
+          "Z3": 0.0
+        },
+        "0.25": {
+          "X1": -0.005,
+          "X2": 0.0,
+          "X3": 0.0,
+          "Y1": 0.0,
+          "Y2": 0.0015,
+          "Y3": 0.0,
+          "Z1": 0.0,
+          "Z2": 0.0,
+          "Z3": 0.0015
+        },
+        "0.5": {
+          "X1": -0.01,
+          "X2": 0.0,
+          "X3": 0.0,
+          "Y1": 0.0,
+          "Y2": 0.003,
+          "Y3": 0.0,
+          "Z1": 0.0,
+          "Z2": 0.0,
+          "Z3": 0.003
+        },
+        "0.75": {
+          "X1": -0.015,
+          "X2": 0.0,
+          "X3": 0.0,
+          "Y1": 0.0,
+          "Y2": 0.0045000000000000005,
+          "Y3": 0.0,
+          "Z1": 0.0,
+          "Z2": 0.0,
+          "Z3": 0.0045000000000000005
+        },
+        "1.0": {
+          "X1": -0.02,
+          "X2": 0.0,
+          "X3": 0.0,
+          "Y1": 0.0,
+          "Y2": 0.006,
+          "Y3": 0.0,
+          "Z1": 0.0,
+          "Z2": 0.0,
+          "Z3": 0.006
+        }
+      },
+      "deck_path": "experiments/polycrystal_w45/periodic/W45_PBC_COMPRESSION_RVE030_C12.inp",
+      "deck_sha256": "4bcf8b755c9f41c44045cf2feb8076ba66a6b38aa0b7479ff38ebf7269fbee0f",
+      "deck_bytes": 346958
+    },
+    {
+      "path_id": "W45_PBC_SHEAR",
+      "family": "shear",
+      "resolution": 12,
+      "regular_node_count": 2197,
+      "boundary_node_count": 866,
+      "orbit_count": 397,
+      "forest_edge_count": 469,
+      "equation_count": 1407,
+      "macro_node_ids": {
+        "X": 2198,
+        "Y": 2199,
+        "Z": 2200
+      },
+      "anchor_node_id": 1,
+      "macro_prescription_count": 1,
+      "used_amplitudes": [
+        "W45_RAMP"
+      ],
+      "base_text_sha256": "6817c817fd3bf0e12d3f61f79e2e7e262e699c80ca4637e932b6210949192b1b",
+      "macro_jump_samples": {
+        "0.0": {
+          "X1": 0.0,
+          "X2": 0.0,
+          "X3": 0.0,
+          "Y1": 0.0,
+          "Y2": 0.0,
+          "Y3": 0.0,
+          "Z1": 0.0,
+          "Z2": 0.0,
+          "Z3": 0.0
+        },
+        "0.25": {
+          "X1": 0.0,
+          "X2": 0.0,
+          "X3": 0.0,
+          "Y1": 0.005,
+          "Y2": 0.0,
+          "Y3": 0.0,
+          "Z1": 0.0,
+          "Z2": 0.0,
+          "Z3": 0.0
+        },
+        "0.5": {
+          "X1": 0.0,
+          "X2": 0.0,
+          "X3": 0.0,
+          "Y1": 0.01,
+          "Y2": 0.0,
+          "Y3": 0.0,
+          "Z1": 0.0,
+          "Z2": 0.0,
+          "Z3": 0.0
+        },
+        "0.75": {
+          "X1": 0.0,
+          "X2": 0.0,
+          "X3": 0.0,
+          "Y1": 0.015,
+          "Y2": 0.0,
+          "Y3": 0.0,
+          "Z1": 0.0,
+          "Z2": 0.0,
+          "Z3": 0.0
+        },
+        "1.0": {
+          "X1": 0.0,
+          "X2": 0.0,
+          "X3": 0.0,
+          "Y1": 0.02,
+          "Y2": 0.0,
+          "Y3": 0.0,
+          "Z1": 0.0,
+          "Z2": 0.0,
+          "Z3": 0.0
+        }
+      },
+      "deck_path": "experiments/polycrystal_w45/periodic/W45_PBC_SHEAR_RVE030_C12.inp",
+      "deck_sha256": "707ffbe1c6b9f5ab6be8d0c251dfc417cd8f295f338c498bcd9085b2319f4f08",
+      "deck_bytes": 346921
+    },
+    {
+      "path_id": "W45_PBC_NONPROP_CYCLE",
+      "family": "nonproportional_cyclic",
+      "resolution": 12,
+      "regular_node_count": 2197,
+      "boundary_node_count": 866,
+      "orbit_count": 397,
+      "forest_edge_count": 469,
+      "equation_count": 1407,
+      "macro_node_ids": {
+        "X": 2198,
+        "Y": 2199,
+        "Z": 2200
+      },
+      "anchor_node_id": 1,
+      "macro_prescription_count": 2,
+      "used_amplitudes": [
+        "W45_AX_COS",
+        "W45_LAT_SIN"
+      ],
+      "base_text_sha256": "6817c817fd3bf0e12d3f61f79e2e7e262e699c80ca4637e932b6210949192b1b",
+      "macro_jump_samples": {
+        "0.0": {
+          "X1": 0.0,
+          "X2": 0.0,
+          "X3": 0.0,
+          "Y1": 0.0,
+          "Y2": 0.0,
+          "Y3": 0.0,
+          "Z1": 0.0,
+          "Z2": 0.0,
+          "Z3": 0.0
+        },
+        "0.25": {
+          "X1": 0.005999999999999999,
+          "X2": 0.0,
+          "X3": 0.0,
+          "Y1": 0.0,
+          "Y2": 0.008,
+          "Y3": 0.0,
+          "Z1": 0.0,
+          "Z2": 0.0,
+          "Z3": 0.0
+        },
+        "0.5": {
+          "X1": 0.012,
+          "X2": 0.0,
+          "X3": 0.0,
+          "Y1": 0.0,
+          "Y2": 9.797174393178825e-19,
+          "Y3": 0.0,
+          "Z1": 0.0,
+          "Z2": 0.0,
+          "Z3": 0.0
+        },
+        "0.75": {
+          "X1": 0.006000000000000002,
+          "X2": 0.0,
+          "X3": 0.0,
+          "Y1": 0.0,
+          "Y2": -0.008,
+          "Y3": 0.0,
+          "Z1": 0.0,
+          "Z2": 0.0,
+          "Z3": 0.0
+        },
+        "1.0": {
+          "X1": 0.0,
+          "X2": 0.0,
+          "X3": 0.0,
+          "Y1": 0.0,
+          "Y2": -1.959434878635765e-18,
+          "Y3": 0.0,
+          "Z1": 0.0,
+          "Z2": 0.0,
+          "Z3": 0.0
+        }
+      },
+      "deck_path": "experiments/polycrystal_w45/periodic/W45_PBC_NONPROP_CYCLE_RVE030_C12.inp",
+      "deck_sha256": "20f75616668df41a55908053406259bb6b62b18b01833e3b7b0900aa84fc2070",
+      "deck_bytes": 347831
+    }
+  ]
+}

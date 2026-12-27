@@ -1,0 +1,106 @@
+{
+  "schema_version": "polycrystal_m04_periodic_paths_v1",
+  "protocol_id": "PC-W45-M04-PERIODIC-V1",
+  "status": "w4_w5_periodic_implementation_and_initial_screening_not_final_protocol",
+  "source": {
+    "candidate_id": "PC-W2-RVE030-C12",
+    "grain_count": 30,
+    "resolution": 12,
+    "base_deck": "experiments/polycrystal_w2/candidates/PC-W2-RVE030-C12_C3D8.inp",
+    "base_deck_sha256": "6817c817fd3bf0e12d3f61f79e2e7e262e699c80ca4637e932b6210949192b1b"
+  },
+  "boundary_method": {
+    "name": "periodic_fluctuation_spanning_forest_v1",
+    "unknown_field": "u = H(t) X + w, with w periodic on opposite faces",
+    "macro_reference_nodes": "three unattached part nodes W45_MACRO_X/Y/Z carry Delta_axis_i=(H*L)_{i,axis}",
+    "constraints": "one independent opposite-face tree edge per boundary-node orbit per displacement component; u(child)-u(parent)=sign*Delta_axis",
+    "rigid_translation": "corner node (0,0,0) has U1=U2=U3=0; only translations are removed because macro H carries deformation",
+    "macro_strain_control": "all nine reference DOFs are prescribed (unspecified entries are zero); lateral macro strain is prescribed where listed, so these are macro-strain-controlled periodic paths, not unknown-macro-stress mixed paths"
+  },
+  "common_step": {
+    "max_increments": 10000,
+    "initial_increment": 0.01,
+    "minimum_increment": 1e-08,
+    "maximum_increment": 0.05,
+    "amplitude_samples": 21
+  },
+  "termination_policy": {
+    "target_step_time": 1.0,
+    "target_time_absolute_tolerance": 1e-08,
+    "success_criteria": [
+      "Abaqus job completes successfully at step time 1.0",
+      "all requested stress strain state reaction and displacement fields are finite on every accepted frame",
+      "reference-node displacement histories follow prescribed macro jumps",
+      "periodic equation residuals are zero to Abaqus solver constraint tolerance"
+    ],
+    "failure_criteria": ["unsuccessful input or solver exit", "early termination", "nonfinite fields", "reference displacement path error", "missing runs or unreconciled attempts"]
+  },
+  "amplitudes": [
+    {"name": "W45_RAMP", "kind": "tabular", "points": [[0.0, 0.0], [0.1, 0.1], [0.2, 0.2], [0.3, 0.3], [0.4, 0.4], [0.5, 0.5], [0.6, 0.6], [0.7, 0.7], [0.8, 0.8], [0.9, 0.9], [1.0, 1.0]]},
+    {"name": "W45_AX_COS", "kind": "one_minus_cos", "time_period": 1.0},
+    {"name": "W45_LAT_SIN", "kind": "sine", "time_period": 1.0}
+  ],
+  "paths": [
+    {
+      "id": "W45_PBC_TENSION", "family": "tension", "step_name": "W45_PBC_TENSION", "time_period": 1.0, "resolution": 12,
+      "description": "Periodic-fluctuation macro-strain tension ramp: Hxx=+0.02, Hyy=Hzz=-0.006*t (fixed lateral contraction ratio 0.3).",
+      "common_step": {"max_increments": 10000, "initial_increment": 0.01, "minimum_increment": 1e-08, "maximum_increment": 0.05},
+      "macro_prescriptions": [
+        {"axis": "X", "dof": 1, "value": 0.02, "amplitude": "W45_RAMP"},
+        {"axis": "Y", "dof": 2, "value": -0.006, "amplitude": "W45_RAMP"},
+        {"axis": "Z", "dof": 3, "value": -0.006, "amplitude": "W45_RAMP"}
+      ],
+      "history_sets": [
+        {"set": "W45_MACRO_X", "components": "U1, U2, U3, RF1, RF2, RF3"},
+        {"set": "W45_MACRO_Y", "components": "U1, U2, U3, RF1, RF2, RF3"},
+        {"set": "W45_MACRO_Z", "components": "U1, U2, U3, RF1, RF2, RF3"}
+      ],
+      "macro_strain_endpoint": [0.02, -0.006, -0.006, 0.0, 0.0, 0.0]
+    },
+    {
+      "id": "W45_PBC_COMPRESSION", "family": "compression", "step_name": "W45_PBC_COMPRESSION", "time_period": 1.0, "resolution": 12,
+      "description": "Periodic-fluctuation macro-strain compression ramp: Hxx=-0.02*t, Hyy=Hzz=+0.006*t.",
+      "common_step": {"max_increments": 10000, "initial_increment": 0.01, "minimum_increment": 1e-08, "maximum_increment": 0.05},
+      "macro_prescriptions": [
+        {"axis": "X", "dof": 1, "value": -0.02, "amplitude": "W45_RAMP"},
+        {"axis": "Y", "dof": 2, "value": 0.006, "amplitude": "W45_RAMP"},
+        {"axis": "Z", "dof": 3, "value": 0.006, "amplitude": "W45_RAMP"}
+      ],
+      "history_sets": [
+        {"set": "W45_MACRO_X", "components": "U1, U2, U3, RF1, RF2, RF3"},
+        {"set": "W45_MACRO_Y", "components": "U1, RF2"},
+        {"set": "W45_MACRO_Z", "components": "U1, RF3"}
+      ],
+      "macro_strain_endpoint": [-0.02, 0.006, 0.006, 0.0, 0.0, 0.0]
+    },
+    {
+      "id": "W45_PBC_SHEAR", "family": "shear", "step_name": "W45_PBC_SHEAR", "time_period": 1.0, "resolution": 12,
+      "description": "Periodic-fluctuation simple shear: H_xy=du_x/dY=+0.02*t, so the y-positive face jumps +x relative to y-negative.",
+      "common_step": {"max_increments": 10000, "initial_increment": 0.01, "minimum_increment": 1e-08, "maximum_increment": 0.05},
+      "macro_prescriptions": [
+        {"axis": "Y", "dof": 1, "value": 0.02, "amplitude": "W45_RAMP"}
+      ],
+      "history_sets": [
+        {"set": "W45_MACRO_X", "components": "U1, RF1"},
+        {"set": "W45_MACRO_Y", "components": "U1, U2, U3, RF1, RF2, RF3"},
+        {"set": "W45_MACRO_Z", "components": "U1, RF3"}
+      ],
+      "macro_strain_endpoint": [0.0, 0.0, 0.0, 0.0, 0.02, 0.0]
+    },
+    {
+      "id": "W45_PBC_NONPROP_CYCLE", "family": "nonproportional_cyclic", "step_name": "W45_PBC_NONPROP_CYCLE", "time_period": 1.0, "resolution": 12,
+      "description": "One closed periodic macro-strain loop: Hxx=0.006*(1-cos(2*pi*t)); Hyy=0.008*sin(2*pi*t); other macro components zero.",
+      "common_step": {"max_increments": 10000, "initial_increment": 0.005, "minimum_increment": 1e-08, "maximum_increment": 0.025},
+      "macro_prescriptions": [
+        {"axis": "X", "dof": 1, "value": 0.006, "amplitude": "W45_AX_COS"},
+        {"axis": "Y", "dof": 2, "value": 0.008, "amplitude": "W45_LAT_SIN"}
+      ],
+      "history_sets": [
+        {"set": "W45_MACRO_X", "components": "U1, U2, U3, RF1, RF2, RF3"},
+        {"set": "W45_MACRO_Y", "components": "U1, U2, U3, RF1, RF2, RF3"},
+        {"set": "W45_MACRO_Z", "components": "U1, RF3"}
+      ],
+      "macro_strain_extrema": {"t0": [0.0, 0.0], "t0.25": [0.006, 0.008], "t0.5": [0.012, 0.0], "t0.75": [0.006, -0.008], "t1": [0.0, 0.0]}
+    }
+  ]
+}

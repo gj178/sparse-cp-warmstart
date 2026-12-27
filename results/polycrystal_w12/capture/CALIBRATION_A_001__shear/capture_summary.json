@@ -1,0 +1,45 @@
+{
+  "schema_version": "polycrystal_w12_path_capture_v1",
+  "rve_id": "PC-RVE-CALIBRATION-A-001",
+  "role": "calibration",
+  "path_key": "shear",
+  "path_id": "W45_PBC_SHEAR",
+  "family": "shear",
+  "status": "accepted_live_capture_converted_to_hdf5",
+  "hdf5": "data_polycrystal_w12/multipath/PC-RVE-CALIBRATION-A-001__shear-accepted-v1.h5",
+  "hdf5_bytes": 68188197,
+  "hdf5_sha256": "bbc1340c26760638d516572d6e52a2f10d267e1b222cafac25d1d1b3befe189a",
+  "shape": {
+    "accepted_increments": 25,
+    "elements": 1728,
+    "ip_per_element": 8,
+    "rows": 345600
+  },
+  "checks": {
+    "all_finite": true,
+    "previous_stress_vs_next_truth_max_abs_MPa": 0.0,
+    "element_ip_order_verified": true
+  },
+  "source": {
+    "input_sha256": "2321001c99a717c658051ade236ff82b366cbeeea0fc4f4e19dc0034caf971dc",
+    "raw_capture_sha256": "c9cd98d08990ebbae9ff97c2fbf2b5cb9113f83dd91600e48490679bda71d60e",
+    "raw_bytes": 574387655,
+    "raw_deleted": true
+  },
+  "target_global_increment_mean_MPa": [
+    -0.2222824233746861,
+    0.516940650319637,
+    -0.295161869562556,
+    3.2317171762055215,
+    0.038269212138408754,
+    0.4094550529665998
+  ],
+  "target_global_increment_rms_MPa": [
+    2.8750913461275385,
+    2.845595176725459,
+    2.8086119446840296,
+    5.777746018051909,
+    1.5835653369958755,
+    1.7689484318417512
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "polycrystal_w8_real_newton_job_v1",
+  "label": "cal_mlp",
+  "kind": "mlp",
+  "input": "experiments/polycrystal_w8/loaded_inputs/PC-RVE-CALIBRATION-A-001__W5_UNIAXIAL_TENSION.inp",
+  "input_sha256": "c512b18894678196fd62803c8713d2b233886260d95261df7094fd7184ab4097",
+  "success": true,
+  "abaqus_solver_summary": {
+    "completed_increments": 25,
+    "cutbacks": 1,
+    "global_newton_iterations_including_contact": 42,
+    "equation_solves": 42,
+    "user_cpu_s": 29.0,
+    "total_cpu_s": 34.0,
+    "wallclock_reported_s": 39.0
+  },
+  "prediction_and_local_newton": {
+    "rows": 345600,
+    "used_calls": 345600,
+    "accepted_by_gate": 345600,
+    "used_fraction": 1.0,
+    "local_newton_work_sum": 5120622,
+    "local_newton_work_mean_per_point_state": 14.816614583333333,
+    "local_newton_work_max_per_point_state": 72,
+    "stdmax_MPa": {
+      "min": 0.0,
+      "median": 0.0,
+      "p90": 0.0,
+      "max": 0.0
+    },
+    "finite_prediction": true
+  },
+  "settings": {
+    "alpha": 1.0,
+    "std_cutoff_MPa": null,
+    "mode": "hybrid",
+    "asset_dir": "results/polycrystal_w8/assets/poly_sparse_mlp24",
+    "asset_manifest_sha256": "6debfe1adddf7cb5e84c1f20dc6c1e3c51eacf38f206fac6b9d4ef593de38e8e"
+  },
+  "prediction_log_gzip": {
+    "path": "results/polycrystal_w8/newton/cal_mlp/predict_log.csv.gz",
+    "sha256": "ce6956a95164be6fd2a4df92e895a496f9ab8cf1e12dd6d67f50d4d19f00c652",
+    "raw_sha256": "570a1c16ae91dbd86d844dd5b7375c9613457a21b9ac91bf1c0a1089f288da4f",
+    "raw_deleted_after_gzip": true
+  },
+  "solution_check": {
+    "final_stress_rows": 13824,
+    "final_stress_csv_sha256": "b5f1edbab4870fe5cca8dd81e834681a80bfb74f20a575fb74bb0a42f6ff4782",
+    "final_stress_gzip_sha256": "5e84ac2b396fdcd766827c81c73c3c45c7be094870c19af596557f4fb31247a8",
+    "final_stress_gzip": "results/polycrystal_w8/newton/cal_mlp/final_stress_ip.csv.gz",
+    "max_abs_final_stress_vs_original_abaqus_capture_MPa": 3.814697265625e-06,
+    "rmse_final_stress_vs_original_abaqus_capture_MPa": 1.526503721869611e-08,
+    "accepted_solution_unchanged_at_1e-6_MPa": false
+  }
+}

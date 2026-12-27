@@ -1,0 +1,339 @@
+{
+  "schema_version": "polycrystal_w9_optimization_summary_v1",
+  "protocol": "results/polycrystal_w9/w9_optimization_protocol.json",
+  "protocol_sha256": "08edda9270112afe47fb9e61e5e7012d938de9a2d367d41d6ac4e5daae7a3c8a",
+  "baseline": {
+    "cal_off_cpu_s": 26.0,
+    "cal_record_cpu_s": 97.0,
+    "cal_record_local_newton_work": 4646879,
+    "cal_record_global_newton_iterations": 42
+  },
+  "rows": [
+    {
+      "label": "cal_ensemble_cached",
+      "kind": "ensemble_cached",
+      "rve_role": "calibration",
+      "rve_id": "PC-RVE-CALIBRATION-A-001",
+      "completed_increments": 25,
+      "cutbacks": 1,
+      "global_newton_iterations": 42,
+      "user_cpu_s": 90.0,
+      "total_cpu_s": 96.0,
+      "wallclock_reported_s": 100.0,
+      "used_calls": 345600,
+      "local_newton_work_sum": 3743632,
+      "local_reduction_vs_W8_cal_rec_percent": -19.437712925169777,
+      "cache_stats": {
+        "hits": 0,
+        "misses": 898560,
+        "calls": 898560,
+        "hit_fraction": 0.0
+      },
+      "silent": false,
+      "final_stress_max_abs_diff_MPa": 3.814697265625e-06
+    },
+    {
+      "label": "cal_single25_cached",
+      "kind": "single_cached",
+      "rve_role": "calibration",
+      "rve_id": "PC-RVE-CALIBRATION-A-001",
+      "completed_increments": 25,
+      "cutbacks": 1,
+      "global_newton_iterations": 42,
+      "user_cpu_s": 39.0,
+      "total_cpu_s": 44.0,
+      "wallclock_reported_s": 48.0,
+      "used_calls": 345600,
+      "local_newton_work_sum": 3823011,
+      "local_reduction_vs_W8_cal_rec_percent": -17.729491127270585,
+      "cache_stats": {
+        "hits": 0,
+        "misses": 898560,
+        "calls": 898560,
+        "hit_fraction": 0.0
+      },
+      "silent": false,
+      "final_stress_max_abs_diff_MPa": 7.62939453125e-06
+    },
+    {
+      "label": "cal_single25_once",
+      "kind": "single_cached",
+      "rve_role": "calibration",
+      "rve_id": "PC-RVE-CALIBRATION-A-001",
+      "completed_increments": 25,
+      "cutbacks": 1,
+      "global_newton_iterations": 42,
+      "user_cpu_s": 31.0,
+      "total_cpu_s": 36.0,
+      "wallclock_reported_s": 41.0,
+      "used_calls": 345600,
+      "local_newton_work_sum": 3874813,
+      "local_reduction_vs_W8_cal_rec_percent": -16.614721407637255,
+      "cache_stats": {
+        "hits": 552960,
+        "misses": 345600,
+        "calls": 898560,
+        "hit_fraction": 0.6153846153846154
+      },
+      "silent": false,
+      "final_stress_max_abs_diff_MPa": 3.814697265625e-06
+    },
+    {
+      "label": "cal_single25_u",
+      "kind": "single",
+      "rve_role": "calibration",
+      "rve_id": "PC-RVE-CALIBRATION-A-001",
+      "completed_increments": 25,
+      "cutbacks": 1,
+      "global_newton_iterations": 42,
+      "user_cpu_s": 38.0,
+      "total_cpu_s": 44.0,
+      "wallclock_reported_s": 48.0,
+      "used_calls": 345600,
+      "local_newton_work_sum": 3823011,
+      "local_reduction_vs_W8_cal_rec_percent": -17.729491127270585,
+      "cache_stats": null,
+      "silent": false,
+      "final_stress_max_abs_diff_MPa": 7.62939453125e-06
+    },
+    {
+      "label": "cal_student16_once",
+      "kind": "student16_cached",
+      "rve_role": "calibration",
+      "rve_id": "PC-RVE-CALIBRATION-A-001",
+      "completed_increments": 25,
+      "cutbacks": 1,
+      "global_newton_iterations": 42,
+      "user_cpu_s": 27.0,
+      "total_cpu_s": 32.0,
+      "wallclock_reported_s": 37.0,
+      "used_calls": 345600,
+      "local_newton_work_sum": 4260509,
+      "local_reduction_vs_W8_cal_rec_percent": -8.314612883184607,
+      "cache_stats": {
+        "hits": 552960,
+        "misses": 345600,
+        "calls": 898560,
+        "hit_fraction": 0.6153846153846154
+      },
+      "silent": false,
+      "final_stress_max_abs_diff_MPa": 3.814697265625e-06
+    },
+    {
+      "label": "cal_student32_early",
+      "kind": "student32_cached",
+      "rve_role": "calibration",
+      "rve_id": "PC-RVE-CALIBRATION-A-001",
+      "completed_increments": 25,
+      "cutbacks": 1,
+      "global_newton_iterations": 42,
+      "user_cpu_s": 25.0,
+      "total_cpu_s": 30.0,
+      "wallclock_reported_s": 35.0,
+      "used_calls": 345600,
+      "local_newton_work_sum": 3846334,
+      "local_reduction_vs_W8_cal_rec_percent": -17.227584363612653,
+      "cache_stats": {
+        "hits": 552960,
+        "misses": 345600,
+        "calls": 898560,
+        "hit_fraction": 0.6153846153846154
+      },
+      "silent": false,
+      "final_stress_max_abs_diff_MPa": 3.814697265625e-06
+    },
+    {
+      "label": "cal_student32_once",
+      "kind": "student32_cached",
+      "rve_role": "calibration",
+      "rve_id": "PC-RVE-CALIBRATION-A-001",
+      "completed_increments": 25,
+      "cutbacks": 1,
+      "global_newton_iterations": 42,
+      "user_cpu_s": 27.0,
+      "total_cpu_s": 32.0,
+      "wallclock_reported_s": 36.0,
+      "used_calls": 345600,
+      "local_newton_work_sum": 3846334,
+      "local_reduction_vs_W8_cal_rec_percent": -17.227584363612653,
+      "cache_stats": {
+        "hits": 552960,
+        "misses": 345600,
+        "calls": 898560,
+        "hit_fraction": 0.6153846153846154
+      },
+      "silent": false,
+      "final_stress_max_abs_diff_MPa": 3.814697265625e-06
+    },
+    {
+      "label": "cal_student32_silent",
+      "kind": "student32_cached",
+      "rve_role": "calibration",
+      "rve_id": "PC-RVE-CALIBRATION-A-001",
+      "completed_increments": 25,
+      "cutbacks": 1,
+      "global_newton_iterations": 42,
+      "user_cpu_s": 25.0,
+      "total_cpu_s": 26.0,
+      "wallclock_reported_s": 30.0,
+      "used_calls": null,
+      "local_newton_work_sum": null,
+      "local_reduction_vs_W8_cal_rec_percent": null,
+      "cache_stats": null,
+      "silent": true,
+      "final_stress_max_abs_diff_MPa": 3.814697265625e-06
+    },
+    {
+      "label": "cal_student32_skip2",
+      "kind": "student32_cached",
+      "rve_role": "calibration",
+      "rve_id": "PC-RVE-CALIBRATION-A-001",
+      "completed_increments": 25,
+      "cutbacks": 1,
+      "global_newton_iterations": 42,
+      "user_cpu_s": 27.0,
+      "total_cpu_s": 32.0,
+      "wallclock_reported_s": 36.0,
+      "used_calls": 317952,
+      "local_newton_work_sum": 4428912,
+      "local_reduction_vs_W8_cal_rec_percent": -4.690610622742706,
+      "cache_stats": {
+        "hits": 525312,
+        "misses": 317952,
+        "calls": 843264,
+        "hit_fraction": 0.6229508196721312
+      },
+      "silent": false,
+      "final_stress_max_abs_diff_MPa": 3.814697265625e-06,
+      "local_newton_work_all_increments": 4539504,
+      "local_reduction_all_increments_percent": -2.310690680777356
+    },
+    {
+      "label": "confirm_student32_silent",
+      "kind": "student32_cached",
+      "rve_role": "confirm",
+      "rve_id": "PC-RVE-FINAL-A-002",
+      "completed_increments": 25,
+      "cutbacks": 1,
+      "global_newton_iterations": 41,
+      "user_cpu_s": 25.0,
+      "total_cpu_s": 26.0,
+      "wallclock_reported_s": 29.0,
+      "used_calls": null,
+      "local_newton_work_sum": null,
+      "local_reduction_vs_W8_cal_rec_percent": null,
+      "cache_stats": null,
+      "silent": true,
+      "final_stress_max_abs_diff_MPa": 7.62939453125e-06
+    },
+    {
+      "label": "final002_off",
+      "kind": "off",
+      "rve_role": "confirm",
+      "rve_id": "PC-RVE-FINAL-A-002",
+      "completed_increments": 25,
+      "cutbacks": 1,
+      "global_newton_iterations": 41,
+      "user_cpu_s": 24.0,
+      "total_cpu_s": 25.0,
+      "wallclock_reported_s": 30.0,
+      "used_calls": null,
+      "local_newton_work_sum": null,
+      "local_reduction_vs_W8_cal_rec_percent": null,
+      "cache_stats": null,
+      "silent": false,
+      "final_stress_max_abs_diff_MPa": 5.684341886080802e-14
+    }
+  ],
+  "compact_students": {
+    "16": {
+      "parameters": 2406,
+      "best_epoch": 110,
+      "validation": {
+        "component_RMSE_MPa": 1.4390252828598022,
+        "component_MAE_MPa": 0.8533192276954651,
+        "mises_of_error_RMSE_MPa": 2.9787702560424805,
+        "max_abs_component_error_MPa": 20.78699493408203,
+        "all_finite": true
+      },
+      "offline": [
+        {
+          "role": "calibration",
+          "rve_id": "PC-RVE-CALIBRATION-A-001",
+          "component_RMSE_MPa": 1.496250033378601,
+          "component_MAE_MPa": 0.9077146053314209,
+          "mises_of_error_RMSE_MPa": 5.215315341949463,
+          "P99_abs_MPa": 5.898688316345215,
+          "max_abs_MPa": 22.83133316040039
+        },
+        {
+          "role": "final002",
+          "rve_id": "PC-RVE-FINAL-A-002",
+          "component_RMSE_MPa": 1.4713656902313232,
+          "component_MAE_MPa": 0.8710281252861023,
+          "mises_of_error_RMSE_MPa": 5.178702354431152,
+          "P99_abs_MPa": 5.946285724639893,
+          "max_abs_MPa": 20.92767333984375
+        }
+      ]
+    },
+    "32": {
+      "parameters": 6342,
+      "best_epoch": 108,
+      "validation": {
+        "component_RMSE_MPa": 1.0177925825119019,
+        "component_MAE_MPa": 0.4885924756526947,
+        "mises_of_error_RMSE_MPa": 2.0962822437286377,
+        "max_abs_component_error_MPa": 16.884044647216797,
+        "all_finite": true
+      },
+      "offline": [
+        {
+          "role": "calibration",
+          "rve_id": "PC-RVE-CALIBRATION-A-001",
+          "component_RMSE_MPa": 1.0140323638916016,
+          "component_MAE_MPa": 0.5027581453323364,
+          "mises_of_error_RMSE_MPa": 3.614352226257324,
+          "P99_abs_MPa": 4.37651252746582,
+          "max_abs_MPa": 16.681636810302734
+        },
+        {
+          "role": "final002",
+          "rve_id": "PC-RVE-FINAL-A-002",
+          "component_RMSE_MPa": 1.023173213005066,
+          "component_MAE_MPa": 0.49855905771255493,
+          "mises_of_error_RMSE_MPa": 3.679434299468994,
+          "P99_abs_MPa": 4.47840690612793,
+          "max_abs_MPa": 15.784867286682129
+        }
+      ]
+    }
+  },
+  "selected_optimized_variant": {
+    "name": "O4_student32_once_early_cache_silent",
+    "model": "compact distilled GRU hidden32, 6342 parameters",
+    "model_seed": 20261224,
+    "cache": "reuse first exact call prediction and trial hidden for each element/IP within one accepted increment; early return before feature extraction on cache hit",
+    "coverage": "one model evaluation per element/IP/increment (345,600 model evaluations out of 898,560 calls in calibration paired log; 552,960 early cache hits)",
+    "logging": "silent production mode; no per-state prediction CSV",
+    "calibration": {
+      "predictor_off_cpu_s": 26,
+      "optimized_cpu_s": 26,
+      "non_silent_optimized_cpu_s": 30,
+      "local_newton_work": 3846334,
+      "local_reduction_percent": -17.227584363612653,
+      "global_iterations": 42
+    },
+    "confirmation_final002": {
+      "predictor_off_cpu_s": 25,
+      "optimized_cpu_s": 26,
+      "predictor_off_wall_s": 30,
+      "optimized_wall_s": 29,
+      "predictor_off_global_iterations": 41,
+      "optimized_global_iterations": 41,
+      "max_abs_final_stress_diff_MPa": 7.62939453125e-06
+    },
+    "decision": "selected and run once on pre-reserved final002; reaches CPU near-parity, not a robust strict CPU speedup"
+  },
+  "interpretation": "Relative to W8 five-GRU production-logged hybrid (~98-100 s CPU), compact student + once-per-increment early cache + silent mode cuts analysis CPU about 3.8x to 26 s. On untouched final002 it remains 1 s above predictor-off (26 vs25 CPU s) and wall is 29 vs30 s in one paired run; therefore claim large overhead removal and near-parity, not confirmed net speedup. The 17.23% internal Newton-work reduction is measured on calibration under identical non-silent logging; final002 silent run cannot report internal work because production logging was intentionally disabled."
+}

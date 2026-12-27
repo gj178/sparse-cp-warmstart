@@ -1,0 +1,26 @@
+{
+  "schema_version": "polycrystal_w8_real_newton_job_v1",
+  "label": "cal_off",
+  "kind": "off",
+  "input": "experiments/polycrystal_w8/loaded_inputs/PC-RVE-CALIBRATION-A-001__W5_UNIAXIAL_TENSION.inp",
+  "input_sha256": "c512b18894678196fd62803c8713d2b233886260d95261df7094fd7184ab4097",
+  "success": true,
+  "abaqus_solver_summary": {
+    "completed_increments": 25,
+    "cutbacks": 1,
+    "global_newton_iterations_including_contact": 42,
+    "equation_solves": 42,
+    "user_cpu_s": 25.0,
+    "total_cpu_s": 26.0,
+    "wallclock_reported_s": 31.0
+  },
+  "solution_check": {
+    "final_stress_rows": 13824,
+    "final_stress_csv_sha256": "1feff9baf62ad9ca22e04b4d85477cf8e25a400cbf0c212391364d9ee657d810",
+    "final_stress_gzip_sha256": "4b22fe20395da46a7c5e8060886bfe8fef72b5c40e0879047688d528f355a525",
+    "final_stress_gzip": "results/polycrystal_w8/newton/cal_off/final_stress_ip.csv.gz",
+    "max_abs_final_stress_vs_original_abaqus_capture_MPa": 5.684341886080802e-14,
+    "rmse_final_stress_vs_original_abaqus_capture_MPa": 5.423777553604883e-15,
+    "accepted_solution_unchanged_at_1e-6_MPa": true
+  }
+}

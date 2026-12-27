@@ -1,0 +1,110 @@
+{
+  "schema_version": "polycrystal_w3_manifest_v1",
+  "artifacts": [
+    {
+      "path": "configs/polycrystal_w3_m04_displacement_paths.json",
+      "bytes": 7801,
+      "sha256": "a2afebaff064b44cdcead40d90f5308d57183c99a0476602f13498088efa8b0e"
+    },
+    {
+      "path": "experiments/polycrystal_w3/displacement/W3_COMPRESSION_RVE030_C12.inp",
+      "bytes": 276185,
+      "sha256": "24f563ba66552723af67c06d206e0fd7601a574a81e032cbfce9562ee256528d"
+    },
+    {
+      "path": "experiments/polycrystal_w3/displacement/W3_NONPROP_CYCLE_RVE030_C12.inp",
+      "bytes": 277154,
+      "sha256": "5cc3a6ffac6ed6615936de2db79dc960940de1ff5fa55a77a2d08236ad937bfa"
+    },
+    {
+      "path": "experiments/polycrystal_w3/displacement/W3_SHEAR_RVE030_C12.inp",
+      "bytes": 276211,
+      "sha256": "798a7e08fbe327e1281ce21260b16187caa149c417e902f56e347c562972e028"
+    },
+    {
+      "path": "experiments/polycrystal_w3/displacement/W3_TENSION_RVE030_C12.inp",
+      "bytes": 276168,
+      "sha256": "b268a56e4df58df7f2b2c5fba3af6769038cf18cab217eb3ad1964ad020f6fb5"
+    },
+    {
+      "path": "experiments/polycrystal_w3/state_ledger_contract/ip_state_ledger_w3.f90",
+      "bytes": 1813,
+      "sha256": "ad5e4753049f38ea55003f1763c7ccb2da367a9ce0d6b486c8ae744ba14c1500"
+    },
+    {
+      "path": "experiments/polycrystal_w3/state_ledger_contract/test_state_ledger_w3.f90",
+      "bytes": 6443,
+      "sha256": "b00d35015607f5b312fb004d76ac684252fa184b87bfde1c045fbee2a9633a70"
+    },
+    {
+      "path": "results/polycrystal_w3/abaqus_w3_solver_summary.json",
+      "bytes": 5284,
+      "sha256": "a20de1449b53f07938eb8f257dd2bb0f6870fa4c2a71fa4977241b4d7c36ba61"
+    },
+    {
+      "path": "results/polycrystal_w3/environment_lock.json",
+      "bytes": 1908,
+      "sha256": "51787cbe889ef48def91330e888d7c59488348926b47f4077a0dbadd907f41a1"
+    },
+    {
+      "path": "results/polycrystal_w3/fig_w3_loading_paths.pdf",
+      "bytes": 22693,
+      "sha256": "214c4ef57da13295669e7999865646d25c08d7b1aa7cef80e89757cfe73a6ecd"
+    },
+    {
+      "path": "results/polycrystal_w3/fig_w3_loading_paths.png",
+      "bytes": 316560,
+      "sha256": "fd926aabd2abd6a8c9e7d622612d79c649daf0f77086332f9546936b9ae44b3e"
+    },
+    {
+      "path": "results/polycrystal_w3/m04_boundary_checks.json",
+      "bytes": 3648,
+      "sha256": "35457eb5daeef132f415384514d20d88f1345756941da3a953080f93a08bb833"
+    },
+    {
+      "path": "results/polycrystal_w3/m04_path_specs_resolved.json",
+      "bytes": 17292,
+      "sha256": "2056e0d6e829657f207a8072c92f8488ca4451c2ac0501357353c344b37a6f40"
+    },
+    {
+      "path": "results/polycrystal_w3/state_contract_fortran_smoke.json",
+      "bytes": 1709,
+      "sha256": "0ffd4095cc37aac3fedad8fa399191d2132bbc9f12500fd7ba9ecae8bbee2884"
+    },
+    {
+      "path": "results/polycrystal_w3/state_contract_fortran_smoke.txt",
+      "bytes": 374,
+      "sha256": "259ac3a5f6e08eeed08bfa0de45b506433e2ecb0ae98ed3c0a7564ae7b2126f3"
+    },
+    {
+      "path": "results/polycrystal_w3/w3_input_manifest.json",
+      "bytes": 2505,
+      "sha256": "26d4af93f3146b98e7515fde76f42d86aa07c22caae173467832990becc6d0ee"
+    },
+    {
+      "path": "src_polycrystal/build_w3.py",
+      "bytes": 14070,
+      "sha256": "967f96a0d27419c338806fdd03a693c924ac7542127f70ae43f569984fcd71fa"
+    },
+    {
+      "path": "src_polycrystal/w3_displacement.py",
+      "bytes": 15287,
+      "sha256": "1aa8b86dd160a7ddfe885c317aef766fbcef9232c04d9a8f7326eede6e2474cb"
+    },
+    {
+      "path": "src_polycrystal/w3_figures.py",
+      "bytes": 2338,
+      "sha256": "723cb86f524172d7e46e72fbceba3c2ab94c05f497e433658e9f6ff6ad7a9e08"
+    },
+    {
+      "path": "tests/test_polycrystal_w3.py",
+      "bytes": 8166,
+      "sha256": "0201d84052215e3db95cb8f14446e22e02556e9fa72e0f5f774cdf49e0332af0"
+    }
+  ],
+  "runtime": {
+    "python": "3.12.10",
+    "numpy": "2.1.3",
+    "matplotlib": "3.9.2"
+  }
+}

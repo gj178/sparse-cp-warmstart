@@ -1,0 +1,76 @@
+{
+  "schema_version": "warmstart_boundary_triptych_package_v1",
+  "status": "author_review_draft_not_submission_approval",
+  "artifacts": [
+    {
+      "path": "manuscript/warmstart_boundary_triptych_paper_en.md",
+      "bytes": 107711,
+      "sha256": "b332d2355207ac3312b0f6032797178c96f45db8ea21d1024df52ca0eb0be876"
+    },
+    {
+      "path": "manuscript/warmstart_boundary_triptych_paper_en.docx",
+      "bytes": 1157295,
+      "sha256": "66400fe5cf3617092a624d0076adb0f668f375592ff75d4dfb436c6a246832f6"
+    },
+    {
+      "path": "manuscript/warmstart_boundary_triptych_paper_en.pdf",
+      "bytes": 1550775,
+      "sha256": "9192f726ed534a0a47f899c0c2a0b29395c2e657ae9161047112a636b1e72c92"
+    },
+    {
+      "path": "manuscript/warmstart_boundary_triptych_highlights.txt",
+      "bytes": 349,
+      "sha256": "99520ca2d5017791b499c6f1ca3a2dedd1945a4c6e2fea1c14bb6534f9029cd8"
+    },
+    {
+      "path": "manuscript/warmstart_boundary_triptych_claim_map.csv",
+      "bytes": 4643,
+      "sha256": "309ec1cb5c8faa2e9c64f1137d45481cd64fcd7bc0615f46b18aeb48bd28d84b"
+    },
+    {
+      "path": "manuscript/warmstart_boundary_triptych_submission_notes_zh.md",
+      "bytes": 3099,
+      "sha256": "c1884841171805a54ce58ed8ff907f66d86ae5afd5a1fefe4626c17cf26a7230"
+    },
+    {
+      "path": "manuscript/graphical_abstract_triptych.png",
+      "bytes": 111834,
+      "sha256": "f131be98928309fae5d0af35675985f68914bc35ddc9c16b9e11816ce68d7224"
+    },
+    {
+      "path": "manuscript/graphical_abstract_triptych.pdf",
+      "bytes": 29278,
+      "sha256": "60bbd82d33ef6860f0782380c4600d20a7af93e850b771e9422da33605ebf932"
+    },
+    {
+      "path": "src_model/audit_triptych_submission.py",
+      "bytes": 6013,
+      "sha256": "00899fad37ccbaef0c00404d0a72727ccc3f8e80277f44a915f02b5f2a52c62c"
+    },
+    {
+      "path": "src_model/render_triptych_graphical_abstract.py",
+      "bytes": 3644,
+      "sha256": "4eda1b32467551312381393153981c31cee19ea1241cf2016e261bef674074b2"
+    },
+    {
+      "path": "results/polycrystal_closure/figures/fig1_validation_accuracy.png",
+      "bytes": 59009,
+      "sha256": "d228ed997e65dbfc85de709fcf4b62f845ebe1245923dc5d1d1ad1f11ef001eb"
+    },
+    {
+      "path": "results/polycrystal_closure/figures/fig2_inner_newton_reduction.png",
+      "bytes": 52343,
+      "sha256": "fd3ee61f6f0cef4787ae87e6a9b341384b31acc3153562398f6e22ac23ea8978"
+    },
+    {
+      "path": "results/polycrystal_closure/figures/fig3_cpu_cost_decomposition.png",
+      "bytes": 63598,
+      "sha256": "168acc754f734173716caeae4d6352c0b2f9cf5e3e8f3478bd17c72e432dc7bd"
+    },
+    {
+      "path": "results/polycrystal_closure/figures/fig4_alternating_timing.png",
+      "bytes": 102042,
+      "sha256": "9a101bb6764b3b667a2a66279676bb98fbeb69ca003051ff7fc0860e096ae844"
+    }
+  ]
+}

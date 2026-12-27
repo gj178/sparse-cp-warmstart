@@ -1,0 +1,45 @@
+{
+  "schema_version": "polycrystal_w12_path_capture_v1",
+  "rve_id": "PC-RVE-TRAIN-A-002",
+  "role": "train",
+  "path_key": "compression",
+  "path_id": "W5_UNIAXIAL_COMPRESSION",
+  "family": "uniaxial_macro_stress_compression",
+  "status": "accepted_live_capture_converted_to_hdf5",
+  "hdf5": "data_polycrystal_w12/multipath/PC-RVE-TRAIN-A-002__compression-accepted-v1.h5",
+  "hdf5_bytes": 68080320,
+  "hdf5_sha256": "17fb6879c8226562a1c8a1eebf3ef80d8db91f8e1defdc9ec9ee5fa66e41da06",
+  "shape": {
+    "accepted_increments": 25,
+    "elements": 1728,
+    "ip_per_element": 8,
+    "rows": 345600
+  },
+  "checks": {
+    "all_finite": true,
+    "previous_stress_vs_next_truth_max_abs_MPa": 0.0,
+    "element_ip_order_verified": true
+  },
+  "source": {
+    "input_sha256": "d0dc1f4fbaeea8b7c8817e2186a9a65eb4375e9db22ae12514c23e9b030e7c14",
+    "raw_capture_sha256": "bd138446c615ca22cc9c7f3a7c34e4aa8ebae3b528396309f6149139f3116f55",
+    "raw_bytes": 574387655,
+    "raw_deleted": true
+  },
+  "target_global_increment_mean_MPa": [
+    -6.762572353988272,
+    -0.0004649208356906863,
+    -0.00044718556771197607,
+    -1.890312049733112e-05,
+    3.426602929890183e-05,
+    -2.2751765738428408e-05
+  ],
+  "target_global_increment_rms_MPa": [
+    11.882556689980657,
+    3.4310899471661354,
+    3.201384350592256,
+    2.1146934547088647,
+    2.0283995308497658,
+    2.296120097052608
+  ]
+}

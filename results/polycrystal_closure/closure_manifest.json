@@ -1,0 +1,137 @@
+{
+  "schema_version": "polycrystal_w18_closure_manifest_v1",
+  "generated_at_utc": "2026-12-27T12:36:15.146402+00:00",
+  "artifacts": [
+    {
+      "path": "docs/polycrystal_closure/RELEASE_README.md",
+      "bytes": 1270,
+      "sha256": "f55187d39ae4282501a3b9edd65d7c7e14e4d895672ae8301fef6352cf23b146"
+    },
+    {
+      "path": "docs/polycrystal_closure/polycrystal_methods_boundary_report_zh.md",
+      "bytes": 13455,
+      "sha256": "e24f9a220525a97160b1a413521d2a45b0a1c056846551f48f5431118e664934"
+    },
+    {
+      "path": "docs/polycrystal_post_w16_revised_plan_zh.md",
+      "bytes": 6874,
+      "sha256": "a955229714eabdffd0eb0ab30d7115ab2e0e1f894702fec7cce9771513addb3c"
+    },
+    {
+      "path": "docs/polycrystal_w19/w19_matched_silent_timing_zh.md",
+      "bytes": 5610,
+      "sha256": "e6e2a330fb71cb3a8e0ed2ad457958a0a0f5f3638b21b56073c07ac483e0a0e4"
+    },
+    {
+      "path": "results/polycrystal_closure/claim_ledger.json",
+      "bytes": 9479,
+      "sha256": "e20cc4c4886e0fd4c60e3dd752ebad068de24ef1ee6e240e9e6c0b7f9f8e8d0e"
+    },
+    {
+      "path": "results/polycrystal_closure/cost_decomposition.json",
+      "bytes": 4392,
+      "sha256": "f1522d609b3a2aef7856ebe9576b2ade3a6b26d5dccd49337a4bd44aefe9716d"
+    },
+    {
+      "path": "results/polycrystal_closure/figure_source_manifest.json",
+      "bytes": 1877,
+      "sha256": "6fe16d20786b828cafcf28344e89fbda9714c6a1cfc9b4468f947c42baed45d8"
+    },
+    {
+      "path": "results/polycrystal_closure/figures/data/cost_decomposition.csv",
+      "bytes": 1255,
+      "sha256": "7d85509e80fc19a843f559602afbade97855345a0ef862c0bb9cf9b52d715aa1"
+    },
+    {
+      "path": "results/polycrystal_closure/figures/data/timing_pairs.csv",
+      "bytes": 183,
+      "sha256": "615b9961bc22a760d1433e16ab9d3ba0e4169d39b5ce4191187f0beb600327ee"
+    },
+    {
+      "path": "results/polycrystal_closure/figures/fig1_validation_accuracy.pdf",
+      "bytes": 17221,
+      "sha256": "d737eecc3d51385054e0df0eb201a08e6bfc8e26571569d1485b683897ef2631"
+    },
+    {
+      "path": "results/polycrystal_closure/figures/fig1_validation_accuracy.png",
+      "bytes": 59009,
+      "sha256": "d228ed997e65dbfc85de709fcf4b62f845ebe1245923dc5d1d1ad1f11ef001eb"
+    },
+    {
+      "path": "results/polycrystal_closure/figures/fig2_inner_newton_reduction.pdf",
+      "bytes": 17406,
+      "sha256": "d41b2d9204de16ae859da204f4bb92b6ee599432836a58810a77cab57eeb540a"
+    },
+    {
+      "path": "results/polycrystal_closure/figures/fig2_inner_newton_reduction.png",
+      "bytes": 52343,
+      "sha256": "fd3ee61f6f0cef4787ae87e6a9b341384b31acc3153562398f6e22ac23ea8978"
+    },
+    {
+      "path": "results/polycrystal_closure/figures/fig3_cpu_cost_decomposition.pdf",
+      "bytes": 18166,
+      "sha256": "882febe447603501bf1fa4b2f00dc5c6d8ab9ab956fa7ced0f89fca683567823"
+    },
+    {
+      "path": "results/polycrystal_closure/figures/fig3_cpu_cost_decomposition.png",
+      "bytes": 63598,
+      "sha256": "168acc754f734173716caeae4d6352c0b2f9cf5e3e8f3478bd17c72e432dc7bd"
+    },
+    {
+      "path": "results/polycrystal_closure/figures/fig4_alternating_timing.pdf",
+      "bytes": 17940,
+      "sha256": "895f2ace441145484fa951cdf9ff9cf147a0e964aba273a45601c7a6b410b77c"
+    },
+    {
+      "path": "results/polycrystal_closure/figures/fig4_alternating_timing.png",
+      "bytes": 102042,
+      "sha256": "9a101bb6764b3b667a2a66279676bb98fbeb69ca003051ff7fc0860e096ae844"
+    },
+    {
+      "path": "results/polycrystal_closure/internal_review.json",
+      "bytes": 855,
+      "sha256": "bd14c2358d738bf3755157e5d06571916dafe11a65e83749f025082b848b388b"
+    },
+    {
+      "path": "results/polycrystal_closure/polycrystal_boundary_release_candidate.zip",
+      "bytes": 604707,
+      "sha256": "469f35b0eab55ac50edd1eb0e050db2f9c7e00a1d6a4ffaec8a1256d19aeaba8"
+    },
+    {
+      "path": "results/polycrystal_closure/release_candidate_manifest.json",
+      "bytes": 987,
+      "sha256": "ded5159f486b03aa6952fabd72263b06b2e85b6dbbc19dbf40eb8846800b09c5"
+    },
+    {
+      "path": "results/polycrystal_closure/statistical_scope.json",
+      "bytes": 3114,
+      "sha256": "8241a524cb9549bef2721f18ada921e57aa9e6b257d0cea67a7aeaa341642f33"
+    },
+    {
+      "path": "results/polycrystal_w19/tension_matched_timing_report.json",
+      "bytes": 13956,
+      "sha256": "bb3b2c2e5c409f976b2c3d762bed4783a342a1cd2f941c197700bbdd85f37a48"
+    },
+    {
+      "path": "src_polycrystal/build_closure.py",
+      "bytes": 23116,
+      "sha256": "b790bc1cd69dcdf2e44c40ca3ea4db7b48c3ce5fd92804a8177b9f2c347ce9f6"
+    },
+    {
+      "path": "src_polycrystal/w19_matched_silent_timing.py",
+      "bytes": 13922,
+      "sha256": "91f56711041f35e14df0536ce09ef86b28e8237851c5038fdcb9618dd22a909f"
+    },
+    {
+      "path": "tests/test_polycrystal_closure.py",
+      "bytes": 5270,
+      "sha256": "c0d155d824a1d7d1de2817ef0c634f75996a9a32f230c2f57c4d6989efa3e6f4"
+    },
+    {
+      "path": "tests/test_polycrystal_w19.py",
+      "bytes": 5067,
+      "sha256": "1b4288afb6be2b55fdd1034e251ae64747ec4fcd2c1a3263cc8701f431560310"
+    }
+  ],
+  "note": "Manifest excludes itself; release-candidate ZIP SHA is also recorded in release_candidate_manifest.json."
+}

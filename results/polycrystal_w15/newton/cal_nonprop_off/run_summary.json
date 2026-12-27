@@ -1,0 +1,20 @@
+{
+  "schema_version": "polycrystal_w15_real_newton_run_v1",
+  "label": "cal_nonprop_off",
+  "path_key": "nonprop",
+  "mode": "off",
+  "expert": "off",
+  "success": true,
+  "elapsed_wall_including_compile_s": 70.73798942565918,
+  "abaqus_solver_summary": {
+    "completed_increments": 45,
+    "cutbacks": 1,
+    "global_newton_iterations_including_contact": 83,
+    "equation_solves": 83,
+    "user_cpu_s": 49.0,
+    "total_cpu_s": 50.0,
+    "wallclock_reported_s": 59.0
+  },
+  "prediction_and_local_newton": null,
+  "scope": "calibration-only predictor-off baseline; no production repeated timing claim"
+}

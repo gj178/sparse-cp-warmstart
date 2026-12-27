@@ -1,0 +1,10 @@
+{
+  "schema_version": "polycrystal_w9_optimized_assets_v1",
+  "kind": "distilled_compact_gru",
+  "hidden": 16,
+  "seed": 20261224,
+  "checkpoint": "models/polycrystal_w9/compact_gru16_seed20261224/student.pt",
+  "checkpoint_sha256": "36f0bf506401df2b5c2b911c297beb13db4a749fdb0d1354815486c18ebb5d6e",
+  "gru_model_0_bin_sha256": "e928c3d1749581b0a2817dc51fc23913f7c95fd2b2aff5adfdc10ae5a499efb7",
+  "residual_normalizer_bin_sha256": "d34dbfe5c3019fd8305f9a33a06f54f5eff9498cada10b4ed34cce3e28857103"
+}

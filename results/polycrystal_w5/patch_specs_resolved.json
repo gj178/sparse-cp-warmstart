@@ -1,0 +1,97 @@
+{
+  "schema_version": "polycrystal_w5_patch_specs_resolved_v1",
+  "study_id": "PC-W5-PATCH-CUBE-CU-v1",
+  "amplitudes": {
+    "W5P_RAMP": {
+      "name": "W5P_RAMP",
+      "definition": {
+        "name": "W5P_RAMP",
+        "kind": "tabular",
+        "points": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0
+          ]
+        ]
+      },
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ]
+    }
+  },
+  "paths": [
+    {
+      "id": "W5_PBC_ELASTIC_PATCH",
+      "family": "homogeneous_elastic_patch",
+      "step_name": "W5_PBC_ELASTIC_PATCH",
+      "time_period": 1.0,
+      "resolution": 12,
+      "description": "Uniform cube orientation small-strain combined normal/shear macro-gradient patch.",
+      "common_step": {
+        "max_increments": 10,
+        "initial_increment": 1.0,
+        "minimum_increment": 1e-06,
+        "maximum_increment": 1.0
+      },
+      "macro_prescriptions": [
+        {
+          "axis": "X",
+          "dof": 1,
+          "value": 1e-05,
+          "amplitude": "W5P_RAMP"
+        },
+        {
+          "axis": "Y",
+          "dof": 1,
+          "value": 2e-05,
+          "amplitude": "W5P_RAMP"
+        }
+      ],
+      "history_sets": [
+        {
+          "set": "W45_MACRO_X",
+          "components": "U1, RF1"
+        },
+        {
+          "set": "W45_MACRO_Y",
+          "components": "U1, RF1"
+        }
+      ]
+    }
+  ],
+  "solver_input": {
+    "path_id": "W5_PBC_ELASTIC_PATCH",
+    "family": "homogeneous_elastic_patch",
+    "resolution": 12,
+    "regular_node_count": 2197,
+    "boundary_node_count": 866,
+    "orbit_count": 397,
+    "forest_edge_count": 469,
+    "equation_count": 1407,
+    "macro_node_ids": {
+      "X": 2198,
+      "Y": 2199,
+      "Z": 2200
+    },
+    "anchor_node_id": 1,
+    "macro_prescription_count": 2,
+    "used_amplitudes": [
+      "W5P_RAMP"
+    ],
+    "base_text_sha256": "be414317e447dd6a6ad8e3cc439ec71acbf1720dbfdd3e81e16d1627d7bab0ac",
+    "deck_path": "experiments/polycrystal_w5/patch/W5_PBC_ELASTIC_PATCH_CUBE_C12.inp",
+    "deck_sha256": "9d39337917a67057a7298924afd55917b5a0aff2a696182c737cb796a10c10b6",
+    "identity_material_tables": 30
+  }
+}

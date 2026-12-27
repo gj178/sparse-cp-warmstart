@@ -1,0 +1,872 @@
+{
+  "schema_version": "polycrystal_m04_periodic_resolved_v1",
+  "protocol_id": "PC-W45-M04-PERIODIC-V1",
+  "status": "w4_w5_periodic_implementation_and_initial_screening_not_final_protocol",
+  "config": "configs/polycrystal_w45_m04_periodic_paths.json",
+  "config_sha256": "4bfa7b51bb61c5dcfa2448d93bd2a89c7cb423d381f64e9024835bb62e305b0a",
+  "base_deck": "experiments/polycrystal_w2/candidates/PC-W2-RVE030-C12_C3D8.inp",
+  "base_deck_sha256": "6817c817fd3bf0e12d3f61f79e2e7e262e699c80ca4637e932b6210949192b1b",
+  "amplitudes": {
+    "W45_RAMP": {
+      "name": "W45_RAMP",
+      "definition": {
+        "name": "W45_RAMP",
+        "kind": "tabular",
+        "points": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.1,
+            0.1
+          ],
+          [
+            0.2,
+            0.2
+          ],
+          [
+            0.3,
+            0.3
+          ],
+          [
+            0.4,
+            0.4
+          ],
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0.6,
+            0.6
+          ],
+          [
+            0.7,
+            0.7
+          ],
+          [
+            0.8,
+            0.8
+          ],
+          [
+            0.9,
+            0.9
+          ],
+          [
+            1.0,
+            1.0
+          ]
+        ]
+      },
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.1
+        ],
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.3,
+          0.3
+        ],
+        [
+          0.4,
+          0.4
+        ],
+        [
+          0.5,
+          0.5
+        ],
+        [
+          0.6,
+          0.6
+        ],
+        [
+          0.7,
+          0.7
+        ],
+        [
+          0.8,
+          0.8
+        ],
+        [
+          0.9,
+          0.9
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    "W45_AX_COS": {
+      "name": "W45_AX_COS",
+      "definition": {
+        "name": "W45_AX_COS",
+        "kind": "one_minus_cos",
+        "time_period": 1.0
+      },
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.05,
+          0.04894348370484647
+        ],
+        [
+          0.1,
+          0.19098300562505255
+        ],
+        [
+          0.15000000000000002,
+          0.412214747707527
+        ],
+        [
+          0.2,
+          0.6909830056250525
+        ],
+        [
+          0.25,
+          0.9999999999999999
+        ],
+        [
+          0.30000000000000004,
+          1.3090169943749475
+        ],
+        [
+          0.35000000000000003,
+          1.587785252292473
+        ],
+        [
+          0.4,
+          1.8090169943749475
+        ],
+        [
+          0.45,
+          1.9510565162951536
+        ],
+        [
+          0.5,
+          2.0
+        ],
+        [
+          0.55,
+          1.9510565162951536
+        ],
+        [
+          0.6000000000000001,
+          1.8090169943749472
+        ],
+        [
+          0.65,
+          1.5877852522924734
+        ],
+        [
+          0.7000000000000001,
+          1.3090169943749475
+        ],
+        [
+          0.75,
+          1.0000000000000002
+        ],
+        [
+          0.8,
+          0.6909830056250528
+        ],
+        [
+          0.8500000000000001,
+          0.4122147477075263
+        ],
+        [
+          0.9,
+          0.19098300562505266
+        ],
+        [
+          0.9500000000000001,
+          0.04894348370484647
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    "W45_LAT_SIN": {
+      "name": "W45_LAT_SIN",
+      "definition": {
+        "name": "W45_LAT_SIN",
+        "kind": "sine",
+        "time_period": 1.0
+      },
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.05,
+          0.3090169943749474
+        ],
+        [
+          0.1,
+          0.5877852522924731
+        ],
+        [
+          0.15000000000000002,
+          0.8090169943749475
+        ],
+        [
+          0.2,
+          0.9510565162951535
+        ],
+        [
+          0.25,
+          1.0
+        ],
+        [
+          0.30000000000000004,
+          0.9510565162951535
+        ],
+        [
+          0.35000000000000003,
+          0.8090169943749475
+        ],
+        [
+          0.4,
+          0.5877852522924732
+        ],
+        [
+          0.45,
+          0.3090169943749475
+        ],
+        [
+          0.5,
+          0.0
+        ],
+        [
+          0.55,
+          -0.30901699437494773
+        ],
+        [
+          0.6000000000000001,
+          -0.5877852522924734
+        ],
+        [
+          0.65,
+          -0.8090169943749473
+        ],
+        [
+          0.7000000000000001,
+          -0.9510565162951535
+        ],
+        [
+          0.75,
+          -1.0
+        ],
+        [
+          0.8,
+          -0.9510565162951536
+        ],
+        [
+          0.8500000000000001,
+          -0.809016994374947
+        ],
+        [
+          0.9,
+          -0.5877852522924734
+        ],
+        [
+          0.9500000000000001,
+          -0.3090169943749477
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ]
+    }
+  },
+  "paths": [
+    {
+      "id": "W45_PBC_TENSION",
+      "family": "tension",
+      "step_name": "W45_PBC_TENSION",
+      "time_period": 1.0,
+      "resolution": 12,
+      "description": "Periodic-fluctuation macro-strain tension ramp: Hxx=+0.02, Hyy=Hzz=-0.006*t (fixed lateral contraction ratio 0.3).",
+      "common_step": {
+        "max_increments": 10000,
+        "initial_increment": 0.01,
+        "minimum_increment": 1e-08,
+        "maximum_increment": 0.05
+      },
+      "macro_prescriptions": [
+        {
+          "axis": "X",
+          "dof": 1,
+          "value": 0.02,
+          "amplitude": "W45_RAMP"
+        },
+        {
+          "axis": "Y",
+          "dof": 2,
+          "value": -0.006,
+          "amplitude": "W45_RAMP"
+        },
+        {
+          "axis": "Z",
+          "dof": 3,
+          "value": -0.006,
+          "amplitude": "W45_RAMP"
+        }
+      ],
+      "history_sets": [
+        {
+          "set": "W45_MACRO_X",
+          "components": "U1, U2, U3, RF1, RF2, RF3"
+        },
+        {
+          "set": "W45_MACRO_Y",
+          "components": "U1, U2, U3, RF1, RF2, RF3"
+        },
+        {
+          "set": "W45_MACRO_Z",
+          "components": "U1, U2, U3, RF1, RF2, RF3"
+        }
+      ],
+      "macro_strain_endpoint": [
+        0.02,
+        -0.006,
+        -0.006,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "W45_PBC_COMPRESSION",
+      "family": "compression",
+      "step_name": "W45_PBC_COMPRESSION",
+      "time_period": 1.0,
+      "resolution": 12,
+      "description": "Periodic-fluctuation macro-strain compression ramp: Hxx=-0.02*t, Hyy=Hzz=+0.006*t.",
+      "common_step": {
+        "max_increments": 10000,
+        "initial_increment": 0.01,
+        "minimum_increment": 1e-08,
+        "maximum_increment": 0.05
+      },
+      "macro_prescriptions": [
+        {
+          "axis": "X",
+          "dof": 1,
+          "value": -0.02,
+          "amplitude": "W45_RAMP"
+        },
+        {
+          "axis": "Y",
+          "dof": 2,
+          "value": 0.006,
+          "amplitude": "W45_RAMP"
+        },
+        {
+          "axis": "Z",
+          "dof": 3,
+          "value": 0.006,
+          "amplitude": "W45_RAMP"
+        }
+      ],
+      "history_sets": [
+        {
+          "set": "W45_MACRO_X",
+          "components": "U1, U2, U3, RF1, RF2, RF3"
+        },
+        {
+          "set": "W45_MACRO_Y",
+          "components": "U1, RF2"
+        },
+        {
+          "set": "W45_MACRO_Z",
+          "components": "U1, RF3"
+        }
+      ],
+      "macro_strain_endpoint": [
+        -0.02,
+        0.006,
+        0.006,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "W45_PBC_SHEAR",
+      "family": "shear",
+      "step_name": "W45_PBC_SHEAR",
+      "time_period": 1.0,
+      "resolution": 12,
+      "description": "Periodic-fluctuation simple shear: H_xy=du_x/dY=+0.02*t, so the y-positive face jumps +x relative to y-negative.",
+      "common_step": {
+        "max_increments": 10000,
+        "initial_increment": 0.01,
+        "minimum_increment": 1e-08,
+        "maximum_increment": 0.05
+      },
+      "macro_prescriptions": [
+        {
+          "axis": "Y",
+          "dof": 1,
+          "value": 0.02,
+          "amplitude": "W45_RAMP"
+        }
+      ],
+      "history_sets": [
+        {
+          "set": "W45_MACRO_X",
+          "components": "U1, RF1"
+        },
+        {
+          "set": "W45_MACRO_Y",
+          "components": "U1, U2, U3, RF1, RF2, RF3"
+        },
+        {
+          "set": "W45_MACRO_Z",
+          "components": "U1, RF3"
+        }
+      ],
+      "macro_strain_endpoint": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.02,
+        0.0
+      ]
+    },
+    {
+      "id": "W45_PBC_NONPROP_CYCLE",
+      "family": "nonproportional_cyclic",
+      "step_name": "W45_PBC_NONPROP_CYCLE",
+      "time_period": 1.0,
+      "resolution": 12,
+      "description": "One closed periodic macro-strain loop: Hxx=0.006*(1-cos(2*pi*t)); Hyy=0.008*sin(2*pi*t); other macro components zero.",
+      "common_step": {
+        "max_increments": 10000,
+        "initial_increment": 0.005,
+        "minimum_increment": 1e-08,
+        "maximum_increment": 0.025
+      },
+      "macro_prescriptions": [
+        {
+          "axis": "X",
+          "dof": 1,
+          "value": 0.006,
+          "amplitude": "W45_AX_COS"
+        },
+        {
+          "axis": "Y",
+          "dof": 2,
+          "value": 0.008,
+          "amplitude": "W45_LAT_SIN"
+        }
+      ],
+      "history_sets": [
+        {
+          "set": "W45_MACRO_X",
+          "components": "U1, U2, U3, RF1, RF2, RF3"
+        },
+        {
+          "set": "W45_MACRO_Y",
+          "components": "U1, U2, U3, RF1, RF2, RF3"
+        },
+        {
+          "set": "W45_MACRO_Z",
+          "components": "U1, RF3"
+        }
+      ],
+      "macro_strain_extrema": {
+        "t0": [
+          0.0,
+          0.0
+        ],
+        "t0.25": [
+          0.006,
+          0.008
+        ],
+        "t0.5": [
+          0.012,
+          0.0
+        ],
+        "t0.75": [
+          0.006,
+          -0.008
+        ],
+        "t1": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "termination_policy": {
+    "target_step_time": 1.0,
+    "target_time_absolute_tolerance": 1e-08,
+    "success_criteria": [
+      "Abaqus job completes successfully at step time 1.0",
+      "all requested stress strain state reaction and displacement fields are finite on every accepted frame",
+      "reference-node displacement histories follow prescribed macro jumps",
+      "periodic equation residuals are zero to Abaqus solver constraint tolerance"
+    ],
+    "failure_criteria": [
+      "unsuccessful input or solver exit",
+      "early termination",
+      "nonfinite fields",
+      "reference displacement path error",
+      "missing runs or unreconciled attempts"
+    ]
+  },
+  "boundary_method": {
+    "name": "periodic_fluctuation_spanning_forest_v1",
+    "unknown_field": "u = H(t) X + w, with w periodic on opposite faces",
+    "macro_reference_nodes": "three unattached part nodes W45_MACRO_X/Y/Z carry Delta_axis_i=(H*L)_{i,axis}",
+    "constraints": "one independent opposite-face tree edge per boundary-node orbit per displacement component; u(child)-u(parent)=sign*Delta_axis",
+    "rigid_translation": "corner node (0,0,0) has U1=U2=U3=0; only translations are removed because macro H carries deformation",
+    "macro_strain_control": "all nine reference DOFs are prescribed (unspecified entries are zero); lateral macro strain is prescribed where listed, so these are macro-strain-controlled periodic paths, not unknown-macro-stress mixed paths"
+  },
+  "solver_inputs": [
+    {
+      "path_id": "W45_PBC_TENSION",
+      "family": "tension",
+      "resolution": 12,
+      "regular_node_count": 2197,
+      "boundary_node_count": 866,
+      "orbit_count": 397,
+      "forest_edge_count": 469,
+      "equation_count": 1407,
+      "macro_node_ids": {
+        "X": 2198,
+        "Y": 2199,
+        "Z": 2200
+      },
+      "anchor_node_id": 1,
+      "macro_prescription_count": 3,
+      "used_amplitudes": [
+        "W45_RAMP"
+      ],
+      "base_text_sha256": "6817c817fd3bf0e12d3f61f79e2e7e262e699c80ca4637e932b6210949192b1b",
+      "macro_jump_samples": {
+        "0.0": {
+          "X1": 0.0,
+          "X2": 0.0,
+          "X3": 0.0,
+          "Y1": 0.0,
+          "Y2": -0.0,
+          "Y3": 0.0,
+          "Z1": 0.0,
+          "Z2": 0.0,
+          "Z3": -0.0
+        },
+        "0.25": {
+          "X1": 0.005,
+          "X2": 0.0,
+          "X3": 0.0,
+          "Y1": 0.0,
+          "Y2": -0.0015,
+          "Y3": 0.0,
+          "Z1": 0.0,
+          "Z2": 0.0,
+          "Z3": -0.0015
+        },
+        "0.5": {
+          "X1": 0.01,
+          "X2": 0.0,
+          "X3": 0.0,
+          "Y1": 0.0,
+          "Y2": -0.003,
+          "Y3": 0.0,
+          "Z1": 0.0,
+          "Z2": 0.0,
+          "Z3": -0.003
+        },
+        "0.75": {
+          "X1": 0.015,
+          "X2": 0.0,
+          "X3": 0.0,
+          "Y1": 0.0,
+          "Y2": -0.0045000000000000005,
+          "Y3": 0.0,
+          "Z1": 0.0,
+          "Z2": 0.0,
+          "Z3": -0.0045000000000000005
+        },
+        "1.0": {
+          "X1": 0.02,
+          "X2": 0.0,
+          "X3": 0.0,
+          "Y1": 0.0,
+          "Y2": -0.006,
+          "Y3": 0.0,
+          "Z1": 0.0,
+          "Z2": 0.0,
+          "Z3": -0.006
+        }
+      },
+      "deck_path": "experiments/polycrystal_w45/periodic/W45_PBC_TENSION_RVE030_C12.inp",
+      "deck_sha256": "9b4852ff3bd7c65edbfa9cbc8a79ca33b60fbdff2328484861f7553cd92c6919",
+      "deck_bytes": 347015
+    },
+    {
+      "path_id": "W45_PBC_COMPRESSION",
+      "family": "compression",
+      "resolution": 12,
+      "regular_node_count": 2197,
+      "boundary_node_count": 866,
+      "orbit_count": 397,
+      "forest_edge_count": 469,
+      "equation_count": 1407,
+      "macro_node_ids": {
+        "X": 2198,
+        "Y": 2199,
+        "Z": 2200
+      },
+      "anchor_node_id": 1,
+      "macro_prescription_count": 3,
+      "used_amplitudes": [
+        "W45_RAMP"
+      ],
+      "base_text_sha256": "6817c817fd3bf0e12d3f61f79e2e7e262e699c80ca4637e932b6210949192b1b",
+      "macro_jump_samples": {
+        "0.0": {
+          "X1": -0.0,
+          "X2": 0.0,
+          "X3": 0.0,
+          "Y1": 0.0,
+          "Y2": 0.0,
+          "Y3": 0.0,
+          "Z1": 0.0,
+          "Z2": 0.0,
+          "Z3": 0.0
+        },
+        "0.25": {
+          "X1": -0.005,
+          "X2": 0.0,
+          "X3": 0.0,
+          "Y1": 0.0,
+          "Y2": 0.0015,
+          "Y3": 0.0,
+          "Z1": 0.0,
+          "Z2": 0.0,
+          "Z3": 0.0015
+        },
+        "0.5": {
+          "X1": -0.01,
+          "X2": 0.0,
+          "X3": 0.0,
+          "Y1": 0.0,
+          "Y2": 0.003,
+          "Y3": 0.0,
+          "Z1": 0.0,
+          "Z2": 0.0,
+          "Z3": 0.003
+        },
+        "0.75": {
+          "X1": -0.015,
+          "X2": 0.0,
+          "X3": 0.0,
+          "Y1": 0.0,
+          "Y2": 0.0045000000000000005,
+          "Y3": 0.0,
+          "Z1": 0.0,
+          "Z2": 0.0,
+          "Z3": 0.0045000000000000005
+        },
+        "1.0": {
+          "X1": -0.02,
+          "X2": 0.0,
+          "X3": 0.0,
+          "Y1": 0.0,
+          "Y2": 0.006,
+          "Y3": 0.0,
+          "Z1": 0.0,
+          "Z2": 0.0,
+          "Z3": 0.006
+        }
+      },
+      "deck_path": "experiments/polycrystal_w45/periodic/W45_PBC_COMPRESSION_RVE030_C12.inp",
+      "deck_sha256": "4bcf8b755c9f41c44045cf2feb8076ba66a6b38aa0b7479ff38ebf7269fbee0f",
+      "deck_bytes": 346958
+    },
+    {
+      "path_id": "W45_PBC_SHEAR",
+      "family": "shear",
+      "resolution": 12,
+      "regular_node_count": 2197,
+      "boundary_node_count": 866,
+      "orbit_count": 397,
+      "forest_edge_count": 469,
+      "equation_count": 1407,
+      "macro_node_ids": {
+        "X": 2198,
+        "Y": 2199,
+        "Z": 2200
+      },
+      "anchor_node_id": 1,
+      "macro_prescription_count": 1,
+      "used_amplitudes": [
+        "W45_RAMP"
+      ],
+      "base_text_sha256": "6817c817fd3bf0e12d3f61f79e2e7e262e699c80ca4637e932b6210949192b1b",
+      "macro_jump_samples": {
+        "0.0": {
+          "X1": 0.0,
+          "X2": 0.0,
+          "X3": 0.0,
+          "Y1": 0.0,
+          "Y2": 0.0,
+          "Y3": 0.0,
+          "Z1": 0.0,
+          "Z2": 0.0,
+          "Z3": 0.0
+        },
+        "0.25": {
+          "X1": 0.0,
+          "X2": 0.0,
+          "X3": 0.0,
+          "Y1": 0.005,
+          "Y2": 0.0,
+          "Y3": 0.0,
+          "Z1": 0.0,
+          "Z2": 0.0,
+          "Z3": 0.0
+        },
+        "0.5": {
+          "X1": 0.0,
+          "X2": 0.0,
+          "X3": 0.0,
+          "Y1": 0.01,
+          "Y2": 0.0,
+          "Y3": 0.0,
+          "Z1": 0.0,
+          "Z2": 0.0,
+          "Z3": 0.0
+        },
+        "0.75": {
+          "X1": 0.0,
+          "X2": 0.0,
+          "X3": 0.0,
+          "Y1": 0.015,
+          "Y2": 0.0,
+          "Y3": 0.0,
+          "Z1": 0.0,
+          "Z2": 0.0,
+          "Z3": 0.0
+        },
+        "1.0": {
+          "X1": 0.0,
+          "X2": 0.0,
+          "X3": 0.0,
+          "Y1": 0.02,
+          "Y2": 0.0,
+          "Y3": 0.0,
+          "Z1": 0.0,
+          "Z2": 0.0,
+          "Z3": 0.0
+        }
+      },
+      "deck_path": "experiments/polycrystal_w45/periodic/W45_PBC_SHEAR_RVE030_C12.inp",
+      "deck_sha256": "707ffbe1c6b9f5ab6be8d0c251dfc417cd8f295f338c498bcd9085b2319f4f08",
+      "deck_bytes": 346921
+    },
+    {
+      "path_id": "W45_PBC_NONPROP_CYCLE",
+      "family": "nonproportional_cyclic",
+      "resolution": 12,
+      "regular_node_count": 2197,
+      "boundary_node_count": 866,
+      "orbit_count": 397,
+      "forest_edge_count": 469,
+      "equation_count": 1407,
+      "macro_node_ids": {
+        "X": 2198,
+        "Y": 2199,
+        "Z": 2200
+      },
+      "anchor_node_id": 1,
+      "macro_prescription_count": 2,
+      "used_amplitudes": [
+        "W45_AX_COS",
+        "W45_LAT_SIN"
+      ],
+      "base_text_sha256": "6817c817fd3bf0e12d3f61f79e2e7e262e699c80ca4637e932b6210949192b1b",
+      "macro_jump_samples": {
+        "0.0": {
+          "X1": 0.0,
+          "X2": 0.0,
+          "X3": 0.0,
+          "Y1": 0.0,
+          "Y2": 0.0,
+          "Y3": 0.0,
+          "Z1": 0.0,
+          "Z2": 0.0,
+          "Z3": 0.0
+        },
+        "0.25": {
+          "X1": 0.005999999999999999,
+          "X2": 0.0,
+          "X3": 0.0,
+          "Y1": 0.0,
+          "Y2": 0.008,
+          "Y3": 0.0,
+          "Z1": 0.0,
+          "Z2": 0.0,
+          "Z3": 0.0
+        },
+        "0.5": {
+          "X1": 0.012,
+          "X2": 0.0,
+          "X3": 0.0,
+          "Y1": 0.0,
+          "Y2": 9.797174393178825e-19,
+          "Y3": 0.0,
+          "Z1": 0.0,
+          "Z2": 0.0,
+          "Z3": 0.0
+        },
+        "0.75": {
+          "X1": 0.006000000000000002,
+          "X2": 0.0,
+          "X3": 0.0,
+          "Y1": 0.0,
+          "Y2": -0.008,
+          "Y3": 0.0,
+          "Z1": 0.0,
+          "Z2": 0.0,
+          "Z3": 0.0
+        },
+        "1.0": {
+          "X1": 0.0,
+          "X2": 0.0,
+          "X3": 0.0,
+          "Y1": 0.0,
+          "Y2": -1.959434878635765e-18,
+          "Y3": 0.0,
+          "Z1": 0.0,
+          "Z2": 0.0,
+          "Z3": 0.0
+        }
+      },
+      "deck_path": "experiments/polycrystal_w45/periodic/W45_PBC_NONPROP_CYCLE_RVE030_C12.inp",
+      "deck_sha256": "20f75616668df41a55908053406259bb6b62b18b01833e3b7b0900aa84fc2070",
+      "deck_bytes": 347831
+    }
+  ]
+}

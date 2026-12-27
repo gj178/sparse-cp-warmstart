@@ -1,0 +1,2396 @@
+{
+  "audit_id": "polycrystal_s01_source_audit_v1",
+  "method": "Static source inspection plus deterministic payload accounting; no predictor or licensed source file was modified.",
+  "assumptions": {
+    "compiler_storage_bytes": {
+      "real8": 8,
+      "integer": 4,
+      "logical": 4
+    },
+    "note": "Byte counts are payload before compiler padding. Default logical is assumed 4 bytes, consistent with the installed Intel Fortran ABI."
+  },
+  "predictor_modules": {
+    "corrected_online_v2_gru": {
+      "file": "experiments/corrected_online_v2/online_predict.f",
+      "sha256": "55cd7a1a494cc537b886b5b4666f5c93c89a8739b4d303fac9841dd3a9d06ff5",
+      "constants": {
+        "nm": 1,
+        "ce": 1000,
+        "ci": 8,
+        "nh": 64,
+        "nin": 30
+      },
+      "capacity": {
+        "element": 1000,
+        "integration_point": 8
+      },
+      "module_static_payload_bytes": 9016760,
+      "recurrent_hidden_bytes": 8192000,
+      "other_element_or_ip_indexed_bytes": 672000,
+      "saved_arrays_or_characters": [
+        {
+          "name": "omode",
+          "type": "integer",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 4,
+          "line": 6
+        },
+        {
+          "name": "gainmode",
+          "type": "integer",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 4,
+          "line": 6
+        },
+        {
+          "name": "targetinc",
+          "type": "integer",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 4,
+          "line": 6
+        },
+        {
+          "name": "silent",
+          "type": "logical",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 4,
+          "line": 7
+        },
+        {
+          "name": "logname",
+          "type": "character",
+          "dimensions": [
+            260
+          ],
+          "elements": 260,
+          "bytes": 260,
+          "line": 8
+        },
+        {
+          "name": "taugate",
+          "type": "real(8)",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 8,
+          "line": 10
+        },
+        {
+          "name": "alpha",
+          "type": "real(8)",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 8,
+          "line": 13
+        },
+        {
+          "name": "stdcut",
+          "type": "real(8)",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 8,
+          "line": 13
+        },
+        {
+          "name": "stdhigh",
+          "type": "real(8)",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 8,
+          "line": 13
+        },
+        {
+          "name": "wih",
+          "type": "real(8)",
+          "dimensions": [
+            5760,
+            1
+          ],
+          "elements": 5760,
+          "bytes": 46080,
+          "line": 14
+        },
+        {
+          "name": "whh",
+          "type": "real(8)",
+          "dimensions": [
+            12288,
+            1
+          ],
+          "elements": 12288,
+          "bytes": 98304,
+          "line": 14
+        },
+        {
+          "name": "bih",
+          "type": "real(8)",
+          "dimensions": [
+            192,
+            1
+          ],
+          "elements": 192,
+          "bytes": 1536,
+          "line": 14
+        },
+        {
+          "name": "bhh",
+          "type": "real(8)",
+          "dimensions": [
+            192,
+            1
+          ],
+          "elements": 192,
+          "bytes": 1536,
+          "line": 14
+        },
+        {
+          "name": "whead",
+          "type": "real(8)",
+          "dimensions": [
+            384,
+            1
+          ],
+          "elements": 384,
+          "bytes": 3072,
+          "line": 14
+        },
+        {
+          "name": "bhead",
+          "type": "real(8)",
+          "dimensions": [
+            6,
+            1
+          ],
+          "elements": 6,
+          "bytes": 48,
+          "line": 14
+        },
+        {
+          "name": "mps",
+          "type": "real(8)",
+          "dimensions": [
+            6
+          ],
+          "elements": 6,
+          "bytes": 48,
+          "line": 15
+        },
+        {
+          "name": "sps",
+          "type": "real(8)",
+          "dimensions": [
+            6
+          ],
+          "elements": 6,
+          "bytes": 48,
+          "line": 15
+        },
+        {
+          "name": "mle",
+          "type": "real(8)",
+          "dimensions": [
+            6
+          ],
+          "elements": 6,
+          "bytes": 48,
+          "line": 15
+        },
+        {
+          "name": "sle",
+          "type": "real(8)",
+          "dimensions": [
+            6
+          ],
+          "elements": 6,
+          "bytes": 48,
+          "line": 15
+        },
+        {
+          "name": "mdle",
+          "type": "real(8)",
+          "dimensions": [
+            6
+          ],
+          "elements": 6,
+          "bytes": 48,
+          "line": 15
+        },
+        {
+          "name": "sdle",
+          "type": "real(8)",
+          "dimensions": [
+            6
+          ],
+          "elements": 6,
+          "bytes": 48,
+          "line": 15
+        },
+        {
+          "name": "msd",
+          "type": "real(8)",
+          "dimensions": [
+            12
+          ],
+          "elements": 12,
+          "bytes": 96,
+          "line": 15
+        },
+        {
+          "name": "ssd",
+          "type": "real(8)",
+          "dimensions": [
+            12
+          ],
+          "elements": 12,
+          "bytes": 96,
+          "line": 15
+        },
+        {
+          "name": "mds",
+          "type": "real(8)",
+          "dimensions": [
+            6
+          ],
+          "elements": 6,
+          "bytes": 48,
+          "line": 15
+        },
+        {
+          "name": "sds",
+          "type": "real(8)",
+          "dimensions": [
+            6
+          ],
+          "elements": 6,
+          "bytes": 48,
+          "line": 15
+        },
+        {
+          "name": "hcommit",
+          "type": "real(8)",
+          "dimensions": [
+            64,
+            1000,
+            8,
+            1
+          ],
+          "elements": 512000,
+          "bytes": 4096000,
+          "line": 16
+        },
+        {
+          "name": "htrial",
+          "type": "real(8)",
+          "dimensions": [
+            64,
+            1000,
+            8,
+            1
+          ],
+          "elements": 512000,
+          "bytes": 4096000,
+          "line": 16
+        },
+        {
+          "name": "hzero",
+          "type": "real(8)",
+          "dimensions": [
+            64,
+            1
+          ],
+          "elements": 64,
+          "bytes": 512,
+          "line": 17
+        },
+        {
+          "name": "tvalid",
+          "type": "logical",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 32000,
+          "line": 18
+        },
+        {
+          "name": "taccept",
+          "type": "logical",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 32000,
+          "line": 18
+        },
+        {
+          "name": "hinit",
+          "type": "logical",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 32000,
+          "line": 19
+        },
+        {
+          "name": "tstd",
+          "type": "real(8)",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 64000,
+          "line": 20
+        },
+        {
+          "name": "tpred",
+          "type": "real(8)",
+          "dimensions": [
+            1000,
+            8,
+            6
+          ],
+          "elements": 48000,
+          "bytes": 384000,
+          "line": 20
+        },
+        {
+          "name": "tgain",
+          "type": "real(8)",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 64000,
+          "line": 20
+        },
+        {
+          "name": "rmean",
+          "type": "real(8)",
+          "dimensions": [
+            30
+          ],
+          "elements": 30,
+          "bytes": 240,
+          "line": 21
+        },
+        {
+          "name": "rscale",
+          "type": "real(8)",
+          "dimensions": [
+            30
+          ],
+          "elements": 30,
+          "bytes": 240,
+          "line": 21
+        },
+        {
+          "name": "rcoef",
+          "type": "real(8)",
+          "dimensions": [
+            30
+          ],
+          "elements": 30,
+          "bytes": 240,
+          "line": 21
+        },
+        {
+          "name": "rintercept",
+          "type": "real(8)",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 8,
+          "line": 21
+        },
+        {
+          "name": "cached_dstran",
+          "type": "real(8)",
+          "dimensions": [
+            6
+          ],
+          "elements": 6,
+          "bytes": 48,
+          "line": 22
+        },
+        {
+          "name": "lastkinc",
+          "type": "integer",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 32000,
+          "line": 23
+        },
+        {
+          "name": "iteracc",
+          "type": "integer",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 32000,
+          "line": 23
+        },
+        {
+          "name": "curkinc",
+          "type": "integer",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 4,
+          "line": 23
+        },
+        {
+          "name": "cur_el",
+          "type": "integer",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 4,
+          "line": 23
+        },
+        {
+          "name": "cur_ip",
+          "type": "integer",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 4,
+          "line": 23
+        }
+      ]
+    },
+    "online_consistent_v3_gru": {
+      "file": "experiments/online_consistent_v3/online_model/online_predict.f",
+      "sha256": "14954ec0d7d0180d89f39ae55e59e9baf0dd8d3d493c6e77187a2a8db958d984",
+      "constants": {
+        "nm": 1,
+        "ce": 1000,
+        "ci": 8,
+        "nh": 64,
+        "nin": 30
+      },
+      "capacity": {
+        "element": 1000,
+        "integration_point": 8
+      },
+      "module_static_payload_bytes": 9016760,
+      "recurrent_hidden_bytes": 8192000,
+      "other_element_or_ip_indexed_bytes": 672000,
+      "saved_arrays_or_characters": [
+        {
+          "name": "omode",
+          "type": "integer",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 4,
+          "line": 6
+        },
+        {
+          "name": "gainmode",
+          "type": "integer",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 4,
+          "line": 6
+        },
+        {
+          "name": "targetinc",
+          "type": "integer",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 4,
+          "line": 6
+        },
+        {
+          "name": "silent",
+          "type": "logical",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 4,
+          "line": 7
+        },
+        {
+          "name": "logname",
+          "type": "character",
+          "dimensions": [
+            260
+          ],
+          "elements": 260,
+          "bytes": 260,
+          "line": 8
+        },
+        {
+          "name": "taugate",
+          "type": "real(8)",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 8,
+          "line": 10
+        },
+        {
+          "name": "alpha",
+          "type": "real(8)",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 8,
+          "line": 13
+        },
+        {
+          "name": "stdcut",
+          "type": "real(8)",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 8,
+          "line": 13
+        },
+        {
+          "name": "stdhigh",
+          "type": "real(8)",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 8,
+          "line": 13
+        },
+        {
+          "name": "wih",
+          "type": "real(8)",
+          "dimensions": [
+            5760,
+            1
+          ],
+          "elements": 5760,
+          "bytes": 46080,
+          "line": 14
+        },
+        {
+          "name": "whh",
+          "type": "real(8)",
+          "dimensions": [
+            12288,
+            1
+          ],
+          "elements": 12288,
+          "bytes": 98304,
+          "line": 14
+        },
+        {
+          "name": "bih",
+          "type": "real(8)",
+          "dimensions": [
+            192,
+            1
+          ],
+          "elements": 192,
+          "bytes": 1536,
+          "line": 14
+        },
+        {
+          "name": "bhh",
+          "type": "real(8)",
+          "dimensions": [
+            192,
+            1
+          ],
+          "elements": 192,
+          "bytes": 1536,
+          "line": 14
+        },
+        {
+          "name": "whead",
+          "type": "real(8)",
+          "dimensions": [
+            384,
+            1
+          ],
+          "elements": 384,
+          "bytes": 3072,
+          "line": 14
+        },
+        {
+          "name": "bhead",
+          "type": "real(8)",
+          "dimensions": [
+            6,
+            1
+          ],
+          "elements": 6,
+          "bytes": 48,
+          "line": 14
+        },
+        {
+          "name": "mps",
+          "type": "real(8)",
+          "dimensions": [
+            6
+          ],
+          "elements": 6,
+          "bytes": 48,
+          "line": 15
+        },
+        {
+          "name": "sps",
+          "type": "real(8)",
+          "dimensions": [
+            6
+          ],
+          "elements": 6,
+          "bytes": 48,
+          "line": 15
+        },
+        {
+          "name": "mle",
+          "type": "real(8)",
+          "dimensions": [
+            6
+          ],
+          "elements": 6,
+          "bytes": 48,
+          "line": 15
+        },
+        {
+          "name": "sle",
+          "type": "real(8)",
+          "dimensions": [
+            6
+          ],
+          "elements": 6,
+          "bytes": 48,
+          "line": 15
+        },
+        {
+          "name": "mdle",
+          "type": "real(8)",
+          "dimensions": [
+            6
+          ],
+          "elements": 6,
+          "bytes": 48,
+          "line": 15
+        },
+        {
+          "name": "sdle",
+          "type": "real(8)",
+          "dimensions": [
+            6
+          ],
+          "elements": 6,
+          "bytes": 48,
+          "line": 15
+        },
+        {
+          "name": "msd",
+          "type": "real(8)",
+          "dimensions": [
+            12
+          ],
+          "elements": 12,
+          "bytes": 96,
+          "line": 15
+        },
+        {
+          "name": "ssd",
+          "type": "real(8)",
+          "dimensions": [
+            12
+          ],
+          "elements": 12,
+          "bytes": 96,
+          "line": 15
+        },
+        {
+          "name": "mds",
+          "type": "real(8)",
+          "dimensions": [
+            6
+          ],
+          "elements": 6,
+          "bytes": 48,
+          "line": 15
+        },
+        {
+          "name": "sds",
+          "type": "real(8)",
+          "dimensions": [
+            6
+          ],
+          "elements": 6,
+          "bytes": 48,
+          "line": 15
+        },
+        {
+          "name": "hcommit",
+          "type": "real(8)",
+          "dimensions": [
+            64,
+            1000,
+            8,
+            1
+          ],
+          "elements": 512000,
+          "bytes": 4096000,
+          "line": 16
+        },
+        {
+          "name": "htrial",
+          "type": "real(8)",
+          "dimensions": [
+            64,
+            1000,
+            8,
+            1
+          ],
+          "elements": 512000,
+          "bytes": 4096000,
+          "line": 16
+        },
+        {
+          "name": "hzero",
+          "type": "real(8)",
+          "dimensions": [
+            64,
+            1
+          ],
+          "elements": 64,
+          "bytes": 512,
+          "line": 17
+        },
+        {
+          "name": "tvalid",
+          "type": "logical",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 32000,
+          "line": 18
+        },
+        {
+          "name": "taccept",
+          "type": "logical",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 32000,
+          "line": 18
+        },
+        {
+          "name": "hinit",
+          "type": "logical",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 32000,
+          "line": 19
+        },
+        {
+          "name": "tstd",
+          "type": "real(8)",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 64000,
+          "line": 20
+        },
+        {
+          "name": "tpred",
+          "type": "real(8)",
+          "dimensions": [
+            1000,
+            8,
+            6
+          ],
+          "elements": 48000,
+          "bytes": 384000,
+          "line": 20
+        },
+        {
+          "name": "tgain",
+          "type": "real(8)",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 64000,
+          "line": 20
+        },
+        {
+          "name": "rmean",
+          "type": "real(8)",
+          "dimensions": [
+            30
+          ],
+          "elements": 30,
+          "bytes": 240,
+          "line": 21
+        },
+        {
+          "name": "rscale",
+          "type": "real(8)",
+          "dimensions": [
+            30
+          ],
+          "elements": 30,
+          "bytes": 240,
+          "line": 21
+        },
+        {
+          "name": "rcoef",
+          "type": "real(8)",
+          "dimensions": [
+            30
+          ],
+          "elements": 30,
+          "bytes": 240,
+          "line": 21
+        },
+        {
+          "name": "rintercept",
+          "type": "real(8)",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 8,
+          "line": 21
+        },
+        {
+          "name": "cached_dstran",
+          "type": "real(8)",
+          "dimensions": [
+            6
+          ],
+          "elements": 6,
+          "bytes": 48,
+          "line": 22
+        },
+        {
+          "name": "lastkinc",
+          "type": "integer",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 32000,
+          "line": 23
+        },
+        {
+          "name": "iteracc",
+          "type": "integer",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 32000,
+          "line": 23
+        },
+        {
+          "name": "curkinc",
+          "type": "integer",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 4,
+          "line": 23
+        },
+        {
+          "name": "cur_el",
+          "type": "integer",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 4,
+          "line": 23
+        },
+        {
+          "name": "cur_ip",
+          "type": "integer",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 4,
+          "line": 23
+        }
+      ]
+    },
+    "online_consistent_v3_gated_gru": {
+      "file": "experiments/online_consistent_v3/online_gated_model/online_predict.f",
+      "sha256": "0326c396e196137de64eee8485837c852a86071fe32e7702be34e061d0889c9b",
+      "constants": {
+        "nm": 1,
+        "ce": 1000,
+        "ci": 8,
+        "nh": 64,
+        "nin": 30
+      },
+      "capacity": {
+        "element": 1000,
+        "integration_point": 8
+      },
+      "module_static_payload_bytes": 9816760,
+      "recurrent_hidden_bytes": 8192000,
+      "other_element_or_ip_indexed_bytes": 1472000,
+      "saved_arrays_or_characters": [
+        {
+          "name": "omode",
+          "type": "integer",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 4,
+          "line": 6
+        },
+        {
+          "name": "gainmode",
+          "type": "integer",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 4,
+          "line": 6
+        },
+        {
+          "name": "targetinc",
+          "type": "integer",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 4,
+          "line": 6
+        },
+        {
+          "name": "silent",
+          "type": "logical",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 4,
+          "line": 7
+        },
+        {
+          "name": "logname",
+          "type": "character",
+          "dimensions": [
+            260
+          ],
+          "elements": 260,
+          "bytes": 260,
+          "line": 8
+        },
+        {
+          "name": "taugate",
+          "type": "real(8)",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 8,
+          "line": 10
+        },
+        {
+          "name": "alpha",
+          "type": "real(8)",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 8,
+          "line": 13
+        },
+        {
+          "name": "stdcut",
+          "type": "real(8)",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 8,
+          "line": 13
+        },
+        {
+          "name": "stdhigh",
+          "type": "real(8)",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 8,
+          "line": 13
+        },
+        {
+          "name": "wih",
+          "type": "real(8)",
+          "dimensions": [
+            5760,
+            1
+          ],
+          "elements": 5760,
+          "bytes": 46080,
+          "line": 14
+        },
+        {
+          "name": "whh",
+          "type": "real(8)",
+          "dimensions": [
+            12288,
+            1
+          ],
+          "elements": 12288,
+          "bytes": 98304,
+          "line": 14
+        },
+        {
+          "name": "bih",
+          "type": "real(8)",
+          "dimensions": [
+            192,
+            1
+          ],
+          "elements": 192,
+          "bytes": 1536,
+          "line": 14
+        },
+        {
+          "name": "bhh",
+          "type": "real(8)",
+          "dimensions": [
+            192,
+            1
+          ],
+          "elements": 192,
+          "bytes": 1536,
+          "line": 14
+        },
+        {
+          "name": "whead",
+          "type": "real(8)",
+          "dimensions": [
+            384,
+            1
+          ],
+          "elements": 384,
+          "bytes": 3072,
+          "line": 14
+        },
+        {
+          "name": "bhead",
+          "type": "real(8)",
+          "dimensions": [
+            6,
+            1
+          ],
+          "elements": 6,
+          "bytes": 48,
+          "line": 14
+        },
+        {
+          "name": "mps",
+          "type": "real(8)",
+          "dimensions": [
+            6
+          ],
+          "elements": 6,
+          "bytes": 48,
+          "line": 15
+        },
+        {
+          "name": "sps",
+          "type": "real(8)",
+          "dimensions": [
+            6
+          ],
+          "elements": 6,
+          "bytes": 48,
+          "line": 15
+        },
+        {
+          "name": "mle",
+          "type": "real(8)",
+          "dimensions": [
+            6
+          ],
+          "elements": 6,
+          "bytes": 48,
+          "line": 15
+        },
+        {
+          "name": "sle",
+          "type": "real(8)",
+          "dimensions": [
+            6
+          ],
+          "elements": 6,
+          "bytes": 48,
+          "line": 15
+        },
+        {
+          "name": "mdle",
+          "type": "real(8)",
+          "dimensions": [
+            6
+          ],
+          "elements": 6,
+          "bytes": 48,
+          "line": 15
+        },
+        {
+          "name": "sdle",
+          "type": "real(8)",
+          "dimensions": [
+            6
+          ],
+          "elements": 6,
+          "bytes": 48,
+          "line": 15
+        },
+        {
+          "name": "msd",
+          "type": "real(8)",
+          "dimensions": [
+            12
+          ],
+          "elements": 12,
+          "bytes": 96,
+          "line": 15
+        },
+        {
+          "name": "ssd",
+          "type": "real(8)",
+          "dimensions": [
+            12
+          ],
+          "elements": 12,
+          "bytes": 96,
+          "line": 15
+        },
+        {
+          "name": "mds",
+          "type": "real(8)",
+          "dimensions": [
+            6
+          ],
+          "elements": 6,
+          "bytes": 48,
+          "line": 15
+        },
+        {
+          "name": "sds",
+          "type": "real(8)",
+          "dimensions": [
+            6
+          ],
+          "elements": 6,
+          "bytes": 48,
+          "line": 15
+        },
+        {
+          "name": "hcommit",
+          "type": "real(8)",
+          "dimensions": [
+            64,
+            1000,
+            8,
+            1
+          ],
+          "elements": 512000,
+          "bytes": 4096000,
+          "line": 16
+        },
+        {
+          "name": "htrial",
+          "type": "real(8)",
+          "dimensions": [
+            64,
+            1000,
+            8,
+            1
+          ],
+          "elements": 512000,
+          "bytes": 4096000,
+          "line": 16
+        },
+        {
+          "name": "hzero",
+          "type": "real(8)",
+          "dimensions": [
+            64,
+            1
+          ],
+          "elements": 64,
+          "bytes": 512,
+          "line": 17
+        },
+        {
+          "name": "tvalid",
+          "type": "logical",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 32000,
+          "line": 18
+        },
+        {
+          "name": "taccept",
+          "type": "logical",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 32000,
+          "line": 18
+        },
+        {
+          "name": "hinit",
+          "type": "logical",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 32000,
+          "line": 19
+        },
+        {
+          "name": "lastdst_valid",
+          "type": "logical",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 32000,
+          "line": 20
+        },
+        {
+          "name": "tstd",
+          "type": "real(8)",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 64000,
+          "line": 21
+        },
+        {
+          "name": "tpred",
+          "type": "real(8)",
+          "dimensions": [
+            1000,
+            8,
+            6
+          ],
+          "elements": 48000,
+          "bytes": 384000,
+          "line": 21
+        },
+        {
+          "name": "tgain",
+          "type": "real(8)",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 64000,
+          "line": 21
+        },
+        {
+          "name": "lastdst",
+          "type": "real(8)",
+          "dimensions": [
+            1000,
+            8,
+            6
+          ],
+          "elements": 48000,
+          "bytes": 384000,
+          "line": 22
+        },
+        {
+          "name": "trialdst",
+          "type": "real(8)",
+          "dimensions": [
+            1000,
+            8,
+            6
+          ],
+          "elements": 48000,
+          "bytes": 384000,
+          "line": 22
+        },
+        {
+          "name": "rmean",
+          "type": "real(8)",
+          "dimensions": [
+            30
+          ],
+          "elements": 30,
+          "bytes": 240,
+          "line": 23
+        },
+        {
+          "name": "rscale",
+          "type": "real(8)",
+          "dimensions": [
+            30
+          ],
+          "elements": 30,
+          "bytes": 240,
+          "line": 23
+        },
+        {
+          "name": "rcoef",
+          "type": "real(8)",
+          "dimensions": [
+            30
+          ],
+          "elements": 30,
+          "bytes": 240,
+          "line": 23
+        },
+        {
+          "name": "rintercept",
+          "type": "real(8)",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 8,
+          "line": 23
+        },
+        {
+          "name": "cached_dstran",
+          "type": "real(8)",
+          "dimensions": [
+            6
+          ],
+          "elements": 6,
+          "bytes": 48,
+          "line": 24
+        },
+        {
+          "name": "lastkinc",
+          "type": "integer",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 32000,
+          "line": 25
+        },
+        {
+          "name": "iteracc",
+          "type": "integer",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 32000,
+          "line": 25
+        },
+        {
+          "name": "curkinc",
+          "type": "integer",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 4,
+          "line": 25
+        },
+        {
+          "name": "cur_el",
+          "type": "integer",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 4,
+          "line": 25
+        },
+        {
+          "name": "cur_ip",
+          "type": "integer",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 4,
+          "line": 25
+        }
+      ]
+    },
+    "sparse_residual_2d_mlp": {
+      "file": "experiments/sparse_residual_2026/sparse_model/online_predict.f",
+      "sha256": "7341c7d22c25494b3ca50514b9e3789d5240ccba4ec44a492fa0cf8a6d117816",
+      "constants": {
+        "ce": 1000,
+        "ci": 8,
+        "nh": 24,
+        "nin": 30
+      },
+      "capacity": {
+        "element": 1000,
+        "integration_point": 8
+      },
+      "module_static_payload_bytes": 1768100,
+      "recurrent_hidden_bytes": 0,
+      "other_element_or_ip_indexed_bytes": 1760000,
+      "saved_arrays_or_characters": [
+        {
+          "name": "omode",
+          "type": "integer",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 4,
+          "line": 14
+        },
+        {
+          "name": "baserule",
+          "type": "integer",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 4,
+          "line": 14
+        },
+        {
+          "name": "silent",
+          "type": "logical",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 4,
+          "line": 15
+        },
+        {
+          "name": "logname",
+          "type": "character",
+          "dimensions": [
+            260
+          ],
+          "elements": 260,
+          "bytes": 260,
+          "line": 16
+        },
+        {
+          "name": "beta",
+          "type": "real(8)",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 8,
+          "line": 17
+        },
+        {
+          "name": "alpha",
+          "type": "real(8)",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 8,
+          "line": 17
+        },
+        {
+          "name": "stepscale",
+          "type": "real(8)",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 8,
+          "line": 17
+        },
+        {
+          "name": "cosmax",
+          "type": "real(8)",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 8,
+          "line": 18
+        },
+        {
+          "name": "maxnorm",
+          "type": "real(8)",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 8,
+          "line": 18
+        },
+        {
+          "name": "w1",
+          "type": "real(8)",
+          "dimensions": [
+            720
+          ],
+          "elements": 720,
+          "bytes": 5760,
+          "line": 19
+        },
+        {
+          "name": "b1",
+          "type": "real(8)",
+          "dimensions": [
+            24
+          ],
+          "elements": 24,
+          "bytes": 192,
+          "line": 19
+        },
+        {
+          "name": "w2",
+          "type": "real(8)",
+          "dimensions": [
+            144
+          ],
+          "elements": 144,
+          "bytes": 1152,
+          "line": 19
+        },
+        {
+          "name": "b2",
+          "type": "real(8)",
+          "dimensions": [
+            6
+          ],
+          "elements": 6,
+          "bytes": 48,
+          "line": 19
+        },
+        {
+          "name": "im",
+          "type": "real(8)",
+          "dimensions": [
+            30
+          ],
+          "elements": 30,
+          "bytes": 240,
+          "line": 20
+        },
+        {
+          "name": "isc",
+          "type": "real(8)",
+          "dimensions": [
+            30
+          ],
+          "elements": 30,
+          "bytes": 240,
+          "line": 20
+        },
+        {
+          "name": "om",
+          "type": "real(8)",
+          "dimensions": [
+            6
+          ],
+          "elements": 6,
+          "bytes": 48,
+          "line": 20
+        },
+        {
+          "name": "osc",
+          "type": "real(8)",
+          "dimensions": [
+            6
+          ],
+          "elements": 6,
+          "bytes": 48,
+          "line": 20
+        },
+        {
+          "name": "tvalid",
+          "type": "logical",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 32000,
+          "line": 21
+        },
+        {
+          "name": "taccept",
+          "type": "logical",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 32000,
+          "line": 22
+        },
+        {
+          "name": "tused",
+          "type": "logical",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 32000,
+          "line": 22
+        },
+        {
+          "name": "tdelta",
+          "type": "real(8)",
+          "dimensions": [
+            1000,
+            8,
+            6
+          ],
+          "elements": 48000,
+          "bytes": 384000,
+          "line": 23
+        },
+        {
+          "name": "tcos",
+          "type": "real(8)",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 64000,
+          "line": 23
+        },
+        {
+          "name": "tnorm",
+          "type": "real(8)",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 64000,
+          "line": 23
+        },
+        {
+          "name": "tdstnorm",
+          "type": "real(8)",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 64000,
+          "line": 24
+        },
+        {
+          "name": "tslopenorm",
+          "type": "real(8)",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 64000,
+          "line": 24
+        },
+        {
+          "name": "tstressnorm",
+          "type": "real(8)",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 64000,
+          "line": 25
+        },
+        {
+          "name": "tbeta",
+          "type": "real(8)",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 64000,
+          "line": 25
+        },
+        {
+          "name": "lastdst",
+          "type": "real(8)",
+          "dimensions": [
+            1000,
+            8,
+            6
+          ],
+          "elements": 48000,
+          "bytes": 384000,
+          "line": 26
+        },
+        {
+          "name": "trialdst",
+          "type": "real(8)",
+          "dimensions": [
+            1000,
+            8,
+            6
+          ],
+          "elements": 48000,
+          "bytes": 384000,
+          "line": 26
+        },
+        {
+          "name": "lastdst_valid",
+          "type": "logical",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 32000,
+          "line": 27
+        },
+        {
+          "name": "cached_dstran",
+          "type": "real(8)",
+          "dimensions": [
+            6
+          ],
+          "elements": 6,
+          "bytes": 48,
+          "line": 28
+        },
+        {
+          "name": "commits",
+          "type": "integer",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 32000,
+          "line": 29
+        },
+        {
+          "name": "lastkinc",
+          "type": "integer",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 32000,
+          "line": 29
+        },
+        {
+          "name": "iteracc",
+          "type": "integer",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 32000,
+          "line": 30
+        },
+        {
+          "name": "curkinc",
+          "type": "integer",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 4,
+          "line": 30
+        },
+        {
+          "name": "cur_el",
+          "type": "integer",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 4,
+          "line": 30
+        },
+        {
+          "name": "cur_ip",
+          "type": "integer",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 4,
+          "line": 30
+        }
+      ]
+    },
+    "sparse_residual_2d_mlp_profiled": {
+      "file": "experiments/sparse_residual_2026/profile_model/online_predict.f",
+      "sha256": "4adb4bbbafd2ab9a6d98694d2f1826cfb7b7fc0a47c2d5365de54c36b707c3f1",
+      "constants": {
+        "ce": 1000,
+        "ci": 8,
+        "nh": 24,
+        "nin": 30
+      },
+      "capacity": {
+        "element": 1000,
+        "integration_point": 8
+      },
+      "module_static_payload_bytes": 2024100,
+      "recurrent_hidden_bytes": 0,
+      "other_element_or_ip_indexed_bytes": 2016000,
+      "saved_arrays_or_characters": [
+        {
+          "name": "omode",
+          "type": "integer",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 4,
+          "line": 14
+        },
+        {
+          "name": "baserule",
+          "type": "integer",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 4,
+          "line": 14
+        },
+        {
+          "name": "silent",
+          "type": "logical",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 4,
+          "line": 15
+        },
+        {
+          "name": "logname",
+          "type": "character",
+          "dimensions": [
+            260
+          ],
+          "elements": 260,
+          "bytes": 260,
+          "line": 16
+        },
+        {
+          "name": "beta",
+          "type": "real(8)",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 8,
+          "line": 17
+        },
+        {
+          "name": "alpha",
+          "type": "real(8)",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 8,
+          "line": 17
+        },
+        {
+          "name": "stepscale",
+          "type": "real(8)",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 8,
+          "line": 17
+        },
+        {
+          "name": "cosmax",
+          "type": "real(8)",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 8,
+          "line": 18
+        },
+        {
+          "name": "maxnorm",
+          "type": "real(8)",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 8,
+          "line": 18
+        },
+        {
+          "name": "w1",
+          "type": "real(8)",
+          "dimensions": [
+            720
+          ],
+          "elements": 720,
+          "bytes": 5760,
+          "line": 19
+        },
+        {
+          "name": "b1",
+          "type": "real(8)",
+          "dimensions": [
+            24
+          ],
+          "elements": 24,
+          "bytes": 192,
+          "line": 19
+        },
+        {
+          "name": "w2",
+          "type": "real(8)",
+          "dimensions": [
+            144
+          ],
+          "elements": 144,
+          "bytes": 1152,
+          "line": 19
+        },
+        {
+          "name": "b2",
+          "type": "real(8)",
+          "dimensions": [
+            6
+          ],
+          "elements": 6,
+          "bytes": 48,
+          "line": 19
+        },
+        {
+          "name": "im",
+          "type": "real(8)",
+          "dimensions": [
+            30
+          ],
+          "elements": 30,
+          "bytes": 240,
+          "line": 20
+        },
+        {
+          "name": "isc",
+          "type": "real(8)",
+          "dimensions": [
+            30
+          ],
+          "elements": 30,
+          "bytes": 240,
+          "line": 20
+        },
+        {
+          "name": "om",
+          "type": "real(8)",
+          "dimensions": [
+            6
+          ],
+          "elements": 6,
+          "bytes": 48,
+          "line": 20
+        },
+        {
+          "name": "osc",
+          "type": "real(8)",
+          "dimensions": [
+            6
+          ],
+          "elements": 6,
+          "bytes": 48,
+          "line": 20
+        },
+        {
+          "name": "tvalid",
+          "type": "logical",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 32000,
+          "line": 21
+        },
+        {
+          "name": "taccept",
+          "type": "logical",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 32000,
+          "line": 22
+        },
+        {
+          "name": "tused",
+          "type": "logical",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 32000,
+          "line": 22
+        },
+        {
+          "name": "tdelta",
+          "type": "real(8)",
+          "dimensions": [
+            1000,
+            8,
+            6
+          ],
+          "elements": 48000,
+          "bytes": 384000,
+          "line": 23
+        },
+        {
+          "name": "tcos",
+          "type": "real(8)",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 64000,
+          "line": 23
+        },
+        {
+          "name": "tnorm",
+          "type": "real(8)",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 64000,
+          "line": 23
+        },
+        {
+          "name": "tdstnorm",
+          "type": "real(8)",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 64000,
+          "line": 24
+        },
+        {
+          "name": "tslopenorm",
+          "type": "real(8)",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 64000,
+          "line": 24
+        },
+        {
+          "name": "tstressnorm",
+          "type": "real(8)",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 64000,
+          "line": 25
+        },
+        {
+          "name": "tbeta",
+          "type": "real(8)",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 64000,
+          "line": 25
+        },
+        {
+          "name": "tgate_us",
+          "type": "real(8)",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 64000,
+          "line": 26
+        },
+        {
+          "name": "tfeat_us",
+          "type": "real(8)",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 64000,
+          "line": 26
+        },
+        {
+          "name": "tnet_us",
+          "type": "real(8)",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 64000,
+          "line": 27
+        },
+        {
+          "name": "tpost_us",
+          "type": "real(8)",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 64000,
+          "line": 27
+        },
+        {
+          "name": "lastdst",
+          "type": "real(8)",
+          "dimensions": [
+            1000,
+            8,
+            6
+          ],
+          "elements": 48000,
+          "bytes": 384000,
+          "line": 28
+        },
+        {
+          "name": "trialdst",
+          "type": "real(8)",
+          "dimensions": [
+            1000,
+            8,
+            6
+          ],
+          "elements": 48000,
+          "bytes": 384000,
+          "line": 28
+        },
+        {
+          "name": "lastdst_valid",
+          "type": "logical",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 32000,
+          "line": 29
+        },
+        {
+          "name": "cached_dstran",
+          "type": "real(8)",
+          "dimensions": [
+            6
+          ],
+          "elements": 6,
+          "bytes": 48,
+          "line": 30
+        },
+        {
+          "name": "commits",
+          "type": "integer",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 32000,
+          "line": 31
+        },
+        {
+          "name": "lastkinc",
+          "type": "integer",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 32000,
+          "line": 31
+        },
+        {
+          "name": "iteracc",
+          "type": "integer",
+          "dimensions": [
+            1000,
+            8
+          ],
+          "elements": 8000,
+          "bytes": 32000,
+          "line": 32
+        },
+        {
+          "name": "curkinc",
+          "type": "integer",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 4,
+          "line": 32
+        },
+        {
+          "name": "cur_el",
+          "type": "integer",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 4,
+          "line": 32
+        },
+        {
+          "name": "cur_ip",
+          "type": "integer",
+          "dimensions": [],
+          "elements": 1,
+          "bytes": 4,
+          "line": 32
+        }
+      ]
+    }
+  },
+  "upstream_capacity": {
+    "source_copy": "experiments/corrected_online_v2",
+    "limits": {
+      "maxnmaterial": {
+        "name": "maxnmaterial",
+        "value": 12,
+        "file": "D:/lunwen/experiments/corrected_online_v2/userinputs.f",
+        "line": 136
+      },
+      "maxnslip": {
+        "name": "maxnslip",
+        "value": 12,
+        "file": "D:/lunwen/experiments/corrected_online_v2/userinputs.f",
+        "line": 209
+      },
+      "maxnloop": {
+        "name": "maxnloop",
+        "value": 3,
+        "file": "D:/lunwen/experiments/corrected_online_v2/userinputs.f",
+        "line": 215
+      },
+      "maxnumel": {
+        "name": "maxnumel",
+        "value": 10000000,
+        "file": "D:/lunwen/experiments/corrected_online_v2/userinputs.f",
+        "line": 219
+      },
+      "maxnumpt": {
+        "name": "maxnumpt",
+        "value": 27,
+        "file": "D:/lunwen/experiments/corrected_online_v2/userinputs.f",
+        "line": 223
+      },
+      "maxnparam": {
+        "name": "maxnparam",
+        "value": 14,
+        "file": "D:/lunwen/experiments/corrected_online_v2/userinputs.f",
+        "line": 106
+      }
+    },
+    "ip_count_allocation": {
+      "line": 70,
+      "text": "allocate(ip_count(maxnumel,maxnumpt))",
+      "elements": 270000000,
+      "payload_bytes": 1080000000,
+      "payload_mib": 1029.96826171875
+    },
+    "vendor_source_sha256": {
+      "userinputs.f": "7c5910ac41d8b80d1a67608ec5961c722ba8c04ac03990ebfad0e82f71f9d966",
+      "initializations.f": "5c371f047b15bf782db5482ea6bc3cc8ddba74bc19ebb1179b24ee4e3f286ffb",
+      "globalvariables.f": "c16c081f95a25ec5650244e27edf329f5fd9f38f2753a8d5a98b2f190e810ff4",
+      "OXFORD-UMAT.f": "d64a628b9dc9542c415fdb7152d020841d32a1f4314986cde02812845cb675f8",
+      "cpsolver.f": "0885be3921876aa5f6492c506544d426a2acbfbe549c95b8dc4af5d98f77c0a3"
+    },
+    "finding": "Oxford physical state arrays are allocatable by detected numel and numpt; the fixed element/IP limit in upstream code is the startup ip_count table above. Custom predictors add the hard ce/ci limits listed under predictor_modules."
+  },
+  "hidden_state_scaling_nh64_nm1": [
+    {
+      "elements": 1000,
+      "ip_per_element": 8,
+      "integration_points": 8000,
+      "gru_hidden_hcommit_plus_htrial_bytes_for_nh64_nm1": 8192000,
+      "note": "10^3 C3D8 W1 candidate / historical single-cell ceiling"
+    },
+    {
+      "elements": 1728,
+      "ip_per_element": 8,
+      "integration_points": 13824,
+      "gru_hidden_hcommit_plus_htrial_bytes_for_nh64_nm1": 14155776,
+      "note": "12^3 C3D8 illustration of one refinement step"
+    },
+    {
+      "elements": 4096,
+      "ip_per_element": 8,
+      "integration_points": 32768,
+      "gru_hidden_hcommit_plus_htrial_bytes_for_nh64_nm1": 33554432,
+      "note": "16^3 C3D8 illustration"
+    },
+    {
+      "elements": 8000,
+      "ip_per_element": 8,
+      "integration_points": 64000,
+      "gru_hidden_hcommit_plus_htrial_bytes_for_nh64_nm1": 65536000,
+      "note": "64^3 C3D8 illustration"
+    }
+  ],
+  "synchronization_scan": {
+    "files_scanned": 10,
+    "openmp_or_threadprivate_hits": [],
+    "conclusion": "No OpenMP directive, OpenMP runtime call, threadprivate declaration, or lock construct was found."
+  },
+  "risks": [
+    {
+      "id": "S01-R01",
+      "severity": "critical",
+      "topic": "element capacity",
+      "finding": "Every audited custom predictor declares compile-time ce=1000. The W1 10x10x10 RVE fits only exactly at the ceiling; 12^3=1728 or any refined candidate is outside it.",
+      "evidence": "online_predict.f:5 in corrected_online_v2 and both v3 GRU variants; online_predict.f:13 in both sparse variants",
+      "required_change": "Replace ce with validated model-derived dimensions and capacity checks before any refined RVE run."
+    },
+    {
+      "id": "S01-R02",
+      "severity": "critical",
+      "topic": "integration-point capacity",
+      "finding": "Every audited custom predictor declares ci=8 and all commit/reset loops scan only (1:ce,1:ci). It assumes full-integration C3D8 and cannot represent another IP count.",
+      "evidence": "online_predict.f:5 (GRU variants), :13 (sparse variants), and commit loops at corrected_online_v2:214-215, v3 model:207-208, gated:226-227, sparse:308-309, profiled:326-327",
+      "required_change": "Derive the allocation from observed (NOEL,NPT) support and allocate state per active key; do not infer it from element count alone."
+    },
+    {
+      "id": "S01-R03",
+      "severity": "critical",
+      "topic": "silent early return and misattributed iterations",
+      "finding": "online_predict_call returns for omode==0 or NOEL>ce or NPT>ci before updating cur_el/cur_ip. online_add_iter subsequently checks only omode and adds that solver call's iterations to iteracc(cur_el,cur_ip), which is still the most recent in-range point. Out-of-range IPs lose prediction/log state and can inflate another IP's count.",
+      "evidence": "corrected_online_v2/online_predict.f:131-132,207; v3 model:126-127,200; v3 gated:129-130,219; sparse:182-184,296-299; profiled sparse:185-188,314-317",
+      "required_change": "Make prediction and accounting return an explicit per-call handle; count uncovered points in an overflow bucket and never use a global last-call cursor."
+    },
+    {
+      "id": "S01-R04",
+      "severity": "critical",
+      "topic": "thread safety",
+      "finding": "Predictor state and the current-call context (cur_el, cur_ip, curkinc, cached_dstran) are module SAVE variables. No OpenMP directive, threadprivate declaration, lock, or critical section exists. Concurrent UMAT calls can overwrite another call's context between set_call_context, online_predict_call, online_add_iter, and online_commit.",
+      "evidence": "corrected_online_v2/online_predict.f:5-23,131-132,204-207; same pattern in all audited variants; synchronization scan reports zero directives/locks",
+      "required_change": "Introduce an explicit per-thread/per-state context and serialized commit boundary, then prove with forced concurrency tests; compiling with threads alone is not evidence of safety."
+    },
+    {
+      "id": "S01-R05",
+      "severity": "high",
+      "topic": "trial/commit lifecycle",
+      "finding": "GRU calls read hcommit and overwrite htrial; end-of-increment online_commit copies every tvalid htrial into hcommit. Rejected calls normally leave hcommit intact because they are not committed, but tvalid has no increment generation or explicit rollback/reset, so commit accepts any stale valid entry. Sparse lastdst/trialdst and commits follow the same pattern. Restart initializes predictor history to zero and does not restore hidden state.",
+      "evidence": "corrected_online_v2/online_predict.f:135-137,174,209-239; v3 gated:134,188,221-254; sparse:302-347; v3 model:202-231; UEXTERNALDB calls online_commit at OXFORD-UMAT.f:357",
+      "required_change": "In S02 define attempt/accept generation IDs, transactional commit only for the accepted increment, explicit rollback/reset, and restart persistence or fail-closed behaviour."
+    },
+    {
+      "id": "S01-R06",
+      "severity": "high",
+      "topic": "upstream fixed reservation",
+      "finding": "Oxford physics fields are mostly allocatable on detected numel,numpt, but initialization reserves ip_count(maxnumel,maxnumpt)=10,000,000x27 integers before seeing the mesh, about 1.08 GB (1,029.97 MiB) independent of model size.",
+      "evidence": "userinputs.f:219 maxnumel, :223 maxnumpt; initializations.f:70 allocate(ip_count(maxnumel,maxnumpt))",
+      "required_change": "Keep licensed code unchanged in W1; account for this baseline in memory budgeting and evaluate a sparse dispatcher table only in S03 with regression tests."
+    },
+    {
+      "id": "S01-R07",
+      "severity": "medium",
+      "topic": "native material-id bound",
+      "finding": "Oxford material-property tables are dimensioned by maxnmaterial=12 and indexed with PROPS(5)=matid. Thirty grains must not be encoded as native ids 1..30. The existing convention stores grain identity in PROPS(4)=featureid and keeps native matid=11 for every grain, which the W1 exporter follows.",
+      "evidence": "userinputs.f:136 maxnmaterial; OXFORD-UMAT.f:499 matid=int(PROPS(5)); initializations.f:345-351 stores materialid/featureid; W1 exporter uses props[3]=grain id and props[4]=11",
+      "required_change": "Validate PROPS(5) in [1,12] and keep grain ID separate; never relabel grains as new native material ids."
+    },
+    {
+      "id": "S01-R08",
+      "severity": "medium",
+      "topic": "logging cost and commit coupling",
+      "finding": "Non-silent online_commit performs formatted I/O for every valid point inside the commit loop. Silent mode still scans the full ce x ci rectangle. This couples diagnostics and recurrent-state commit, so I/O timing can contaminate production measurements.",
+      "evidence": "corrected_online_v2/online_predict.f:214-239; sparse:331-343; profiled sparse timing arrays at profile_model/online_predict.f:26-27",
+      "required_change": "In S05 separate state commit from optional buffered logging; verify silent/logged predictions and physics outputs are identical before timing."
+    }
+  ]
+}

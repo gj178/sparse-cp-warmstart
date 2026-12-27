@@ -1,0 +1,35 @@
+{
+  "schema_version": "polycrystal_s03_w45_scale_smoke_v1",
+  "status": "passed",
+  "compiler": "Intel Fortran Classic ifort (Windows x64)",
+  "compile_flags": [
+    "/standard-semantics",
+    "/O2",
+    "/traceback",
+    "/check:all",
+    "/libs:dll"
+  ],
+  "compiler_note": "ifort disabled /O2 because runtime /check:all was enabled; output is correctness evidence, not a timing benchmark.",
+  "compiler_returncode": 0,
+  "smoke_returncode": 0,
+  "keys": 13824,
+  "elements": 1728,
+  "integration_points_per_element": 8,
+  "capacity_after_growth": 16384,
+  "pass_lines": [
+    "PASS populated_sparse_keys=13824 capacity=16384",
+    "PASS committed_and_verified_all_keys=13824 generation=1",
+    "PASS rejected_attempt_rollback_preserved_keys=13824 generation=1",
+    "PASS full_retry_commit_generation=2 isolated_keys=13824"
+  ],
+  "instrumentation_counters": {
+    "stage_calls": 41472,
+    "accepted_key_commits": 27648,
+    "abandoned_candidates": 13824
+  },
+  "output_text": "results/polycrystal_w45/state_ledger_scale_smoke.txt",
+  "output_sha256": "27658b0d2a821f89776c8000850629c291d692b7e898c0e54a0daf6855548ddf",
+  "source": "experiments/polycrystal_w45/state_ledger_scale/test_ledger_scale_w45.f90",
+  "source_sha256": "e650c52680d09bfc21a3439939b8e94859f8f242d283921f38e13fc21152d28d",
+  "scope": "Full 30-grain N=12 integration-point key set populated, committed, cut back, and retried. Test-harness call/commit/abandon counters are W5 instrumentation groundwork only. Linear key lookup remains O(active_keys) per new stage; no production per-call log, wall timing, hash-index, restart, concurrency, or real-GRU claim."
+}

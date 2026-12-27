@@ -1,0 +1,393 @@
+{
+  "schema_version": "polycrystal_w5_local_iteration_log_analysis_v1",
+  "status": "passed_real_plastic_run_with_per_call_log",
+  "source_run": {
+    "job": "w5ux",
+    "input": "experiments/polycrystal_w5/uniaxial/W5_UNIAXIAL_TENSION_RVE030_C12.inp",
+    "library": "local ignored instrumented derivative from temp_w5_instrumented/src",
+    "environment_variable": "CP_W5_ITER_LOG",
+    "compiler_returncode": 0,
+    "solve_returncode": 0,
+    "abaqus_completed_increments": 25,
+    "cutbacks": 1,
+    "errors": 0,
+    "reported_cpu_s_with_logging": 42.0,
+    "reported_wallclock_s_with_logging": 45.0,
+    "offline_reference_cpu_s": 24.0,
+    "offline_reference_wallclock_s": 27.0,
+    "timing_note": "Instrumented run includes file flush per UMAT call; one run each, not an overhead benchmark."
+  },
+  "log": {
+    "columns": [
+      "call_id",
+      "kstep",
+      "kinc",
+      "element",
+      "integration_point",
+      "local_iterations_sum",
+      "iteration_segments",
+      "pnewdt"
+    ],
+    "rows_call_records": 857088,
+    "raw_csv_bytes": 40997989,
+    "raw_csv_sha256": "b71ae49e0150a36f0e1a8f2730049c1be81100352051b7080de661450efcd967",
+    "gzip_path": "results/polycrystal_w5/w5_iter_log.csv.gz",
+    "gzip_bytes": 4477872,
+    "gzip_sha256": "295f704ff754139b2f725b6e90493b6619381361f35282880b2d0f16e7f0b3de",
+    "call_ids_contiguous_unique": true,
+    "kinc_min_max": [
+      1,
+      25
+    ],
+    "unique_increment_values": 25,
+    "unique_element_ip_keys": 13824,
+    "expected_element_ip_keys": 13824,
+    "all_negative_or_missing": false
+  },
+  "work": {
+    "total_local_newton_iterations_all_calls": 4383306,
+    "positive_iteration_calls": 843264,
+    "zero_iteration_calls": 13824,
+    "mean_iterations_per_positive_call": 5.198023394808743,
+    "max_iterations_in_one_call": 15,
+    "calls_with_one_iteration_segment": 843264,
+    "calls_with_zero_segments": 13824
+  },
+  "per_key_aggregate": {
+    "path": "results/polycrystal_w5/w5_iter_log_by_key.csv",
+    "rows": 13824,
+    "total_calls_min_max_equal": [
+      62,
+      62
+    ],
+    "total_local_iterations_min": 228,
+    "total_local_iterations_max": 362,
+    "total_local_iterations_mean": 317.0794270833333
+  },
+  "per_increment_aggregate": {
+    "path": "results/polycrystal_w5/w5_iter_log_by_increment.csv",
+    "rows": 25,
+    "kinc_rows": [
+      {
+        "kinc": 1,
+        "call_rows": 41472,
+        "local_iterations": 55296,
+        "positive_calls": 27648,
+        "zero_iteration_calls": 13824,
+        "max_call_iterations": 2,
+        "mean_call_iterations": 1.3333333333333333,
+        "max_segments": 1,
+        "sweeps_per_element_ip": 3,
+        "mean_local_iterations_per_call": 1.3333333333333333
+      },
+      {
+        "kinc": 2,
+        "call_rows": 27648,
+        "local_iterations": 55296,
+        "positive_calls": 27648,
+        "zero_iteration_calls": 0,
+        "max_call_iterations": 2,
+        "mean_call_iterations": 2.0,
+        "max_segments": 1,
+        "sweeps_per_element_ip": 2,
+        "mean_local_iterations_per_call": 2.0
+      },
+      {
+        "kinc": 3,
+        "call_rows": 27648,
+        "local_iterations": 74422,
+        "positive_calls": 27648,
+        "zero_iteration_calls": 0,
+        "max_call_iterations": 3,
+        "mean_call_iterations": 2.691767939814815,
+        "max_segments": 1,
+        "sweeps_per_element_ip": 2,
+        "mean_local_iterations_per_call": 2.691767939814815
+      },
+      {
+        "kinc": 4,
+        "call_rows": 27648,
+        "local_iterations": 92706,
+        "positive_calls": 27648,
+        "zero_iteration_calls": 0,
+        "max_call_iterations": 7,
+        "mean_call_iterations": 3.3530815972222223,
+        "max_segments": 1,
+        "sweeps_per_element_ip": 2,
+        "mean_local_iterations_per_call": 3.3530815972222223
+      },
+      {
+        "kinc": 5,
+        "call_rows": 41472,
+        "local_iterations": 296445,
+        "positive_calls": 41472,
+        "zero_iteration_calls": 0,
+        "max_call_iterations": 13,
+        "mean_call_iterations": 7.148075810185185,
+        "max_segments": 1,
+        "sweeps_per_element_ip": 3,
+        "mean_local_iterations_per_call": 7.148075810185185
+      },
+      {
+        "kinc": 6,
+        "call_rows": 55296,
+        "local_iterations": 464259,
+        "positive_calls": 55296,
+        "zero_iteration_calls": 0,
+        "max_call_iterations": 15,
+        "mean_call_iterations": 8.395887586805555,
+        "max_segments": 1,
+        "sweeps_per_element_ip": 4,
+        "mean_local_iterations_per_call": 8.395887586805555
+      },
+      {
+        "kinc": 7,
+        "call_rows": 55296,
+        "local_iterations": 366737,
+        "positive_calls": 55296,
+        "zero_iteration_calls": 0,
+        "max_call_iterations": 13,
+        "mean_call_iterations": 6.632251880787037,
+        "max_segments": 1,
+        "sweeps_per_element_ip": 4,
+        "mean_local_iterations_per_call": 6.632251880787037
+      },
+      {
+        "kinc": 8,
+        "call_rows": 41472,
+        "local_iterations": 247273,
+        "positive_calls": 41472,
+        "zero_iteration_calls": 0,
+        "max_call_iterations": 10,
+        "mean_call_iterations": 5.96240837191358,
+        "max_segments": 1,
+        "sweeps_per_element_ip": 3,
+        "mean_local_iterations_per_call": 5.96240837191358
+      },
+      {
+        "kinc": 9,
+        "call_rows": 41472,
+        "local_iterations": 230826,
+        "positive_calls": 41472,
+        "zero_iteration_calls": 0,
+        "max_call_iterations": 9,
+        "mean_call_iterations": 5.565827546296297,
+        "max_segments": 1,
+        "sweeps_per_element_ip": 3,
+        "mean_local_iterations_per_call": 5.565827546296297
+      },
+      {
+        "kinc": 10,
+        "call_rows": 41472,
+        "local_iterations": 219957,
+        "positive_calls": 41472,
+        "zero_iteration_calls": 0,
+        "max_call_iterations": 7,
+        "mean_call_iterations": 5.303747106481482,
+        "max_segments": 1,
+        "sweeps_per_element_ip": 3,
+        "mean_local_iterations_per_call": 5.303747106481482
+      },
+      {
+        "kinc": 11,
+        "call_rows": 41472,
+        "local_iterations": 212830,
+        "positive_calls": 41472,
+        "zero_iteration_calls": 0,
+        "max_call_iterations": 7,
+        "mean_call_iterations": 5.131896219135802,
+        "max_segments": 1,
+        "sweeps_per_element_ip": 3,
+        "mean_local_iterations_per_call": 5.131896219135802
+      },
+      {
+        "kinc": 12,
+        "call_rows": 41472,
+        "local_iterations": 209275,
+        "positive_calls": 41472,
+        "zero_iteration_calls": 0,
+        "max_call_iterations": 7,
+        "mean_call_iterations": 5.0461757330246915,
+        "max_segments": 1,
+        "sweeps_per_element_ip": 3,
+        "mean_local_iterations_per_call": 5.0461757330246915
+      },
+      {
+        "kinc": 13,
+        "call_rows": 41472,
+        "local_iterations": 207691,
+        "positive_calls": 41472,
+        "zero_iteration_calls": 0,
+        "max_call_iterations": 6,
+        "mean_call_iterations": 5.007981288580247,
+        "max_segments": 1,
+        "sweeps_per_element_ip": 3,
+        "mean_local_iterations_per_call": 5.007981288580247
+      },
+      {
+        "kinc": 14,
+        "call_rows": 27648,
+        "local_iterations": 138108,
+        "positive_calls": 27648,
+        "zero_iteration_calls": 0,
+        "max_call_iterations": 6,
+        "mean_call_iterations": 4.995225694444445,
+        "max_segments": 1,
+        "sweeps_per_element_ip": 2,
+        "mean_local_iterations_per_call": 4.995225694444445
+      },
+      {
+        "kinc": 15,
+        "call_rows": 27648,
+        "local_iterations": 137989,
+        "positive_calls": 27648,
+        "zero_iteration_calls": 0,
+        "max_call_iterations": 6,
+        "mean_call_iterations": 4.990921585648148,
+        "max_segments": 1,
+        "sweeps_per_element_ip": 2,
+        "mean_local_iterations_per_call": 4.990921585648148
+      },
+      {
+        "kinc": 16,
+        "call_rows": 27648,
+        "local_iterations": 137915,
+        "positive_calls": 27648,
+        "zero_iteration_calls": 0,
+        "max_call_iterations": 6,
+        "mean_call_iterations": 4.988245081018518,
+        "max_segments": 1,
+        "sweeps_per_element_ip": 2,
+        "mean_local_iterations_per_call": 4.988245081018518
+      },
+      {
+        "kinc": 17,
+        "call_rows": 27648,
+        "local_iterations": 137872,
+        "positive_calls": 27648,
+        "zero_iteration_calls": 0,
+        "max_call_iterations": 6,
+        "mean_call_iterations": 4.986689814814815,
+        "max_segments": 1,
+        "sweeps_per_element_ip": 2,
+        "mean_local_iterations_per_call": 4.986689814814815
+      },
+      {
+        "kinc": 18,
+        "call_rows": 27648,
+        "local_iterations": 137825,
+        "positive_calls": 27648,
+        "zero_iteration_calls": 0,
+        "max_call_iterations": 6,
+        "mean_call_iterations": 4.984989872685185,
+        "max_segments": 1,
+        "sweeps_per_element_ip": 2,
+        "mean_local_iterations_per_call": 4.984989872685185
+      },
+      {
+        "kinc": 19,
+        "call_rows": 27648,
+        "local_iterations": 137739,
+        "positive_calls": 27648,
+        "zero_iteration_calls": 0,
+        "max_call_iterations": 5,
+        "mean_call_iterations": 4.981879340277778,
+        "max_segments": 1,
+        "sweeps_per_element_ip": 2,
+        "mean_local_iterations_per_call": 4.981879340277778
+      },
+      {
+        "kinc": 20,
+        "call_rows": 27648,
+        "local_iterations": 137649,
+        "positive_calls": 27648,
+        "zero_iteration_calls": 0,
+        "max_call_iterations": 5,
+        "mean_call_iterations": 4.978624131944445,
+        "max_segments": 1,
+        "sweeps_per_element_ip": 2,
+        "mean_local_iterations_per_call": 4.978624131944445
+      },
+      {
+        "kinc": 21,
+        "call_rows": 27648,
+        "local_iterations": 137539,
+        "positive_calls": 27648,
+        "zero_iteration_calls": 0,
+        "max_call_iterations": 5,
+        "mean_call_iterations": 4.974645543981482,
+        "max_segments": 1,
+        "sweeps_per_element_ip": 2,
+        "mean_local_iterations_per_call": 4.974645543981482
+      },
+      {
+        "kinc": 22,
+        "call_rows": 27648,
+        "local_iterations": 137405,
+        "positive_calls": 27648,
+        "zero_iteration_calls": 0,
+        "max_call_iterations": 5,
+        "mean_call_iterations": 4.969798900462963,
+        "max_segments": 1,
+        "sweeps_per_element_ip": 2,
+        "mean_local_iterations_per_call": 4.969798900462963
+      },
+      {
+        "kinc": 23,
+        "call_rows": 27648,
+        "local_iterations": 137235,
+        "positive_calls": 27648,
+        "zero_iteration_calls": 0,
+        "max_call_iterations": 5,
+        "mean_call_iterations": 4.963650173611111,
+        "max_segments": 1,
+        "sweeps_per_element_ip": 2,
+        "mean_local_iterations_per_call": 4.963650173611111
+      },
+      {
+        "kinc": 24,
+        "call_rows": 27648,
+        "local_iterations": 137027,
+        "positive_calls": 27648,
+        "zero_iteration_calls": 0,
+        "max_call_iterations": 5,
+        "mean_call_iterations": 4.956127025462963,
+        "max_segments": 1,
+        "sweeps_per_element_ip": 2,
+        "mean_local_iterations_per_call": 4.956127025462963
+      },
+      {
+        "kinc": 25,
+        "call_rows": 27648,
+        "local_iterations": 135990,
+        "positive_calls": 27648,
+        "zero_iteration_calls": 0,
+        "max_call_iterations": 5,
+        "mean_call_iterations": 4.918619791666667,
+        "max_segments": 1,
+        "sweeps_per_element_ip": 2,
+        "mean_local_iterations_per_call": 4.918619791666667
+      }
+    ]
+  },
+  "physical_equivalence_offline_vs_instrumented": {
+    "mean_stress_components_exact_equal": true,
+    "mean_pointwise_mises_exact_equal": true,
+    "max_abs_sdv_exact_equal": true,
+    "entire_macro_U_history_exact_equal": true,
+    "entire_macro_RF_history_exact_equal": true,
+    "entire_mean_stress_history_exact_equal": true,
+    "accepted_frames": [
+      26,
+      26
+    ]
+  },
+  "semantics": {
+    "local_iterations_sum": "sum of existing innerloop iteration counts returned to online_add_iter hooks within one UMAT call",
+    "iteration_segments": "number of such contributions in the call",
+    "pnewdt_recorded": "raw UMAT input value 1e36 in these logs; it did not encode cutback and is not used as acceptance status",
+    "accepted_vs_trial": "Log captures every UMAT call, including calls during equilibrium updates/rejected trials. It is total attempted local work until Abaqus accepts the step; without an external attempt event tag, rows are not individually labelled accepted/rejected.",
+    "traceability": "call_id plus kstep,kinc,element,integration_point identifies every logged invocation; per-increment and per-key aggregates are derived losslessly from raw CSV."
+  },
+  "limits": "One coarse uniaxial tension run. Logging I/O inflates runtime and is intentionally enabled only by environment variable. No activation/gate label or wall-clock breakdown per sub-step yet."
+}

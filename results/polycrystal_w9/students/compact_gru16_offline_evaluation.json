@@ -1,0 +1,23 @@
+{
+  "hidden": 16,
+  "rows": [
+    {
+      "role": "calibration",
+      "rve_id": "PC-RVE-CALIBRATION-A-001",
+      "component_RMSE_MPa": 1.496250033378601,
+      "component_MAE_MPa": 0.9077146053314209,
+      "mises_of_error_RMSE_MPa": 5.215315341949463,
+      "P99_abs_MPa": 5.898688316345215,
+      "max_abs_MPa": 22.83133316040039
+    },
+    {
+      "role": "final002",
+      "rve_id": "PC-RVE-FINAL-A-002",
+      "component_RMSE_MPa": 1.4713656902313232,
+      "component_MAE_MPa": 0.8710281252861023,
+      "mises_of_error_RMSE_MPa": 5.178702354431152,
+      "P99_abs_MPa": 5.946285724639893,
+      "max_abs_MPa": 20.92767333984375
+    }
+  ]
+}

@@ -1,0 +1,751 @@
+{
+  "schema_version": "polycrystal_w16_manifest_v1",
+  "scope": "Per-path compact experts + safe nonprop pregate; calibration routed non-silent real Newton; the three historical silent pairs load the W9 H32 asset and are not W16 expert timing; matched W16 evidence is in W19; no final",
+  "artifacts": [
+    {
+      "path": "data_polycrystal_w16/normalizer_compression.json",
+      "bytes": 2826,
+      "sha256": "4d4daba4f972c02d9a1d1607d931168d75cbf7faa9633865cfc263f9e11b51c5"
+    },
+    {
+      "path": "data_polycrystal_w16/normalizer_shear.json",
+      "bytes": 2802,
+      "sha256": "68d27d2ec29c8e501f7cbf72374b971eaea0b892269a7257f900c74efd155992"
+    },
+    {
+      "path": "data_polycrystal_w16/normalizer_tension.json",
+      "bytes": 2774,
+      "sha256": "4cdd5d2eb16b39dc4f0fbadf777e7ef0c50220ba906bf3f133632206f3844775"
+    },
+    {
+      "path": "docs/polycrystal_task_tracker.csv",
+      "bytes": 18255,
+      "sha256": "a512e38a1c8875199236bff8c7e85a5fcce8e4a11593b77f4682680c911b764a"
+    },
+    {
+      "path": "docs/polycrystal_w16/w16_optimization_delivery_zh.md",
+      "bytes": 5385,
+      "sha256": "4620dd2ce9221ff73a25eb1c5ab20fbbea02cdd743f9d76c995494e2a2de0993"
+    },
+    {
+      "path": "models/polycrystal_w16/compression/compact_gru32_seed20261224/student.pt",
+      "bytes": 27732,
+      "sha256": "78ee1df763eee272052124950e3c72727ae79847ccda2b35bfab7b812285d6a1"
+    },
+    {
+      "path": "models/polycrystal_w16/compression/compact_gru32_seed20261225/student.pt",
+      "bytes": 27732,
+      "sha256": "881623d378dcfcfddec648a1c5f5cfbcc7df11b7092f28d8277a967cd2ce7563"
+    },
+    {
+      "path": "models/polycrystal_w16/compression/compact_gru32_seed20261226/student.pt",
+      "bytes": 27732,
+      "sha256": "fb139ef423879646c1264d0fd65476d734b31040c88cad356fc417c6a09669a0"
+    },
+    {
+      "path": "models/polycrystal_w16/compression/compact_gru32_seed20261227/student.pt",
+      "bytes": 27732,
+      "sha256": "63b04fba487e1ce4ecd1a5cad864d76336db3c895c5d7b64c1ade9fd3d7b8db5"
+    },
+    {
+      "path": "models/polycrystal_w16/compression/compact_gru32_seed20261228/student.pt",
+      "bytes": 27732,
+      "sha256": "d04d736d50bf1f4c717d5336b9a8eec94718dd06a10bff845a6572351ccba3a2"
+    },
+    {
+      "path": "models/polycrystal_w16/shear/compact_gru32_seed20261224/student.pt",
+      "bytes": 27732,
+      "sha256": "01415d2aaca7bf5e67b78341d706af772b01dce5c05c952fd6e9de7acbc87dbd"
+    },
+    {
+      "path": "models/polycrystal_w16/shear/compact_gru32_seed20261225/student.pt",
+      "bytes": 27732,
+      "sha256": "ca3d9afb4cad996425582fd9fb5182f0f3ab1007fa08d257979b7720f281f8e6"
+    },
+    {
+      "path": "models/polycrystal_w16/shear/compact_gru32_seed20261226/student.pt",
+      "bytes": 27732,
+      "sha256": "ed005c0ac7f96a83ff717bef7c539de5e9bb3efcb7516a79bec039d4a2a5c2ac"
+    },
+    {
+      "path": "models/polycrystal_w16/shear/compact_gru32_seed20261227/student.pt",
+      "bytes": 27732,
+      "sha256": "b1ba8fbc33b70cec57eaf1151c87c18304acc005a275ec08100f530f76450263"
+    },
+    {
+      "path": "models/polycrystal_w16/shear/compact_gru32_seed20261228/student.pt",
+      "bytes": 27732,
+      "sha256": "dc6c2cb85b8f887dc46fb07fbe5562a3cf39fd7b97999030df495e82b32e9f4a"
+    },
+    {
+      "path": "models/polycrystal_w16/tension/compact_gru32_seed20261224/student.pt",
+      "bytes": 27732,
+      "sha256": "f7d3dc95314c25700ea72cc25acb7921ffbaa883d832efef607568a193ff4475"
+    },
+    {
+      "path": "models/polycrystal_w16/tension/compact_gru32_seed20261225/student.pt",
+      "bytes": 27732,
+      "sha256": "5b7cd267794e227baf21c81647b286d396ff804fbaf870630cc5088c36db2834"
+    },
+    {
+      "path": "models/polycrystal_w16/tension/compact_gru32_seed20261226/student.pt",
+      "bytes": 27732,
+      "sha256": "f5514f341bcd630db4d1cbf6fc2a7163cff63f295c30adc91522f1bd0a440db9"
+    },
+    {
+      "path": "models/polycrystal_w16/tension/compact_gru32_seed20261227/student.pt",
+      "bytes": 27732,
+      "sha256": "30aecde32507cf908e37d485780c8339fcccddf8eed7534a0b2938798e3e22a1"
+    },
+    {
+      "path": "models/polycrystal_w16/tension/compact_gru32_seed20261228/student.pt",
+      "bytes": 27732,
+      "sha256": "91c38ebe3d5254ce097db47f10ad31f6b41e5a2c4a675880818b2cf06e6bc88e"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_compression_off/analysis.msg",
+      "bytes": 59310,
+      "sha256": "aff7d3e30fa4f7fb245028a1f5930525f96868a2e8ce6bbb5f7bd3398774b08a"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_compression_off/analysis.sta",
+      "bytes": 2143,
+      "sha256": "5a5f423c4fc20aaff5cb88c3fd5f1563d3d22ce5ffaf2a21257425c582c6ca3d"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_compression_off/run_summary.json",
+      "bytes": 635,
+      "sha256": "bd260ad33bd01bf772156daf4d9a2d592925e83f20aeaea11202ea8e12aa884f"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_compression_path32_hybrid/analysis.msg",
+      "bytes": 59328,
+      "sha256": "7a3922f108b2384d2cab079616ab2646e5083fd488cae2ff1fa98ea1a581306f"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_compression_path32_hybrid/analysis.sta",
+      "bytes": 2143,
+      "sha256": "e9c0dc7813c91c3bec5803780ffaf5764e9715be59f43100749ca4b6ce8eccd9"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_compression_path32_hybrid/final_stress_ip.csv.gz",
+      "bytes": 705471,
+      "sha256": "1d3637bc77f15079176c7ae30e5586547f8ea2cbeecd2be4202ee064ba73322f"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_compression_path32_hybrid/predict_log.csv.gz",
+      "bytes": 14537844,
+      "sha256": "2ff819de4ef7c8e8f542954a34f45937faf3b3613768d23b14fde26da9c84d25"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_compression_path32_hybrid/run_summary.json",
+      "bytes": 1443,
+      "sha256": "9902b94a17f2fa9108f250267a8ea4000695873724dd5749868db6164bf2c01b"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_compression_path32_record/analysis.msg",
+      "bytes": 59335,
+      "sha256": "4f839a663a32a2ec7ba560e7c928a7d55659f1e442743b3f3db2e6c4fde26069"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_compression_path32_record/analysis.sta",
+      "bytes": 2143,
+      "sha256": "fab4b1212e51d4984a3ba3f0714aa7800ea7d6121980687e34d11d8c29f193c9"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_compression_path32_record/final_stress_ip.csv.gz",
+      "bytes": 705460,
+      "sha256": "4e9544cf74186b0d2bb7f31278ea856a85c1c66058488d47f2106a87b9f346b8"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_compression_path32_record/predict_log.csv.gz",
+      "bytes": 14522236,
+      "sha256": "ee5eb7b38bc4617aa5f8d1337cbc469d39767ad8a3322c9c0340129560c9d83f"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_compression_path32_record/run_summary.json",
+      "bytes": 1443,
+      "sha256": "1b10d4ff4cd114bc8edc86ed79e98d64bf36c3c990cc122c00932a85ab30f3bc"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_nonprop_distill5_hybrid/analysis.msg",
+      "bytes": 110010,
+      "sha256": "18f7563d211bfcbbd22ca2c515958eb0eb9ba4cad14ed195cfbe1806a2bfa892"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_nonprop_distill5_hybrid/analysis.sta",
+      "bytes": 3503,
+      "sha256": "d797a83e31837654c2892db5c0f8054388d4ae4d8b24ceaac3b03ab4d9141627"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_nonprop_distill5_hybrid/final_stress_ip.csv.gz",
+      "bytes": 702038,
+      "sha256": "d11615560f5289642992a61532f397a56df203282e4bca2b4b6f7e38da8b0173"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_nonprop_distill5_hybrid/predict_log.csv.gz",
+      "bytes": 28779803,
+      "sha256": "f287ed7bb63ccc84a14347ed4fe665d01d2bebfa2e2d154b97860d620848fc0a"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_nonprop_distill5_hybrid/run_summary.json",
+      "bytes": 1291,
+      "sha256": "23afedd7d7cb28b03b0150ca18c6588c833a5d84e9fe41187080480f50dc8075"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_nonprop_distill5_hybrid_alpha025/analysis.msg",
+      "bytes": 110024,
+      "sha256": "08d2b8834dafe0a4b5c81efb6b84d15d0d7b12c03546b2fae593076f7270a8a5"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_nonprop_distill5_hybrid_alpha025/analysis.sta",
+      "bytes": 3503,
+      "sha256": "7d2e7334391af4597a7c89d904333b7c7a1a9db6feb8994baeff35448e394d21"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_nonprop_distill5_hybrid_alpha025/final_stress_ip.csv.gz",
+      "bytes": 702041,
+      "sha256": "1151a1c4f5f1a62647c254f37e000f52aa3ee5652d78b62325d4a110c7169e93"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_nonprop_distill5_hybrid_alpha025/predict_log.csv.gz",
+      "bytes": 28776648,
+      "sha256": "521d1e22c1f463757091d4eece388ad83aceb3412387f00ebfd71dffa69f0d63"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_nonprop_distill5_hybrid_alpha025/run_summary.json",
+      "bytes": 1392,
+      "sha256": "d71592109988ed848b08f55c11d5e0012a216996b907d432fec5646f84825705"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_nonprop_distill5_hybrid_gate336/analysis.msg",
+      "bytes": 110034,
+      "sha256": "42cb7e91a3248460f8bb6becbe3c18ac62fe3649409256fb0f11884acbc163f7"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_nonprop_distill5_hybrid_gate336/analysis.sta",
+      "bytes": 3503,
+      "sha256": "7d390f5b6edf96230a7eedc4baad789f01594c3a7577bb77f13040e915e28ea8"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_nonprop_distill5_hybrid_gate336/final_stress_ip.csv.gz",
+      "bytes": 702043,
+      "sha256": "a7b2365ac6878ddba708a98b01a8470ff4dd28b2041a7f777104788bda25b8f9"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_nonprop_distill5_hybrid_gate336/predict_log.csv.gz",
+      "bytes": 28845235,
+      "sha256": "bf2d29ef22646e7bfeab8ca414a6a077b74bb50d20a325b6484a6f387702ac32"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_nonprop_distill5_hybrid_gate336/run_summary.json",
+      "bytes": 1392,
+      "sha256": "bc57a7f0c6f00045ce1c6f9d96aec1aed9d29e587a46b8451d836fe0482a21a1"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_nonprop_distill5_hybrid_pre000478_a025/analysis.msg",
+      "bytes": 110009,
+      "sha256": "d1453abb056afaae706cd62f6d6ba7f05c86aeb9f935a4264a907db094e171c6"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_nonprop_distill5_hybrid_pre000478_a025/analysis.sta",
+      "bytes": 3503,
+      "sha256": "60cb07c0a886ad4bdc9d42ee862dc8d0e6afd5f6429b9f9b11f3d50df508c8a1"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_nonprop_distill5_hybrid_pre000478_a025/final_stress_ip.csv.gz",
+      "bytes": 702054,
+      "sha256": "63028eb42e9d38ed19d6ee17a7d9928d2256ef463a9c19c43eaaf9c36431a002"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_nonprop_distill5_hybrid_pre000478_a025/predict_log.csv.gz",
+      "bytes": 9143618,
+      "sha256": "a71186d7d4d372ad41d8df9746daa80c822ba80d54b456547bb6b43a078b790d"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_nonprop_distill5_hybrid_pre000478_a025/run_summary.json",
+      "bytes": 1462,
+      "sha256": "c5963722400bc8825bc97041243c9a196ce288e663ea79e31b64a04eab569826"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_nonprop_distill5_record/analysis.msg",
+      "bytes": 110047,
+      "sha256": "1d4344c01d64206e9cf47e1a343431871caf2200239589149d4e535c9ee4a217"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_nonprop_distill5_record/analysis.sta",
+      "bytes": 3503,
+      "sha256": "a049b7147bb25e17511aea294dcb992d73275dd547a7ac85c88e3dab6c598737"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_nonprop_distill5_record/final_stress_ip.csv.gz",
+      "bytes": 702044,
+      "sha256": "ada731a5b74df2cf69ecc29795aea96f09eeb4c869c843e49641c74537cdd248"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_nonprop_distill5_record/predict_log.csv.gz",
+      "bytes": 28829670,
+      "sha256": "b3574e5bd1cc28d7809e2b1f3a1eafee7bec4a232d9c502f80d29e5a1e049eee"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_nonprop_distill5_record/run_summary.json",
+      "bytes": 1288,
+      "sha256": "eaf36463fef5e6513eeedf854737150c0d4cf3c2f7cf2806d038c83d2d5813cd"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_nonprop_off/analysis.msg",
+      "bytes": 110027,
+      "sha256": "5d310f2a09b583d4a8dc712d201aa01e5e9fe8f9917e43cb6fa08377ddf6d8e9"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_nonprop_off/analysis.sta",
+      "bytes": 3503,
+      "sha256": "c1abf953b32c7f9b250bb7d264b015b5912b2cc6451f953989dadf0699123432"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_nonprop_off/run_summary.json",
+      "bytes": 626,
+      "sha256": "88731216da53806f8882fa7a9a8fe398a2e997868dc8478610a5a2d2e35265ab"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_shear_off/analysis.msg",
+      "bytes": 52427,
+      "sha256": "cd91bf423cd177e7b68850c53168018c4cd9e3291427369ed5ff3b2956b726a2"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_shear_off/analysis.sta",
+      "bytes": 2143,
+      "sha256": "d59f5331f7c494f1fb3302f001eb8242c05ca93f3172ffdc34dc3b4b8645a7f3"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_shear_off/run_summary.json",
+      "bytes": 623,
+      "sha256": "102ee029b7b55cb56356ac935b1cbe4e63bac2cf9aaf23a755bbbd08008a5ca8"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_shear_path32_hybrid/analysis.msg",
+      "bytes": 52443,
+      "sha256": "703786076aa9f553100a029d6d4dac3bb810fca2cbe8ff4e3a55eb1802951b6d"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_shear_path32_hybrid/analysis.sta",
+      "bytes": 2143,
+      "sha256": "ff8c8d72f7c0cd4781c09fd0fc20d1a2a0e3bb6fbf74c623ed371005c424f194"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_shear_path32_hybrid/final_stress_ip.csv.gz",
+      "bytes": 708514,
+      "sha256": "06e94bddaea78d1289f9cd1aab4bffcfd08696aa367771386a979a4cdc86bb6f"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_shear_path32_hybrid/predict_log.csv.gz",
+      "bytes": 14653357,
+      "sha256": "a2b8035c9db3be0f3ef3a1509f33e7c8945eb0f6cc91c1c8231b8b0ac278e1b0"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_shear_path32_hybrid/run_summary.json",
+      "bytes": 1430,
+      "sha256": "b56ba78f7beb084e00f500ff50d36fafb3116093af3286d86fa56090c199067c"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_shear_path32_record/analysis.msg",
+      "bytes": 52452,
+      "sha256": "030f1c8ab28be4b9aca24890774d562bebd34e60319d6508a21a638e1754206f"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_shear_path32_record/analysis.sta",
+      "bytes": 2143,
+      "sha256": "825e1c2064a3fa27e36cdb44848c36c8e48960c2f403f4d567bb30ae9f748791"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_shear_path32_record/final_stress_ip.csv.gz",
+      "bytes": 708509,
+      "sha256": "06367ea6fd187c3659bfb2a6cc51d28464b2331912f414bb9dec822d2f739f46"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_shear_path32_record/predict_log.csv.gz",
+      "bytes": 14657524,
+      "sha256": "a1ec8da86f0f7d42965051d3a2137311b50137353e83faf9f193e1bb7be222be"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_shear_path32_record/run_summary.json",
+      "bytes": 1431,
+      "sha256": "4e93a468897db21e35035dd88639bd8cdf69804fca681a43ac9c84f9d8c9d800"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_tension_path32_hybrid/analysis.msg",
+      "bytes": 59337,
+      "sha256": "157841eec17092c9971b27ad4f2cd59076ae9f77499e29363864ebbe6da88807"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_tension_path32_hybrid/analysis.sta",
+      "bytes": 2143,
+      "sha256": "c294092d137af476446d72b7b648aa6b6562491358c8064157c1f873db5dbac9"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_tension_path32_hybrid/final_stress_ip.csv.gz",
+      "bytes": 702675,
+      "sha256": "8f2d07ea9bc2cca80bd3498f4d83dd437e418186d81bcc4b347f9f603f145dd6"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_tension_path32_hybrid/predict_log.csv.gz",
+      "bytes": 14566114,
+      "sha256": "a7eb161eb2aa93a5eda45ead9d92c51a7fa4028408bc4f145ab813dd65b7cd6e"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_tension_path32_hybrid/run_summary.json",
+      "bytes": 1437,
+      "sha256": "74da26da516aa219802906e4d6866658b4af999af9ff9708290eb384e25b4849"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_tension_path32_record/analysis.msg",
+      "bytes": 59334,
+      "sha256": "08187ffdd065d6e62912ce6795b35afb42867e9953b7c921d418bbcf79e0a3a0"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_tension_path32_record/analysis.sta",
+      "bytes": 2143,
+      "sha256": "6b2503cb749bdfcd468ed7e45835396137c405d3470f1063cccc109d41ab3930"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_tension_path32_record/final_stress_ip.csv.gz",
+      "bytes": 702681,
+      "sha256": "6bcdfebc6c28e80e9e83ad62b811cabefb06c7f3ca0201ef37301d1abf5a6669"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_tension_path32_record/predict_log.csv.gz",
+      "bytes": 14548518,
+      "sha256": "eab9f109266eb8ffd851cb79ea6918469b5b2191da9bffbd7eab4e8005d3196d"
+    },
+    {
+      "path": "results/polycrystal_w15/newton/cal_tension_path32_record/run_summary.json",
+      "bytes": 1434,
+      "sha256": "8ffe2997ea8f0ddd71d914dee073c34811f1d07881345725833d4b6552e977dc"
+    },
+    {
+      "path": "results/polycrystal_w15/safe_predictor_optimization_report.json",
+      "bytes": 3857,
+      "sha256": "d3efb7cac1c766675d5faeb26e8e15754b5e7c1857e8d2a8b6d9567b8e0003b9"
+    },
+    {
+      "path": "results/polycrystal_w16/alternating_timing_report.json",
+      "bytes": 2196,
+      "sha256": "e3403013f8a6190c26b8844ff3d2dd82e8d2fa55270893df88d96eeb1e702bfb"
+    },
+    {
+      "path": "results/polycrystal_w16/assets/compression_best/asset_manifest.json",
+      "bytes": 505,
+      "sha256": "a0f30138c32131c092b08627d734152c4a92959bfd3ef72cc00fcb0da8f6fd11"
+    },
+    {
+      "path": "results/polycrystal_w16/assets/compression_best/gru_model_0.bin",
+      "bytes": 50736,
+      "sha256": "a0ec79f300f2255cc028932245bbfc089c9360b724348132fc6d1f8a6c90f5fe"
+    },
+    {
+      "path": "results/polycrystal_w16/assets/compression_best/residual_normalizer.bin",
+      "bytes": 576,
+      "sha256": "18023f5db757b208bb1a83511d369f6438c4c2d9b1e008e62e1d133abc6e2ed3"
+    },
+    {
+      "path": "results/polycrystal_w16/assets/shear_best/asset_manifest.json",
+      "bytes": 499,
+      "sha256": "b013f777717ef412f8b687caf123126465eda2ae9f39b7bf13454be3f0bbbf0f"
+    },
+    {
+      "path": "results/polycrystal_w16/assets/shear_best/gru_model_0.bin",
+      "bytes": 50736,
+      "sha256": "378f8f580bb5ed69340c67e7a0938c4657b46f795444031be3bc3839e0c8ed66"
+    },
+    {
+      "path": "results/polycrystal_w16/assets/shear_best/residual_normalizer.bin",
+      "bytes": 576,
+      "sha256": "1841fef6468985a0ac397f2b47a0b6c2d6038ac565a4cfcdd50a0b87a52119b5"
+    },
+    {
+      "path": "results/polycrystal_w16/assets/tension_best/asset_manifest.json",
+      "bytes": 501,
+      "sha256": "9593eaf7dd0a8ffb52c78ce2e7f465c9159d27b94034dbb57f1741a80cdebc75"
+    },
+    {
+      "path": "results/polycrystal_w16/assets/tension_best/gru_model_0.bin",
+      "bytes": 50736,
+      "sha256": "d3b9ed239c7da6f82a44d7974522e33736a9737775d266077a23a2da99cdcbfb"
+    },
+    {
+      "path": "results/polycrystal_w16/assets/tension_best/residual_normalizer.bin",
+      "bytes": 576,
+      "sha256": "d34dbfe5c3019fd8305f9a33a06f54f5eff9498cada10b4ed34cce3e28857103"
+    },
+    {
+      "path": "results/polycrystal_w16/path_experts_validation_report.json",
+      "bytes": 9068,
+      "sha256": "af73fc2c210982d05ee478964f5b2470cb9607ec16988bd44cb88055da675b80"
+    },
+    {
+      "path": "results/polycrystal_w16/routed_experts_newton_report.json",
+      "bytes": 4679,
+      "sha256": "a1d2b027bff5a62548adaf4063aaff704d6ac1979aa5d104c8bf3450ae956c81"
+    },
+    {
+      "path": "results/polycrystal_w16/timing/timing_off_1/analysis.msg",
+      "bytes": 59295,
+      "sha256": "a64da5a7677e988a084eeb46ff237dff622c2561dfec42d4c34acbd178b93273"
+    },
+    {
+      "path": "results/polycrystal_w16/timing/timing_off_1/analysis.sta",
+      "bytes": 2143,
+      "sha256": "01b1667cd65b10874698b71c652c2053e001269941c1a98ec8083825a98d1307"
+    },
+    {
+      "path": "results/polycrystal_w16/timing/timing_off_1/console.log",
+      "bytes": 4606,
+      "sha256": "6ae76f21acdbf2909b1d4bb686eb38be7c84d8e5a74ecd81d3eca77a989c9446"
+    },
+    {
+      "path": "results/polycrystal_w16/timing/timing_off_1/run_summary.json",
+      "bytes": 385,
+      "sha256": "2737e367ffa7654da1924c0189855c2fd277b240a12442acd98287f4879178f9"
+    },
+    {
+      "path": "results/polycrystal_w16/timing/timing_off_2/analysis.msg",
+      "bytes": 59297,
+      "sha256": "2c827c9fa921546737394dea5338b1efc394a7e2b0008bc30113c258e7bca1f0"
+    },
+    {
+      "path": "results/polycrystal_w16/timing/timing_off_2/analysis.sta",
+      "bytes": 2143,
+      "sha256": "17d71e88864b6b7666d7d74509470d8a9195f1a3b3f059c27a41e000f7b840c2"
+    },
+    {
+      "path": "results/polycrystal_w16/timing/timing_off_2/console.log",
+      "bytes": 4606,
+      "sha256": "977d21a2c581c603c3f6d4c92d4c872bae654181f81ae55022c0c8b649caa35e"
+    },
+    {
+      "path": "results/polycrystal_w16/timing/timing_off_2/run_summary.json",
+      "bytes": 386,
+      "sha256": "d7159042e98bdf16ddf0e9dbbc37a70050613fc2da892edef1b80605b7546ed0"
+    },
+    {
+      "path": "results/polycrystal_w16/timing/timing_off_3/analysis.msg",
+      "bytes": 59296,
+      "sha256": "eaf738257408e37fc859c76eaada5a773a5c662e78629e9d50c6daca7cac4fed"
+    },
+    {
+      "path": "results/polycrystal_w16/timing/timing_off_3/analysis.sta",
+      "bytes": 2143,
+      "sha256": "f652c26272464d8f6098302ec5589cbdde827ec2e82af16e208e87b228dcf0d5"
+    },
+    {
+      "path": "results/polycrystal_w16/timing/timing_off_3/console.log",
+      "bytes": 4606,
+      "sha256": "7af648458777ce4deda7233984d5a81f06afb3d185650a6497cfc4cb1bad4ea2"
+    },
+    {
+      "path": "results/polycrystal_w16/timing/timing_off_3/run_summary.json",
+      "bytes": 386,
+      "sha256": "f8042ea50ed64475a132afc523d409d08a62932a5c39466e6645817d123117f9"
+    },
+    {
+      "path": "results/polycrystal_w16/timing/timing_opt_1/run_summary.json",
+      "bytes": 1095,
+      "sha256": "88d5c5930399c38e584297d3c440151d2f8c3495fd5c94b7a2fe0533fd9f5f29"
+    },
+    {
+      "path": "results/polycrystal_w16/timing/timing_opt_2/run_summary.json",
+      "bytes": 1095,
+      "sha256": "8463ae953dc371776f26de44ea440213ee4a80d83514d8fa40a65384ee4818cf"
+    },
+    {
+      "path": "results/polycrystal_w16/timing/timing_opt_3/run_summary.json",
+      "bytes": 1095,
+      "sha256": "8b8ed2c759a2b69acabab90db9728cc11a0bdb4ac11736f01c29ca3fe49af631"
+    },
+    {
+      "path": "results/polycrystal_w16/training/compression_seed20261224_history.csv",
+      "bytes": 5412,
+      "sha256": "f6c38713fbce2d80cc7417c5948cd12659cde232e668755dc5c9aebb332a4ea0"
+    },
+    {
+      "path": "results/polycrystal_w16/training/compression_seed20261224_metrics.json",
+      "bytes": 857,
+      "sha256": "b0d414c2044572d478523acc0a61a195c98f8de124177dcfca83fa58c3fe69c7"
+    },
+    {
+      "path": "results/polycrystal_w16/training/compression_seed20261225_history.csv",
+      "bytes": 5417,
+      "sha256": "22ebec3c109c14046f4d1c3295f0c2e1c25376a6b88897830c0057e3eb5c958c"
+    },
+    {
+      "path": "results/polycrystal_w16/training/compression_seed20261225_metrics.json",
+      "bytes": 857,
+      "sha256": "006b68f528a9a110685d7f2cbed69bb61423c991959c82da32a5089ba04a038c"
+    },
+    {
+      "path": "results/polycrystal_w16/training/compression_seed20261226_history.csv",
+      "bytes": 5400,
+      "sha256": "a86fbe5fa8789966e8e40d4311dd004674eb54f0652c9e1787aad05f1c35f359"
+    },
+    {
+      "path": "results/polycrystal_w16/training/compression_seed20261226_metrics.json",
+      "bytes": 858,
+      "sha256": "579fa83572a919336f09d91cb4784f06766cf8492621375db4f95b9570e707e9"
+    },
+    {
+      "path": "results/polycrystal_w16/training/compression_seed20261227_history.csv",
+      "bytes": 5407,
+      "sha256": "e7dfbe6407bb634d34509e494bd2625a29df7d4fd2d0c5edfcd76665578df2eb"
+    },
+    {
+      "path": "results/polycrystal_w16/training/compression_seed20261227_metrics.json",
+      "bytes": 856,
+      "sha256": "52816cdf0a5993f898749cdbc3339356b4eea30ba563025d00c6aea088109b0a"
+    },
+    {
+      "path": "results/polycrystal_w16/training/compression_seed20261228_history.csv",
+      "bytes": 5426,
+      "sha256": "1cce2a7fb76d8656b3096955267bccc56d6538e5e51995b1ac1d07d314ef1f6f"
+    },
+    {
+      "path": "results/polycrystal_w16/training/compression_seed20261228_metrics.json",
+      "bytes": 856,
+      "sha256": "a992de4ff6d9c78976819f4fa489f69e8dd2cd17d7e8aa1b0452e6a5667ee8b1"
+    },
+    {
+      "path": "results/polycrystal_w16/training/shear_seed20261224_history.csv",
+      "bytes": 5404,
+      "sha256": "a9e19e307518954eba43f6980d074174a44e34717397ca933f1a9a5e11da8baa"
+    },
+    {
+      "path": "results/polycrystal_w16/training/shear_seed20261224_metrics.json",
+      "bytes": 839,
+      "sha256": "07f2d47f76b2b5b23a8b6943cd67790fe819e422312064f6301fd1221f2ac7a1"
+    },
+    {
+      "path": "results/polycrystal_w16/training/shear_seed20261225_history.csv",
+      "bytes": 5423,
+      "sha256": "69eadb9abec1b0b94b6babc36ddc0ae46d22200ef14d3938c7bc70a9ee9bd2ae"
+    },
+    {
+      "path": "results/polycrystal_w16/training/shear_seed20261225_metrics.json",
+      "bytes": 837,
+      "sha256": "6907683f863a552297fbfe953a0a86e5c78dd6425255cd84a3e38912dce94c75"
+    },
+    {
+      "path": "results/polycrystal_w16/training/shear_seed20261226_history.csv",
+      "bytes": 5418,
+      "sha256": "cc5692145beb91fda1ed833169e9da532b37ec0da22943aef4e4aade985fdd00"
+    },
+    {
+      "path": "results/polycrystal_w16/training/shear_seed20261226_metrics.json",
+      "bytes": 837,
+      "sha256": "3c1b0312e4a67a7648430a7222771628c84c45e97009ec415ca99ad28482a208"
+    },
+    {
+      "path": "results/polycrystal_w16/training/shear_seed20261227_history.csv",
+      "bytes": 5412,
+      "sha256": "349d33126a1d450c967353cb1d9d053f440e45235cc6ad7dc700ba3a147f46e3"
+    },
+    {
+      "path": "results/polycrystal_w16/training/shear_seed20261227_metrics.json",
+      "bytes": 839,
+      "sha256": "10aed41cb7581bc832b0e3c62246ce14302a9f5e4b47801c7dc84172304da5bb"
+    },
+    {
+      "path": "results/polycrystal_w16/training/shear_seed20261228_history.csv",
+      "bytes": 5429,
+      "sha256": "d21734d700d4d0512ea489041131f500f15a51ac06b97f755be28b12a1915410"
+    },
+    {
+      "path": "results/polycrystal_w16/training/shear_seed20261228_metrics.json",
+      "bytes": 839,
+      "sha256": "3b34c50f98708f18d6e81529c9de9ea882759ebad5750b3be8e1aa6f69f83fdb"
+    },
+    {
+      "path": "results/polycrystal_w16/training/tension_seed20261224_history.csv",
+      "bytes": 5414,
+      "sha256": "5a4744f254aa188bb9e0143c32fc60d915758b8658978ff0340db06757a7c5af"
+    },
+    {
+      "path": "results/polycrystal_w16/training/tension_seed20261224_metrics.json",
+      "bytes": 844,
+      "sha256": "cfda62d67b916ab3a413accbabd29885b88e402454680b063a0c468d233a98d0"
+    },
+    {
+      "path": "results/polycrystal_w16/training/tension_seed20261225_history.csv",
+      "bytes": 5416,
+      "sha256": "4d9eb66679fd4750639c9621f3854889ee99f855a45f2afecb1de13add39f52b"
+    },
+    {
+      "path": "results/polycrystal_w16/training/tension_seed20261225_metrics.json",
+      "bytes": 846,
+      "sha256": "c14f31a8aebb2808b0db56524e39147f3981fa73d01dd0187b9863662a7e68e7"
+    },
+    {
+      "path": "results/polycrystal_w16/training/tension_seed20261226_history.csv",
+      "bytes": 5416,
+      "sha256": "43dc2d03f057bf572dc8e21c71c54a0b3551d711a3c437d88a74aa138d7104d4"
+    },
+    {
+      "path": "results/polycrystal_w16/training/tension_seed20261226_metrics.json",
+      "bytes": 843,
+      "sha256": "52a9b1bc603e1c5df798d232ca903b3a59bea21b3a402649d1c3e79f3a5aae2d"
+    },
+    {
+      "path": "results/polycrystal_w16/training/tension_seed20261227_history.csv",
+      "bytes": 5428,
+      "sha256": "6c60c889d0b5a58394eab6e16e5284bdfa45657e41e6211e7ceea09a469bb804"
+    },
+    {
+      "path": "results/polycrystal_w16/training/tension_seed20261227_metrics.json",
+      "bytes": 843,
+      "sha256": "030bb49336dd063bae4844140a334ce3c0c27a921118f13ad0c99a8a9161c370"
+    },
+    {
+      "path": "results/polycrystal_w16/training/tension_seed20261228_history.csv",
+      "bytes": 5419,
+      "sha256": "477c8cf86e3298fc3f41f56548dfe075a3135f79d070f66f4a43c804276588ac"
+    },
+    {
+      "path": "results/polycrystal_w16/training/tension_seed20261228_metrics.json",
+      "bytes": 844,
+      "sha256": "2853f96200585d50f847ed4e31b6fc51bbe2e149a069d6c82d7b49fd4c032fbb"
+    },
+    {
+      "path": "results/polycrystal_w16/w16_optimization_summary.json",
+      "bytes": 3568,
+      "sha256": "46a99fc65dbf3d9121473d3c5574b005251003ff9d855f877f8e1a6b51fb9e89"
+    },
+    {
+      "path": "src_polycrystal/build_w16.py",
+      "bytes": 2960,
+      "sha256": "51e73662ded2f2d9fc3d6c1dd7987efd97d1e9ada5841d10bc11eccb9add0c1c"
+    },
+    {
+      "path": "src_polycrystal/w15_multipath_newton.py",
+      "bytes": 13407,
+      "sha256": "3e14f6aadc32082072108562a28016f1cb9912353b59017416826741001c0cb5"
+    },
+    {
+      "path": "src_polycrystal/w16_evaluate.py",
+      "bytes": 5084,
+      "sha256": "a83ba49e4a19e70926fbbb3e0b1322d0bda57462a19f2344416e58608d81c0ed"
+    },
+    {
+      "path": "src_polycrystal/w16_path_experts.py",
+      "bytes": 10613,
+      "sha256": "3327efbd0dde1dd4e64053a0455ec2d0c35f592058e31947cb86c8cd04977f9d"
+    },
+    {
+      "path": "src_polycrystal/w16_timing.py",
+      "bytes": 4317,
+      "sha256": "8189e11b31a00a6d88137f6800cd107f6623ab34e1f7b5edd2e57849a8dd7efa"
+    },
+    {
+      "path": "tests/test_polycrystal_w16.py",
+      "bytes": 3879,
+      "sha256": "e0f368fd197e2b6aa0a502f895abf6e69cfb76579628bcf280b4e1466d9a31a2"
+    }
+  ]
+}

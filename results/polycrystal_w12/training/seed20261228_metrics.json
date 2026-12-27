@@ -1,0 +1,120 @@
+{
+  "schema_version": "polycrystal_w13_multipath_student_v1",
+  "seed": 20261228,
+  "hidden": 32,
+  "parameters": 6342,
+  "model": "models/polycrystal_w12/compact_gru32_multipath_seed20261228/student.pt",
+  "model_sha256": "8b001155c5a5ed3e0ce870640054a418ec14ab127228235733ee7e4ee75500df",
+  "best_epoch": 69,
+  "epochs_run": 70,
+  "elapsed_s": 86.1318998336792,
+  "device": "cuda",
+  "sequence_stride": 4,
+  "augmentation": "none",
+  "train_sequences": 27648,
+  "validation_sequences": 13824,
+  "train_states_used": 829440,
+  "validation_states_used": 414720,
+  "normalizer_sha256": "691ab2e7c4b48ce7505ead4b7905fbac7594b101046595d3588cc9185264cf35",
+  "validation_early_stop": {
+    "component_RMSE_MPa": 6.115841865539551,
+    "component_MAE_MPa": 3.312164783477783,
+    "mises_of_error_RMSE_MPa": 5.988562107086182,
+    "max_abs_component_error_MPa": 82.019287109375,
+    "all_finite": true,
+    "per_trajectory": {
+      "PC-RVE-TRAIN-A-003__tension": {
+        "component_RMSE_MPa": 4.1132073402404785,
+        "component_MAE_MPa": 2.0457961559295654,
+        "mises_of_error_RMSE_MPa": 3.0346579551696777
+      },
+      "PC-RVE-TRAIN-A-003__compression": {
+        "component_RMSE_MPa": 3.8001389503479004,
+        "component_MAE_MPa": 1.9221004247665405,
+        "mises_of_error_RMSE_MPa": 3.0735855102539062
+      },
+      "PC-RVE-TRAIN-A-003__shear": {
+        "component_RMSE_MPa": 3.6004769802093506,
+        "component_MAE_MPa": 1.790421485900879,
+        "mises_of_error_RMSE_MPa": 2.661940097808838
+      },
+      "PC-RVE-TRAIN-A-003__nonprop": {
+        "component_RMSE_MPa": 8.667113304138184,
+        "component_MAE_MPa": 5.633373737335205,
+        "mises_of_error_RMSE_MPa": 9.018492698669434
+      }
+    }
+  },
+  "train_used": {
+    "component_RMSE_MPa": 5.591308116912842,
+    "component_MAE_MPa": 2.9960057735443115,
+    "mises_of_error_RMSE_MPa": 5.138978481292725,
+    "max_abs_component_error_MPa": 68.05023193359375,
+    "all_finite": true,
+    "per_trajectory": {
+      "PC-RVE-TRAIN-A-001__tension": {
+        "component_RMSE_MPa": 3.8869824409484863,
+        "component_MAE_MPa": 1.9306001663208008,
+        "mises_of_error_RMSE_MPa": 2.654632329940796
+      },
+      "PC-RVE-TRAIN-A-001__compression": {
+        "component_RMSE_MPa": 3.4971182346343994,
+        "component_MAE_MPa": 1.786652684211731,
+        "mises_of_error_RMSE_MPa": 2.752297878265381
+      },
+      "PC-RVE-TRAIN-A-001__shear": {
+        "component_RMSE_MPa": 3.8069722652435303,
+        "component_MAE_MPa": 1.7754740715026855,
+        "mises_of_error_RMSE_MPa": 2.7877109050750732
+      },
+      "PC-RVE-TRAIN-A-001__nonprop": {
+        "component_RMSE_MPa": 7.65680456161499,
+        "component_MAE_MPa": 4.8626627922058105,
+        "mises_of_error_RMSE_MPa": 7.485506534576416
+      },
+      "PC-RVE-TRAIN-A-002__tension": {
+        "component_RMSE_MPa": 3.8873164653778076,
+        "component_MAE_MPa": 1.983816146850586,
+        "mises_of_error_RMSE_MPa": 3.0218663215637207
+      },
+      "PC-RVE-TRAIN-A-002__compression": {
+        "component_RMSE_MPa": 3.680947780609131,
+        "component_MAE_MPa": 1.9173840284347534,
+        "mises_of_error_RMSE_MPa": 3.185020685195923
+      },
+      "PC-RVE-TRAIN-A-002__shear": {
+        "component_RMSE_MPa": 3.561920166015625,
+        "component_MAE_MPa": 1.693015694618225,
+        "mises_of_error_RMSE_MPa": 2.728095293045044
+      },
+      "PC-RVE-TRAIN-A-002__nonprop": {
+        "component_RMSE_MPa": 7.867471694946289,
+        "component_MAE_MPa": 4.956620693206787,
+        "mises_of_error_RMSE_MPa": 7.584935188293457
+      }
+    }
+  },
+  "validation_by_trajectory": {
+    "PC-RVE-TRAIN-A-003__tension": {
+      "component_RMSE_MPa": 4.1132073402404785,
+      "component_MAE_MPa": 2.0457961559295654,
+      "mises_of_error_RMSE_MPa": 3.0346579551696777
+    },
+    "PC-RVE-TRAIN-A-003__compression": {
+      "component_RMSE_MPa": 3.8001389503479004,
+      "component_MAE_MPa": 1.9221004247665405,
+      "mises_of_error_RMSE_MPa": 3.0735855102539062
+    },
+    "PC-RVE-TRAIN-A-003__shear": {
+      "component_RMSE_MPa": 3.6004769802093506,
+      "component_MAE_MPa": 1.790421485900879,
+      "mises_of_error_RMSE_MPa": 2.661940097808838
+    },
+    "PC-RVE-TRAIN-A-003__nonprop": {
+      "component_RMSE_MPa": 8.667113304138184,
+      "component_MAE_MPa": 5.633373737335205,
+      "mises_of_error_RMSE_MPa": 9.018492698669434
+    }
+  },
+  "scope": "Train-only multipath normalized compact GRU32; validation PC-RVE-TRAIN-A-003 only. No calibration/final used."
+}

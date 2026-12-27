@@ -1,0 +1,9 @@
+{
+  "rve_id": "PC-RVE-TRAIN-A-001",
+  "path_id": "W5_UNIAXIAL_COMPRESSION",
+  "job": "w10_compression",
+  "elapsed_wall_s": 128.181734085083,
+  "raw_bytes": 574387655,
+  "raw_sha256": "ecfb8ed83da4606066d84096f389d4b9244f4e9e552f83a19f863f0426345a5c",
+  "sta_sha256": "8bd2619fae7cdd5026bef8a795bd5e059f0db7a53f3cfdfae7976b7abbe7c23c"
+}

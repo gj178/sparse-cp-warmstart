@@ -1,0 +1,58 @@
+{
+  "schema_version": "polycrystal_w8_rve_capture_summary_v1",
+  "rve_id": "PC-RVE-TRAIN-A-003",
+  "role": "validation",
+  "status": "accepted_live_capture_converted_to_hdf5",
+  "hdf5": "data_polycrystal_w8/validation/PC-RVE-TRAIN-A-003-UNIAXIAL-accepted-v1.h5",
+  "hdf5_bytes": 68085825,
+  "hdf5_sha256": "348e6533db84c158a96df2b8a6dee738cf2fc2686ad75637814e93e583944a2e",
+  "shape": {
+    "accepted_increments": 25,
+    "elements": 1728,
+    "ip_per_element": 8,
+    "sequences": 13824,
+    "input_raw": [
+      25,
+      1728,
+      8,
+      30
+    ],
+    "target_raw": [
+      25,
+      1728,
+      8,
+      6
+    ],
+    "G": [
+      25,
+      1728,
+      8,
+      3,
+      3
+    ]
+  },
+  "checks": {
+    "rows": 345600,
+    "all_finite": true,
+    "previous_stress_vs_next_accepted_truth_max_abs_MPa": 0.0,
+    "element_ip_order_verified": true
+  },
+  "source": {
+    "raw_capture_sha256": "8b6379dcdb1ca8d4069cf317cee8aa91bb9bc46472625dab43069f96f8539caa",
+    "raw_capture_bytes": 574387655,
+    "raw_capture_deleted_after_hash_and_conversion": true,
+    "final_stress_csv_sha256": "ae83027fd3a63a52f89e636cb9db8d54f6b9b205026edc52591270407703ed2e",
+    "loaded_input_sha256": "2195eaad263b079edba949fb0c7768e7ba4a903df5ae9e593025bb00eeb2a3c2"
+  },
+  "target_global_increment_statistics_MPa": {
+    "component_rms": [
+      11.443597613884315,
+      3.203401831574088,
+      3.0425026485173747,
+      2.248186880688263,
+      1.9990059426166629,
+      1.842819250977024
+    ],
+    "max_abs": 57.39054702430873
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": "polycrystal_w10_d09_path_capture_v1",
+  "rve_id": "PC-RVE-TRAIN-A-001",
+  "path_id": "W5_UNIAXIAL_COMPRESSION",
+  "role": "train",
+  "status": "accepted_live_capture_converted_to_hdf5",
+  "hdf5": "data_polycrystal_w10/multipath/PC-RVE-TRAIN-A-001__W5_UNIAXIAL_COMPRESSION-accepted-v1.h5",
+  "hdf5_bytes": 68075647,
+  "hdf5_sha256": "1924b85b048db033f08a98f36ff80d4a79ab0caecdfdf4d110d86eecc655717d",
+  "shape": {
+    "accepted_increments": 25,
+    "elements": 1728,
+    "ip_per_element": 8
+  },
+  "checks": {
+    "rows": 345600,
+    "all_finite": true,
+    "previous_stress_vs_next_accepted_truth_max_abs_MPa": 0.0
+  },
+  "source": {
+    "raw_capture_sha256": "ecfb8ed83da4606066d84096f389d4b9244f4e9e552f83a19f863f0426345a5c",
+    "raw_deleted_after_conversion": true,
+    "final_stress_csv_sha256": "7696f479b13144ff1380358f3819d7a53e32bfb98f7ba5b2c4bcbd59697a41fb"
+  },
+  "target_component_rms_MPa": [
+    11.128923487447613,
+    3.200444173444039,
+    2.913349226053145,
+    2.158486092794801,
+    2.2008752903688613,
+    1.9022038462190667
+  ],
+  "scope": "First non-tension D09 path; shear/nonproportional and remaining RVE roles are W12 work."
+}

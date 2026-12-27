@@ -1,0 +1,33 @@
+{
+  "schema_version": "polycrystal_w10_s07_timebox_decision_v1",
+  "status": "closed_no_go_for_further_kernel_rewrite_in_W11",
+  "timebox_scope": "Only pursue further GRU32 kernel rewrite if a credible net CPU gain beyond W9 cache+silent was expected.",
+  "evidence_reviewed": {
+    "single_full_cpu_s": 44,
+    "single_exact_cache_hits": 0,
+    "single_once_late_check_cpu_s": 36,
+    "student16_once_late_check_cpu_s": 32,
+    "student32_once_late_check_cpu_s": 32,
+    "student32_early_return_recorded_cpu_s": 30,
+    "student32_early_return_silent_cpu_s": 26,
+    "predictor_off_cpu_s": 26,
+    "untouched_final002_optimized_cpu_s": 26,
+    "untouched_final002_off_cpu_s": 25,
+    "production_safe_serial_cpu_s": 27,
+    "production_safe_cpus2_cpu_s": 29,
+    "production_safe_cpus2_reported_wall_s": 19,
+    "production_safe_serial_reported_wall_s": 31,
+    "reason": "The low-risk model/cache/logging reductions already removed ~72 s. Remaining kernel headroom is on the order of 1 s or less and within Abaqus integer CPU resolution. Float32 rewrite would require new parity/accuracy validation and is unlikely by itself to establish robust net speedup; parallel wall improvement belongs to S06/E04, not kernel micro-optimization."
+  },
+  "not_pursued": [
+    "float32 GRU recurrence rewrite",
+    "custom assembly/AVX kernel",
+    "quantized-weight export"
+  ],
+  "reopen_condition": "Only if E04 repeated production-core measurements after S06 show neural inference remains a material fraction of total CPU/wall and an optimization can be validated without changing accepted predictions beyond frozen tolerance.",
+  "source_hashes": {
+    "results/polycrystal_w9/optimization_summary.json": "b69b5facc6e7d5f99d3dcb161dd95e0753f3d5fd4579dc31863f1cfdb7f7c2e2",
+    "results/polycrystal_w10/s06/s06_serial_c1/run_summary.json": "d137b523261989ebedde8972651571d2a0ecbb8ea622cdeee9a84e086c2a182c",
+    "results/polycrystal_w10/s06/s06_parallel_c2/run_summary.json": "d4505c130d2c5bb55474769690bb4ab906e5edfbaa53c5a5c56adeded478d41f"
+  }
+}

@@ -1,0 +1,334 @@
+{
+  "schema_version": "polycrystal_w45_mesh_analysis_v1",
+  "study_id": "PC-W45-M05-GRID30-PBCTEN-V1",
+  "status": "initial_three_grid_observations_pending_R2_gate_review",
+  "scope": {
+    "grain_count": 30,
+    "path": "periodic macro-strain tension ramp Hxx=0.02*t, Hyy=Hzz=-0.006*t",
+    "reference": "fine N=24 for differences",
+    "no_declared_pass_fail_threshold": true,
+    "RVE_representativeness_not_assessed": true,
+    "local_newton_iterations_not_available_in_offline_binary": true,
+    "timing_is_single_run_not_benchmark": true
+  },
+  "meshes": [
+    {
+      "level": "coarse",
+      "resolution": 12,
+      "elements": 1728,
+      "nodes_regular": 2197,
+      "base_deck": "experiments/polycrystal_w2/candidates/PC-W2-RVE030-C12_C3D8.inp",
+      "base_deck_sha256": "6817c817fd3bf0e12d3f61f79e2e7e262e699c80ca4637e932b6210949192b1b",
+      "periodic_deck": "experiments/polycrystal_w45/periodic/W45_PBC_TENSION_RVE030_C12.inp",
+      "periodic_deck_sha256": "9b4852ff3bd7c65edbfa9cbc8a79ca33b60fbdff2328484861f7553cd92c6919",
+      "accepted_frames_including_initial": 26,
+      "completed_increments": 25,
+      "cutbacks": 1,
+      "errors": 0,
+      "abaqus_cpu_s": 21.0,
+      "abaqus_wallclock_s": 25.0,
+      "all_outputs_finite": true,
+      "max_abs_macro_reference_displacement_error": 1.4156103129991937e-09,
+      "max_abs_periodic_equation_residual": 1.775333657860756e-09,
+      "final_local": {
+        "mean_pointwise_mises_MPa": 195.6509529048236,
+        "std_pointwise_mises_MPa": 36.111425634121964,
+        "p95_pointwise_mises": 255.31396239228138,
+        "p99_pointwise_mises": 273.83459508443946,
+        "max_pointwise_mises": 309.3679123836593,
+        "mean_abs_sdv": 0.003648675783843649,
+        "max_abs_sdv": 0.048042889684438705
+      },
+      "final_macro": {
+        "Hxx": 0.019999999552965164,
+        "axial_generalized_reaction": 1177.3636474609375,
+        "mean_S11_MPa": 1191.6123391036633
+      }
+    },
+    {
+      "level": "medium",
+      "resolution": 18,
+      "elements": 5832,
+      "nodes_regular": 6859,
+      "base_deck": "experiments/polycrystal_w2/candidates/PC-W2-RVE030-M18_C3D8.inp",
+      "base_deck_sha256": "442bc1af8cc5159f83fd796195721b7bdc60a111e5c2c7159fdd5912539dd867",
+      "periodic_deck": "experiments/polycrystal_w45/mesh/PC-W45-M05-RVE030-M18_PBC_TENSION.inp",
+      "periodic_deck_sha256": "e977a2ac5df8266193375e039b1e5adc0130fb0263c14199bfa49361cce3c173",
+      "accepted_frames_including_initial": 26,
+      "completed_increments": 25,
+      "cutbacks": 1,
+      "errors": 0,
+      "abaqus_cpu_s": 71.0,
+      "abaqus_wallclock_s": 99.0,
+      "all_outputs_finite": true,
+      "max_abs_macro_reference_displacement_error": 1.4156103129991937e-09,
+      "max_abs_periodic_equation_residual": 1.8044374883174896e-09,
+      "final_local": {
+        "mean_pointwise_mises_MPa": 192.690551010182,
+        "std_pointwise_mises_MPa": 35.61483419371791,
+        "p95_pointwise_mises": 252.51201883194287,
+        "p99_pointwise_mises": 273.2030375843414,
+        "max_pointwise_mises": 328.74775588083935,
+        "mean_abs_sdv": 0.0036194162410455645,
+        "max_abs_sdv": 0.054506417363882065
+      },
+      "final_macro": {
+        "Hxx": 0.019999999552965164,
+        "axial_generalized_reaction": 1175.8946533203125,
+        "mean_S11_MPa": 1190.1256324129668
+      }
+    },
+    {
+      "level": "fine",
+      "resolution": 24,
+      "elements": 13824,
+      "nodes_regular": 15625,
+      "base_deck": "experiments/polycrystal_w2/candidates/PC-W2-RVE030-F24_C3D8.inp",
+      "base_deck_sha256": "3e2fead11aa9df18e0c0bcf351fc3edbb3dcd7ecc8616029608c6c4b3a088083",
+      "periodic_deck": "experiments/polycrystal_w45/mesh/PC-W45-M05-RVE030-F24_PBC_TENSION.inp",
+      "periodic_deck_sha256": "1c86c61942786324b1634c4519071e4dcd0e23acf84537f84e1c5b78e3210b16",
+      "accepted_frames_including_initial": 26,
+      "completed_increments": 25,
+      "cutbacks": 1,
+      "errors": 0,
+      "abaqus_cpu_s": 173.0,
+      "abaqus_wallclock_s": 309.0,
+      "all_outputs_finite": true,
+      "max_abs_macro_reference_displacement_error": 1.4156103129991937e-09,
+      "max_abs_periodic_equation_residual": 1.775333657860756e-09,
+      "final_local": {
+        "mean_pointwise_mises_MPa": 190.27141070302682,
+        "std_pointwise_mises_MPa": 35.21258027185804,
+        "p95_pointwise_mises": 249.44976083863938,
+        "p99_pointwise_mises": 272.90985666700476,
+        "max_pointwise_mises": 348.21092736094096,
+        "mean_abs_sdv": 0.0035978863175334538,
+        "max_abs_sdv": 0.061896879225969315
+      },
+      "final_macro": {
+        "Hxx": 0.019999999552965164,
+        "axial_generalized_reaction": 1174.8182373046875,
+        "mean_S11_MPa": 1189.0362360869292
+      }
+    }
+  ],
+  "comparisons": {
+    "coarse_vs_fine": {
+      "final_axial_reaction": {
+        "level_value": 1177.3636474609375,
+        "fine_value": 1174.8182373046875,
+        "relative_difference_fraction": 0.002166641677345575,
+        "relative_difference_percent": 0.21666416773455752
+      },
+      "global_curve": {
+        "samples": 401,
+        "RMSE_generalized_reaction": 1.7411572168436729,
+        "RMSE_over_fine_final_reaction": 0.001482065192346947,
+        "max_abs_difference": 2.54541015625,
+        "max_abs_difference_over_fine_final_reaction": 0.002166641677345575
+      },
+      "final_local": {
+        "mean_pointwise_mises_MPa": {
+          "level_value": 195.6509529048236,
+          "fine_value": 190.27141070302682,
+          "absolute_difference": 5.379542201796795,
+          "relative_difference_fraction": 0.028272992678827172,
+          "relative_difference_percent": 2.8272992678827173
+        },
+        "std_pointwise_mises_MPa": {
+          "level_value": 36.111425634121964,
+          "fine_value": 35.21258027185804,
+          "absolute_difference": 0.898845362263927,
+          "relative_difference_fraction": 0.025526256676574363,
+          "relative_difference_percent": 2.5526256676574364
+        },
+        "p95_pointwise_mises": {
+          "level_value": 255.31396239228138,
+          "fine_value": 249.44976083863938,
+          "absolute_difference": 5.864201553642005,
+          "relative_difference_fraction": 0.023508547508431402,
+          "relative_difference_percent": 2.35085475084314
+        },
+        "p99_pointwise_mises": {
+          "level_value": 273.83459508443946,
+          "fine_value": 272.90985666700476,
+          "absolute_difference": 0.9247384174346962,
+          "relative_difference_fraction": 0.0033884390572343098,
+          "relative_difference_percent": 0.338843905723431
+        },
+        "max_pointwise_mises": {
+          "level_value": 309.3679123836593,
+          "fine_value": 348.21092736094096,
+          "absolute_difference": -38.843014977281655,
+          "relative_difference_fraction": -0.11155024706338007,
+          "relative_difference_percent": -11.155024706338008
+        },
+        "mean_abs_sdv": {
+          "level_value": 0.003648675783843649,
+          "fine_value": 0.0035978863175334538,
+          "absolute_difference": 5.078946631019519e-05,
+          "relative_difference_fraction": 0.014116473347888913,
+          "relative_difference_percent": 1.4116473347888914
+        },
+        "max_abs_sdv": {
+          "level_value": 0.048042889684438705,
+          "fine_value": 0.061896879225969315,
+          "absolute_difference": -0.013853989541530609,
+          "relative_difference_fraction": -0.22382371639373477,
+          "relative_difference_percent": -22.382371639373478
+        }
+      }
+    },
+    "medium_vs_fine": {
+      "final_axial_reaction": {
+        "level_value": 1175.8946533203125,
+        "fine_value": 1174.8182373046875,
+        "relative_difference_fraction": 0.0009162404714575715,
+        "relative_difference_percent": 0.09162404714575716
+      },
+      "global_curve": {
+        "samples": 401,
+        "RMSE_generalized_reaction": 0.7361971044398802,
+        "RMSE_over_fine_final_reaction": 0.0006266476643475432,
+        "max_abs_difference": 1.076416015625,
+        "max_abs_difference_over_fine_final_reaction": 0.0009162404714575715
+      },
+      "final_local": {
+        "mean_pointwise_mises_MPa": {
+          "level_value": 192.690551010182,
+          "fine_value": 190.27141070302682,
+          "absolute_difference": 2.4191403071551747,
+          "relative_difference_fraction": 0.01271415552245491,
+          "relative_difference_percent": 1.271415552245491
+        },
+        "std_pointwise_mises_MPa": {
+          "level_value": 35.61483419371791,
+          "fine_value": 35.21258027185804,
+          "absolute_difference": 0.40225392185987374,
+          "relative_difference_fraction": 0.011423585512742326,
+          "relative_difference_percent": 1.1423585512742327
+        },
+        "p95_pointwise_mises": {
+          "level_value": 252.51201883194287,
+          "fine_value": 249.44976083863938,
+          "absolute_difference": 3.06225799330349,
+          "relative_difference_fraction": 0.012276051029306703,
+          "relative_difference_percent": 1.2276051029306703
+        },
+        "p99_pointwise_mises": {
+          "level_value": 273.2030375843414,
+          "fine_value": 272.90985666700476,
+          "absolute_difference": 0.29318091733665597,
+          "relative_difference_fraction": 0.001074277495570214,
+          "relative_difference_percent": 0.1074277495570214
+        },
+        "max_pointwise_mises": {
+          "level_value": 328.74775588083935,
+          "fine_value": 348.21092736094096,
+          "absolute_difference": -19.463171480101607,
+          "relative_difference_fraction": -0.055894775122685605,
+          "relative_difference_percent": -5.5894775122685605
+        },
+        "mean_abs_sdv": {
+          "level_value": 0.0036194162410455645,
+          "fine_value": 0.0035978863175334538,
+          "absolute_difference": 2.15299235121107e-05,
+          "relative_difference_fraction": 0.0059840477469200945,
+          "relative_difference_percent": 0.5984047746920095
+        },
+        "max_abs_sdv": {
+          "level_value": 0.054506417363882065,
+          "fine_value": 0.061896879225969315,
+          "absolute_difference": -0.00739046186208725,
+          "relative_difference_fraction": -0.11939958774184085,
+          "relative_difference_percent": -11.939958774184086
+        }
+      }
+    }
+  },
+  "sign_consistency": {
+    "required": "final mean axial Cauchy stress, final mean pointwise Mises, final mean absolute SDV and final axial generalized reaction must share sign across all three meshes (positive for this tension path)",
+    "rows": {
+      "coarse": {
+        "mean_axial_cauchy_stress_S11_MPa": 1191.6123391036633,
+        "mean_pointwise_mises_MPa": 195.6509529048236,
+        "mean_abs_sdv": 0.003648675783843649,
+        "axial_generalized_reaction": 1177.3636474609375
+      },
+      "medium": {
+        "mean_axial_cauchy_stress_S11_MPa": 1190.1256324129668,
+        "mean_pointwise_mises_MPa": 192.690551010182,
+        "mean_abs_sdv": 0.0036194162410455645,
+        "axial_generalized_reaction": 1175.8946533203125
+      },
+      "fine": {
+        "mean_axial_cauchy_stress_S11_MPa": 1189.0362360869292,
+        "mean_pointwise_mises_MPa": 190.27141070302682,
+        "mean_abs_sdv": 0.0035978863175334538,
+        "axial_generalized_reaction": 1174.8182373046875
+      }
+    },
+    "all_four_positive_on_all_three_meshes": true
+  },
+  "mesh_refinement_improvement_counts": {
+    "metrics_compared": 8,
+    "medium_abs_error_smaller_than_coarse": 8,
+    "details": {
+      "final_reaction": {
+        "coarse_abs_relative_difference": 0.002166641677345575,
+        "medium_abs_relative_difference": 0.0009162404714575715,
+        "medium_closer_to_fine": true
+      },
+      "mean_pointwise_mises_MPa": {
+        "coarse_abs_relative_difference": 0.028272992678827172,
+        "medium_abs_relative_difference": 0.01271415552245491,
+        "medium_closer_to_fine": true
+      },
+      "std_pointwise_mises_MPa": {
+        "coarse_abs_relative_difference": 0.025526256676574363,
+        "medium_abs_relative_difference": 0.011423585512742326,
+        "medium_closer_to_fine": true
+      },
+      "p95_pointwise_mises": {
+        "coarse_abs_relative_difference": 0.023508547508431402,
+        "medium_abs_relative_difference": 0.012276051029306703,
+        "medium_closer_to_fine": true
+      },
+      "p99_pointwise_mises": {
+        "coarse_abs_relative_difference": 0.0033884390572343098,
+        "medium_abs_relative_difference": 0.001074277495570214,
+        "medium_closer_to_fine": true
+      },
+      "max_pointwise_mises": {
+        "coarse_abs_relative_difference": 0.11155024706338007,
+        "medium_abs_relative_difference": 0.055894775122685605,
+        "medium_closer_to_fine": true
+      },
+      "mean_abs_sdv": {
+        "coarse_abs_relative_difference": 0.014116473347888913,
+        "medium_abs_relative_difference": 0.0059840477469200945,
+        "medium_closer_to_fine": true
+      },
+      "max_abs_sdv": {
+        "coarse_abs_relative_difference": 0.22382371639373477,
+        "medium_abs_relative_difference": 0.11939958774184085,
+        "medium_closer_to_fine": true
+      }
+    }
+  },
+  "interpretation": "First raw three-grid observations for one grain count and one periodic tension ramp. Global axial reaction is close across grids; local positive tail/extreme metrics are more mesh-sensitive. Report raw differences to R2 and set convergence tolerances prospectively; do not label a passing mesh solely from these numbers.",
+  "source_files": {
+    "coarse": {
+      "path": "results/polycrystal_w45/pbc_coarse30_tension_odb.json",
+      "sha256": "3b873fe9544263d6a9db5495f005e94979cfd1ef0700fa01ce771103e6d8f654"
+    },
+    "medium": {
+      "path": "results/polycrystal_w45/pbc_medium30_tension_odb.json",
+      "sha256": "6e0eeb6b672edac90b83cc72dd2090c0762b9c31f53b81ea3d6e0a0a7221d5d8"
+    },
+    "fine": {
+      "path": "results/polycrystal_w45/pbc_fine30_tension_odb.json",
+      "sha256": "79e8c58255af24208bf3a8dee512b10ec8322daba6dd6a0a46b16ecc8e8acc16"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "pair": 1,
+    "order": [
+      "on",
+      "off"
+    ],
+    "optimized": {
+      "total_cpu_s": 26.0,
+      "wall_s": 30.0,
+      "counters": {
+        "accepted_states": 345600,
+        "accepted_local_newton_work": 3846334,
+        "cache_hits": 552960,
+        "cache_misses": 345600,
+        "predictor_calls": 898560
+      }
+    },
+    "off": {
+      "total_cpu_s": 25.0,
+      "wall_s": 29.0
+    }
+  },
+  {
+    "pair": 2,
+    "order": [
+      "on",
+      "off"
+    ],
+    "optimized": {
+      "total_cpu_s": 26.0,
+      "wall_s": 30.0,
+      "counters": {
+        "accepted_states": 345600,
+        "accepted_local_newton_work": 3846334,
+        "cache_hits": 552960,
+        "cache_misses": 345600,
+        "predictor_calls": 898560
+      }
+    },
+    "off": {
+      "total_cpu_s": 26.0,
+      "wall_s": 29.0
+    }
+  },
+  {
+    "pair": 3,
+    "order": [
+      "on",
+      "off"
+    ],
+    "optimized": {
+      "total_cpu_s": 25.0,
+      "wall_s": 30.0,
+      "counters": {
+        "accepted_states": 345600,
+        "accepted_local_newton_work": 3846334,
+        "cache_hits": 552960,
+        "cache_misses": 345600,
+        "predictor_calls": 898560
+      }
+    },
+    "off": {
+      "total_cpu_s": 25.0,
+      "wall_s": 29.0
+    }
+  }
+]

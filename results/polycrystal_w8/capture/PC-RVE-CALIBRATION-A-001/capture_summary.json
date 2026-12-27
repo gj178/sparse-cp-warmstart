@@ -1,0 +1,58 @@
+{
+  "schema_version": "polycrystal_w8_rve_capture_summary_v1",
+  "rve_id": "PC-RVE-CALIBRATION-A-001",
+  "role": "calibration",
+  "status": "accepted_live_capture_converted_to_hdf5",
+  "hdf5": "data_polycrystal_w8/calibration/PC-RVE-CALIBRATION-A-001-UNIAXIAL-accepted-v1.h5",
+  "hdf5_bytes": 68075053,
+  "hdf5_sha256": "8a1293823fec6a3e17a437c6e5507c6bd558b84bd8c559a864ee41902d4984dc",
+  "shape": {
+    "accepted_increments": 25,
+    "elements": 1728,
+    "ip_per_element": 8,
+    "sequences": 13824,
+    "input_raw": [
+      25,
+      1728,
+      8,
+      30
+    ],
+    "target_raw": [
+      25,
+      1728,
+      8,
+      6
+    ],
+    "G": [
+      25,
+      1728,
+      8,
+      3,
+      3
+    ]
+  },
+  "checks": {
+    "rows": 345600,
+    "all_finite": true,
+    "previous_stress_vs_next_accepted_truth_max_abs_MPa": 0.0,
+    "element_ip_order_verified": true
+  },
+  "source": {
+    "raw_capture_sha256": "2b96a29c3b80e5c7ce74f1955715cd0fe7caf4bcbcd5b4fd26772a85465b1e59",
+    "raw_capture_bytes": 574387655,
+    "raw_capture_deleted_after_hash_and_conversion": true,
+    "final_stress_csv_sha256": "1feff9baf62ad9ca22e04b4d85477cf8e25a400cbf0c212391364d9ee657d810",
+    "loaded_input_sha256": "c512b18894678196fd62803c8713d2b233886260d95261df7094fd7184ab4097"
+  },
+  "target_global_increment_statistics_MPa": {
+    "component_rms": [
+      12.179230222100518,
+      2.933802253078548,
+      3.5059089581199574,
+      2.0217272479049853,
+      2.0477026781858,
+      2.081927298266133
+    ],
+    "max_abs": 58.46109948110802
+  }
+}

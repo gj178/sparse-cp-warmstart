@@ -1,0 +1,5 @@
+Stress accuracy alone does not predict Newton solver utility.
+Path-specific GRU experts cut polycrystal inner Newton work by up to 9.95%.
+Their global iterations and cutbacks remain unchanged in calibration.
+Matched silent timing still adds 1.50 s CPU on the tested polycrystal path.
+No single-element or polycrystal setting proves general speedup.

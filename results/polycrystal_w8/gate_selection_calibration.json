@@ -1,0 +1,25 @@
+{
+  "schema_version": "polycrystal_w8_d06_gate_selection_v1",
+  "status": "selected_on_calibration_only_before_final_newton",
+  "calibration_rve": "PC-RVE-CALIBRATION-A-001",
+  "calibration_record_log": "results/polycrystal_w8/newton/cal_rec/predict_log.csv.gz",
+  "calibration_record_log_sha256": "0cced734a0742871b99ff162bbaab1e96047cb5ada953a8e3be4effbb0fbdbfd",
+  "gate_variable": "max component population standard deviation across five poly-trained GRU predicted increments (MPa), logged by Fortran",
+  "rule": "accept if stdmax <= median(stdmax on calibration accepted states)",
+  "selected_std_cutoff_MPa": 0.276672007,
+  "calibration_all": {
+    "rows": 345600,
+    "coverage": 1.0,
+    "accepted_component_RMSE_MPa": 0.9768251827224016,
+    "accepted_vector_error_RMS_MPa": 2.392723265570826
+  },
+  "calibration_gate_open": {
+    "rows": 172801,
+    "coverage": 0.5000028935185186,
+    "accepted_component_RMSE_MPa": 0.5265647577072244,
+    "accepted_vector_error_RMS_MPa": 1.2898149729149557
+  },
+  "final_rve_used_for_threshold": false,
+  "final_newton_outcomes_seen": false,
+  "interpretation": "The scalar threshold is a calibration-selected engineering gate, not a confirmatory power result. The same scalar is applied unchanged to final RVE."
+}

@@ -1,0 +1,211 @@
+{
+  "schema_version": "polycrystal_w19_artifact_manifest_v1",
+  "scope": "Actual W16 validation-best tension expert; four counterbalanced silent on/off pairs on one calibration RVE; no final or general-speed claim",
+  "artifacts": [
+    {
+      "path": "docs/polycrystal_w19/w19_matched_silent_timing_zh.md",
+      "bytes": 5610,
+      "sha256": "e6e2a330fb71cb3a8e0ed2ad457958a0a0f5f3638b21b56073c07ac483e0a0e4"
+    },
+    {
+      "path": "results/polycrystal_w19/runs/w19_tension_off_p01/analysis.msg",
+      "bytes": 59297,
+      "sha256": "c5cb24172aa914e99fe6edb1dafcaf1cc5efb0d605e2c0b948bbe0b5c972d70b"
+    },
+    {
+      "path": "results/polycrystal_w19/runs/w19_tension_off_p01/analysis.sta",
+      "bytes": 2143,
+      "sha256": "6938db6763e654e3396c239ebd21da7ebe745f13d8b999487bfbc9e74fb174c1"
+    },
+    {
+      "path": "results/polycrystal_w19/runs/w19_tension_off_p01/console.log",
+      "bytes": 4620,
+      "sha256": "c782ba1ca44c4d9b62129ac05eb4721c707f50b5c3317cab1bddeb574f088af4"
+    },
+    {
+      "path": "results/polycrystal_w19/runs/w19_tension_off_p01/run_summary.json",
+      "bytes": 523,
+      "sha256": "70ceb1db68fbb04a6185203b643e5ec67349f8b91e17d5a1291fec529dd904be"
+    },
+    {
+      "path": "results/polycrystal_w19/runs/w19_tension_off_p02/analysis.msg",
+      "bytes": 59298,
+      "sha256": "c6b68a7e97f83aad64a6f4722b0296863afa8304580cf8f25e5603189bb7f529"
+    },
+    {
+      "path": "results/polycrystal_w19/runs/w19_tension_off_p02/analysis.sta",
+      "bytes": 2143,
+      "sha256": "30b590dbe49b8d16360b041c76b37b5b19d469daf12a69037ba645fc1dadb74a"
+    },
+    {
+      "path": "results/polycrystal_w19/runs/w19_tension_off_p02/console.log",
+      "bytes": 4620,
+      "sha256": "b769d75402b5fdabe1c464e50b82e3f2f33fd2059940b51b055682a4b7cc5813"
+    },
+    {
+      "path": "results/polycrystal_w19/runs/w19_tension_off_p02/run_summary.json",
+      "bytes": 523,
+      "sha256": "64cdd9305e2b514b2b1a9c6922b557f7e20bbc361c4802061937235de9161277"
+    },
+    {
+      "path": "results/polycrystal_w19/runs/w19_tension_off_p03/analysis.msg",
+      "bytes": 59296,
+      "sha256": "b703aa4a08478eab74832dd212bae804529db8ba086090542aa258e78c02f070"
+    },
+    {
+      "path": "results/polycrystal_w19/runs/w19_tension_off_p03/analysis.sta",
+      "bytes": 2143,
+      "sha256": "fde0921ef8af5d1c78d9621420ae192207604b099cfd523d696079a01c17671e"
+    },
+    {
+      "path": "results/polycrystal_w19/runs/w19_tension_off_p03/console.log",
+      "bytes": 4620,
+      "sha256": "e44ae5aa1a8af4b3c020c1961c4ca49031919020ceba491d2447ca1fbf12714e"
+    },
+    {
+      "path": "results/polycrystal_w19/runs/w19_tension_off_p03/run_summary.json",
+      "bytes": 524,
+      "sha256": "d7da2bcf0173a8adfd080c12f80cb661df06e28f3e710e830570453d69869df0"
+    },
+    {
+      "path": "results/polycrystal_w19/runs/w19_tension_off_p04/analysis.msg",
+      "bytes": 59298,
+      "sha256": "cce45a42622ada8b88c0ed0b876e8fc23df7bd8c87bb5d7a6909fca3dc73a56e"
+    },
+    {
+      "path": "results/polycrystal_w19/runs/w19_tension_off_p04/analysis.sta",
+      "bytes": 2143,
+      "sha256": "92c4ebf2a64bf1c27c17e71849cc4d39af5c7c1a34d58577293130253ffb773a"
+    },
+    {
+      "path": "results/polycrystal_w19/runs/w19_tension_off_p04/console.log",
+      "bytes": 4620,
+      "sha256": "4dea9557943951ae0c4cad82f7b47506795f30a4f924cae5b41bd7d4c571c161"
+    },
+    {
+      "path": "results/polycrystal_w19/runs/w19_tension_off_p04/run_summary.json",
+      "bytes": 522,
+      "sha256": "fa6a2d9489931d2dff4e4bb36255318b081fa5109086386119bced1c51912df6"
+    },
+    {
+      "path": "results/polycrystal_w19/runs/w19_tension_on_p01/analysis.msg",
+      "bytes": 59325,
+      "sha256": "e31875b484e0329d050be2cb5b89a0e06f49cb111f6afe9b20c8760f46081128"
+    },
+    {
+      "path": "results/polycrystal_w19/runs/w19_tension_on_p01/analysis.sta",
+      "bytes": 2143,
+      "sha256": "942ae23d091b996ed4abf705df4d38a8d4e452e635337bdd11da185d146a09ba"
+    },
+    {
+      "path": "results/polycrystal_w19/runs/w19_tension_on_p01/console.log",
+      "bytes": 5716,
+      "sha256": "c6099fc77a3041b2b2352ff1e7fe1ce91b89b9549d120463de08b4fa69184721"
+    },
+    {
+      "path": "results/polycrystal_w19/runs/w19_tension_on_p01/final_stress_ip.csv.gz",
+      "bytes": 702675,
+      "sha256": "73983cfaaf8c719433a587e7800a1e22dcd3d9e706a6846b5a1b34e9dc75957d"
+    },
+    {
+      "path": "results/polycrystal_w19/runs/w19_tension_on_p01/run_summary.json",
+      "bytes": 1951,
+      "sha256": "417d6eaf434f2fb2a26d80fa5fdc6cddd9f164b577e1e1067cddba16c8c499d3"
+    },
+    {
+      "path": "results/polycrystal_w19/runs/w19_tension_on_p02/analysis.msg",
+      "bytes": 59300,
+      "sha256": "2ccab9872dacbd4d51879c8527dfe5d05c3ade25b94acbb4be6b349f4f7a5853"
+    },
+    {
+      "path": "results/polycrystal_w19/runs/w19_tension_on_p02/analysis.sta",
+      "bytes": 2143,
+      "sha256": "39686d713414a46d707371550140cc621707bf141c114d94d0e96ba967806c31"
+    },
+    {
+      "path": "results/polycrystal_w19/runs/w19_tension_on_p02/console.log",
+      "bytes": 5716,
+      "sha256": "a6a14f39c8d01f0ac022b3bbaa4c1acbcce1dc86aea87c9db58426f2cdb90a47"
+    },
+    {
+      "path": "results/polycrystal_w19/runs/w19_tension_on_p02/final_stress_ip.csv.gz",
+      "bytes": 702675,
+      "sha256": "ffb1453f067af0e8a83e594b5832cf0a3f6c4f1b01d4b8bdcb98b0270ed1e169"
+    },
+    {
+      "path": "results/polycrystal_w19/runs/w19_tension_on_p02/run_summary.json",
+      "bytes": 1951,
+      "sha256": "9694b8682f2608f11545e2311300389e09e94247e31772fba72ccad0ed89fdcc"
+    },
+    {
+      "path": "results/polycrystal_w19/runs/w19_tension_on_p03/analysis.msg",
+      "bytes": 59295,
+      "sha256": "7dbc13aeb9c89d2bd171b6af5719e5c6d67b6e2110e7f81213572e61d38be863"
+    },
+    {
+      "path": "results/polycrystal_w19/runs/w19_tension_on_p03/analysis.sta",
+      "bytes": 2143,
+      "sha256": "454fe3cbbc3d10da49fbf29f1257275ef45f770b2e436f043b4db07779a8868a"
+    },
+    {
+      "path": "results/polycrystal_w19/runs/w19_tension_on_p03/console.log",
+      "bytes": 5716,
+      "sha256": "386b81802b40d1b8d2d7dadcfaf1edf7f40b7c9c08033dfe7173c2cf36b0a3c2"
+    },
+    {
+      "path": "results/polycrystal_w19/runs/w19_tension_on_p03/final_stress_ip.csv.gz",
+      "bytes": 702675,
+      "sha256": "607f6ddb884e41a5cf19d1b46563b02543a494cdf8de746c001ed6774f11e487"
+    },
+    {
+      "path": "results/polycrystal_w19/runs/w19_tension_on_p03/run_summary.json",
+      "bytes": 1950,
+      "sha256": "efcecb42164b55cc973ac64e86d4c6c008295e4409164497bc6089507e424256"
+    },
+    {
+      "path": "results/polycrystal_w19/runs/w19_tension_on_p04/analysis.msg",
+      "bytes": 59297,
+      "sha256": "a79d124fabac0f2850f41ac47dd20fe14a08201872f4f5307fa0baa465968aba"
+    },
+    {
+      "path": "results/polycrystal_w19/runs/w19_tension_on_p04/analysis.sta",
+      "bytes": 2143,
+      "sha256": "6d9e0c387c7d9abe4fb1d155f0651de1ef0684441938a4846143e9a9180751fe"
+    },
+    {
+      "path": "results/polycrystal_w19/runs/w19_tension_on_p04/console.log",
+      "bytes": 5716,
+      "sha256": "39c67ed2e8af7b0e9162343def4d23be6e5fc59afcd15c6c0134d8221144695b"
+    },
+    {
+      "path": "results/polycrystal_w19/runs/w19_tension_on_p04/final_stress_ip.csv.gz",
+      "bytes": 702675,
+      "sha256": "bf455729507286a9a10a59c3d386c73b061c450aceff52ef0d0d3333eaf5d1ae"
+    },
+    {
+      "path": "results/polycrystal_w19/runs/w19_tension_on_p04/run_summary.json",
+      "bytes": 1951,
+      "sha256": "7accab94085397fad46f77f9876f9da50ff1b33fa7279eb7eef5737a10e378c3"
+    },
+    {
+      "path": "results/polycrystal_w19/tension_matched_timing_report.json",
+      "bytes": 13956,
+      "sha256": "bb3b2c2e5c409f976b2c3d762bed4783a342a1cd2f941c197700bbdd85f37a48"
+    },
+    {
+      "path": "src_polycrystal/build_w19.py",
+      "bytes": 1807,
+      "sha256": "3543c144bb51370897616706054fb6f4b120c366e0940fe668fd2fb3d76a8ccc"
+    },
+    {
+      "path": "src_polycrystal/w19_matched_silent_timing.py",
+      "bytes": 13922,
+      "sha256": "91f56711041f35e14df0536ce09ef86b28e8237851c5038fdcb9618dd22a909f"
+    },
+    {
+      "path": "tests/test_polycrystal_w19.py",
+      "bytes": 5067,
+      "sha256": "1b4288afb6be2b55fdd1034e251ae64747ec4fcd2c1a3263cc8701f431560310"
+    }
+  ]
+}

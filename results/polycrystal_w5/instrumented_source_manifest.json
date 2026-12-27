@@ -1,0 +1,19 @@
+{
+  "schema_version": "polycrystal_s05_instrumented_source_build_v1",
+  "status": "prepared_local_ignored_derivative",
+  "original_source_dir": "experiments/corrected_online_v2",
+  "derived_source_dir": "temp_w5_instrumented/src",
+  "project_logger_source": "experiments/polycrystal_w5/instrumentation/w5_iter_logger.inc",
+  "project_logger_sha256": "d2969ac3cbf966598ba5aad7592b77f6f4e2fcac9ab41c5f51c5b9b14ce765a3",
+  "patched_derivative_sha256": {
+    "OXFORD-UMAT.f": "4a48b119e03acb5ccb1f7d6e8e7a6faba2039299e0bf699d5675865f1365a3ea",
+    "cpsolver.f": "2fb2eb9d006c676571828922b6f9c70e9360e3fcafcb9c55b34b20bf7b0c8ae4"
+  },
+  "hooks": {
+    "begin": "after set_call_context before solve",
+    "add": "at each existing online_add_iter contribution: two Dunne_innerloop sites and one Hardie_inverse site",
+    "end": "after solve before returning stress/tangent"
+  },
+  "logging_activation": "environment variable CP_W5_ITER_LOG selects CSV path; unset disables writes",
+  "physical_change": "No constitutive, residual, tangent, update, cutback, or state equation is changed. Only integer iteration-count calls and logging are added."
+}

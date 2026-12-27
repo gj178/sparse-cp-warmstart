@@ -1,0 +1,24 @@
+{
+  "schema_version": "polycrystal_w6_uniaxial_validation_v1",
+  "study_id": "PC-W6-UNIAXIAL-MACRO-STRESS-VALIDATION-V1",
+  "status": "w6_new_uniaxial_protocol_multimesh_multiRVE_validation",
+  "protocol_config": "configs/polycrystal_w5_uniaxial_periodic.json",
+  "protocol_path": "W5_UNIAXIAL_TENSION",
+  "protocol": "periodic uniaxial macro-stress intended: prescribe Hxx=+0.02t and X2=X3=Y3=0; free zero-force macro DOFs Y1=Hxy,Y2=Hyy,Z1=Hxz,Z2=Hyz,Z3=Hzz",
+  "mesh_cases": [
+    {"level":"coarse","grain_count":30,"resolution":12,"elements":1728,"base_deck":"experiments/polycrystal_w2/candidates/PC-W2-RVE030-C12_C3D8.inp","morphology_seed":20261227,"orientation_seed":2026122701,"reuse_existing_result":"results/polycrystal_w5/uniaxial_tension_odb.json"},
+    {"level":"medium","grain_count":30,"resolution":18,"elements":5832,"base_deck":"experiments/polycrystal_w2/candidates/PC-W2-RVE030-M18_C3D8.inp","morphology_seed":20261227,"orientation_seed":2026122701},
+    {"level":"fine","grain_count":30,"resolution":24,"elements":13824,"base_deck":"experiments/polycrystal_w2/candidates/PC-W2-RVE030-F24_C3D8.inp","morphology_seed":20261227,"orientation_seed":2026122701}
+  ],
+  "independent_cases": [
+    {"case_id":"IND-I1-C12","morphology_seed":20269901,"orientation_seed":20269902,"base_deck":"experiments/polycrystal_w5/independent/PC-W5-IND-RVE030-I1_C3D8.inp","note":"same independent implementation introduced in W5 but evaluated here on new uniaxial macro-stress path"},
+    {"case_id":"IND-I2-C12","morphology_seed":20269903,"orientation_seed":20269904,"base_deck":"experiments/polycrystal_w6/independent/PC-W6-IND-RVE030-I2_C3D8.inp"},
+    {"case_id":"IND-I3-C12","morphology_seed":20269905,"orientation_seed":20269906,"base_deck":"experiments/polycrystal_w6/independent/PC-W6-IND-RVE030-I3_C3D8.inp"}
+  ],
+  "statistical_scope": {
+    "independent_unit":"whole RVE; repeated UMAT calls and integration points within an RVE are not independent replicates",
+    "original_reference":"GC030 seed 20261227/2026122701 at coarse uniaxial result W5",
+    "independent_count_for_variance":"three alternate implementations plus original reference; only a pilot estimate, not final power-calibrated sample size",
+    "R3_signoff":"pending"
+  }
+}

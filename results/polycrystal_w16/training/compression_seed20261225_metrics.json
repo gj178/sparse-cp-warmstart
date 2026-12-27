@@ -1,0 +1,21 @@
+{
+  "schema_version": "polycrystal_w16_path_expert_v1",
+  "path_key": "compression",
+  "seed": 20261225,
+  "parameters": 6342,
+  "model": "models/polycrystal_w16/compression/compact_gru32_seed20261225/student.pt",
+  "model_sha256": "881623d378dcfcfddec648a1c5f5cfbcc7df11b7092f28d8277a967cd2ce7563",
+  "best_epoch": 90,
+  "epochs_run": 90,
+  "elapsed_s": 34.38301753997803,
+  "validation": {
+    "component_RMSE_MPa": 1.5561410188674927,
+    "component_MAE_MPa": 0.9348311424255371,
+    "max_abs_component_MPa": 21.960342407226562,
+    "all_finite": true
+  },
+  "train_sequences": 6912,
+  "validation_sequences": 3456,
+  "normalizer": "data_polycrystal_w16/normalizer_compression.json",
+  "recipe": "hard accepted target MSE + 0.15 Mises mismatch + 0.10 inherited teacher soft MSE; cubic augmentation; per-path train-only normalizer"
+}

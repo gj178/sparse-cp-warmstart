@@ -1,0 +1,188 @@
+{
+  "scenario": "accept two keys; abandon cutback; latest invalid call quarantines only key_a; healthy key_b commits",
+  "final_committed_key_b": [
+    11.0,
+    22.0
+  ],
+  "final_committed_key_b_generation": 2,
+  "quarantined_keys_after_accept": [
+    "StateKey(trajectory_id='demo-trajectory', element_id=1001, integration_point_id=8)"
+  ],
+  "quarantine_receipt": {
+    "attempt_token": 3,
+    "accepted_generation": 2,
+    "committed_keys": [
+      "StateKey(trajectory_id='demo-trajectory', element_id=5000, integration_point_id=3)"
+    ],
+    "quarantined_keys": [
+      "StateKey(trajectory_id='demo-trajectory', element_id=1001, integration_point_id=8)"
+    ]
+  },
+  "metrics": {
+    "calls_total": 6,
+    "valid_staged": 5,
+    "invalid_staged": 1,
+    "staged_replacements": 1,
+    "attempts_started": 3,
+    "attempts_accepted": 2,
+    "attempts_abandoned": 1,
+    "keys_committed_total": 3,
+    "keys_quarantined_total": 1,
+    "key_resets": 0,
+    "global_resets": 0,
+    "committed_key_count": 2,
+    "quarantined_key_count": 1,
+    "open_staged_key_count": 0,
+    "accepted_generation": 2
+  },
+  "events": [
+    {
+      "sequence": 1,
+      "event": "attempt_started",
+      "token": 1,
+      "step": 1,
+      "increment": 1,
+      "label": "accepted_observation"
+    },
+    {
+      "sequence": 2,
+      "event": "prediction_staged",
+      "token": 1,
+      "key": {
+        "trajectory_id": "demo-trajectory",
+        "element_id": 1001,
+        "integration_point_id": 8
+      },
+      "revision": 1,
+      "valid": true,
+      "reason": ""
+    },
+    {
+      "sequence": 3,
+      "event": "prediction_staged",
+      "token": 1,
+      "key": {
+        "trajectory_id": "demo-trajectory",
+        "element_id": 5000,
+        "integration_point_id": 3
+      },
+      "revision": 1,
+      "valid": true,
+      "reason": ""
+    },
+    {
+      "sequence": 4,
+      "event": "attempt_accepted",
+      "token": 1,
+      "accepted_generation": 1,
+      "committed_keys": [
+        {
+          "trajectory_id": "demo-trajectory",
+          "element_id": 1001,
+          "integration_point_id": 8
+        },
+        {
+          "trajectory_id": "demo-trajectory",
+          "element_id": 5000,
+          "integration_point_id": 3
+        }
+      ],
+      "quarantined_keys": []
+    },
+    {
+      "sequence": 5,
+      "event": "attempt_started",
+      "token": 2,
+      "step": 1,
+      "increment": 2,
+      "label": "cutback_demo"
+    },
+    {
+      "sequence": 6,
+      "event": "prediction_staged",
+      "token": 2,
+      "key": {
+        "trajectory_id": "demo-trajectory",
+        "element_id": 1001,
+        "integration_point_id": 8
+      },
+      "revision": 1,
+      "valid": true,
+      "reason": ""
+    },
+    {
+      "sequence": 7,
+      "event": "attempt_abandoned",
+      "token": 2,
+      "reason": "cutback_requested",
+      "discarded_staged_keys": 1
+    },
+    {
+      "sequence": 8,
+      "event": "attempt_started",
+      "token": 3,
+      "step": 1,
+      "increment": 2,
+      "label": "invalid_latest_call_demo"
+    },
+    {
+      "sequence": 9,
+      "event": "prediction_staged",
+      "token": 3,
+      "key": {
+        "trajectory_id": "demo-trajectory",
+        "element_id": 1001,
+        "integration_point_id": 8
+      },
+      "revision": 1,
+      "valid": true,
+      "reason": ""
+    },
+    {
+      "sequence": 10,
+      "event": "prediction_staged",
+      "token": 3,
+      "key": {
+        "trajectory_id": "demo-trajectory",
+        "element_id": 1001,
+        "integration_point_id": 8
+      },
+      "revision": 2,
+      "valid": false,
+      "reason": "synthetic nonfinite trial"
+    },
+    {
+      "sequence": 11,
+      "event": "prediction_staged",
+      "token": 3,
+      "key": {
+        "trajectory_id": "demo-trajectory",
+        "element_id": 5000,
+        "integration_point_id": 3
+      },
+      "revision": 1,
+      "valid": true,
+      "reason": ""
+    },
+    {
+      "sequence": 12,
+      "event": "attempt_accepted",
+      "token": 3,
+      "accepted_generation": 2,
+      "committed_keys": [
+        {
+          "trajectory_id": "demo-trajectory",
+          "element_id": 5000,
+          "integration_point_id": 3
+        }
+      ],
+      "quarantined_keys": [
+        {
+          "trajectory_id": "demo-trajectory",
+          "element_id": 1001,
+          "integration_point_id": 8
+        }
+      ]
+    }
+  ]
+}

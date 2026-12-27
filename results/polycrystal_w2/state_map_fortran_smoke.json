@@ -1,0 +1,31 @@
+{
+  "schema_version": "polycrystal_s03_w2_smoke_v1",
+  "status": "passed",
+  "compiler": "Intel Fortran Classic ifort (Windows x64), invoked after Intel oneAPI setvars",
+  "compile_flags": [
+    "/standard-semantics",
+    "/Od",
+    "/traceback",
+    "/check:all",
+    "/libs:dll"
+  ],
+  "compiler_returncode": 0,
+  "smoke_returncode": 0,
+  "case_groups_passed": 5,
+  "pass_lines": [
+    "PASS sparse_growth_keys=4 capacity=4 committed=0",
+    "PASS repeated_call_from_committed_base revision=2",
+    "PASS cutback_rollback_and_fresh_token_retry",
+    "PASS invalid_latest_call_quarantine_reset_and_nonfinite_guard",
+    "PASS global_reset_invalidates_open_token_and_history"
+  ],
+  "output_text": "results/polycrystal_w2/state_map_fortran_smoke.txt",
+  "output_sha256": "0c460cee56b187529b7569b267420dd2ca1535c28f25c19c55fe2c9885a3b787",
+  "sources": {
+    "ledger": "experiments/polycrystal_w2/state_ledger/ip_state_ledger.f90",
+    "ledger_sha256": "ed87089eeac99a4b409f7d70bd3e6902fbf41d11599415fa6f0574b0d6ba8453",
+    "test": "experiments/polycrystal_w2/state_ledger/test_state_ledger.f90",
+    "test_sha256": "e9d5759b064e5b7db3648cf28424498115a775fb628e185292cfe91d7dc2d694"
+  },
+  "scope": "Dynamic sparse-key ledger core. Two elements and two IP identifiers per element are exercised. Production UMAT integration, full required-key coverage, restart serialization, and concurrency remain later S03/S06 work."
+}
