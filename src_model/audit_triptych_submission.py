@@ -35,7 +35,7 @@ def main() -> None:
     table_numbers = [
         int(x) for x in re.findall(r"^\*Table (\d+)\.", text, flags=re.M)
     ]
-    assert table_numbers == list(range(1, 13)), table_numbers
+    assert table_numbers == list(range(1, 11)), table_numbers
     figure_numbers = [
         int(x) for x in re.findall(r"^\*Figure (\d+)\.", text, flags=re.M)
     ]
@@ -59,6 +59,19 @@ def main() -> None:
 
     assert text.count("\\[") == text.count("\\]")
     assert text.count("$") % 2 == 0
+    supplement = (
+        ROOT / "manuscript/warmstart_boundary_triptych_supplementary_information.md"
+    ).read_text(encoding="utf-8")
+    for required in (
+        "Supplementary Table S1. Classical warm-start development",
+        "Supplementary Table S2. Residual development relative to the selected base",
+        "147,004",
+        "145,482",
+    ):
+        assert required in supplement, required
+    assert "Table 4. Classical warm-start development" not in text
+    assert "Table 5. Residual development" not in text
+    assert "Supplementary Table S1" in text and "Supplementary Table S2" in text
     for heading in (
         "## 5. Stage III: a three-dimensional polycrystal RVE",
         "### 6.9 Path specialization recovers accuracy that unified students lose",
@@ -141,6 +154,7 @@ def main() -> None:
                 "highlights": len(highlights),
                 "max_highlight_chars": max(map(len, highlights)),
                 "tables": len(table_numbers),
+                "supplementary_tables": 2,
                 "figures": len(image_paths),
                 "graphical_abstract_px": [graphical_width, graphical_height],
                 "claim_map_rows": len(claims),

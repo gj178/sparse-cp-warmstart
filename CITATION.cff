@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite this software release and the associated article when available."
 type: software
 title: "From stress accuracy to solver utility: a controlled single-element and polycrystal boundary study of neural warm starts in crystal plasticity"
-version: 2.0.0
+version: 2.0.1
 date-released: 2026-12-27
 license: MIT
 repository-code: "https://github.com/gj178/sparse-cp-warmstart"

@@ -27,7 +27,7 @@ def main():
         elif path.stat().st_size != item["bytes"] or sha256(path) != item["sha256"]:
             bad.append((item["path"], "hash-or-size-mismatch"))
     assert not bad, bad[:10]
-    assert manifest["version"] == "2.0.0"
+    assert manifest["version"] == "2.0.1"
 
     # v2 is a compact source/evidence release, not a redistribution of
     # commercial or proprietary solver artifacts. Small project-owned model
@@ -48,6 +48,7 @@ def main():
         "manuscript/warmstart_boundary_triptych_paper_en.md",
         "manuscript/warmstart_boundary_triptych_paper_en.docx",
         "manuscript/warmstart_boundary_triptych_paper_en.pdf",
+        "manuscript/warmstart_boundary_triptych_supplementary_information.pdf",
         "src_polycrystal/w19_matched_silent_timing.py",
         "results/polycrystal_w19/tension_matched_timing_report.json",
         "results/polycrystal_closure/claim_ledger.json",

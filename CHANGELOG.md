@@ -1,5 +1,19 @@
 # Changelog
 
+## 2.0.1 — 2026-12-27
+
+- Moves two development-only selection tables from the main article into a
+  two-page Supplementary Information file; the main article now has 10 main
+  tables and 10 figures.
+- Adds Markdown, editable Word and PDF versions of the Supplementary
+  Information while retaining the development record and its limitations.
+- Deposits the retrainable polycrystal data as the versioned GitHub Release
+  asset `polycrystal_retrainable_data_v2.0.1.tar.gz`: 19 accepted-state HDF5
+  datasets, normalizers, compact project-owned checkpoints, W16 exported
+  assets, configurations and generated inputs/working-state prototypes.
+- Updates the public manifest and release package; vendor solver materials,
+  compiled libraries, ODB databases and large per-state logs remain excluded.
+
 ## 2.0.0 — 2026-12-27
 
 - Adds the three-stage English manuscript, editable Word file, PDF, highlights,

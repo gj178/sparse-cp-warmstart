@@ -380,35 +380,9 @@ The confirmatory damping case FV1_0861 has a local reduction of 9.80% under $\be
 
 Offline, the residual reduces stress error strongly. Its validation component RMSE at the broad event threshold is 15.405 MPa versus 35.770 MPa for the base candidate, a 56.93% reduction; vector-norm RMSE falls from 87.62 to 37.74 MPa. The correction is not uniformly better: 37.60% of validation events have a larger vector error after correction. Large error reductions at rare reversals dominate aggregate RMSE and can conceal harmful ordinary corrections, which is why solver outcome, rather than stress error, selects the execution gate.
 
-On the 20 development trajectories repurposed from the Stage I confirmation, persistence requires 154,772 iterations. Table 4 compares the classical candidates.
+On the 20 development trajectories repurposed from the Stage I confirmation, persistence requires 154,772 iterations. We evaluated fixed and strain-dependent classical extrapolators, then trained the residual against the strongest selected base. The complete classical-development ranking is reported in Supplementary Table S1. The selected step-scaled rule reaches 147,004 iterations (−7,768; −5.019% versus persistence), the lowest classical total in that development set. It uses moderate damping at small increments and stronger damping at large increments. The original full-step extrapolator is weak and tail-sensitive; retaining the strongest classical base avoids overstating the incremental value of learning.
 
-| Classical rule | Local iterations | Change vs persistence |
-|---|---:|---:|
-| Persistence | 154,772 | — |
-| Fixed $\beta=0.25$ | 148,049 | −6,723 (−4.344%) |
-| Fixed $\beta=0.50$ | 149,412 | −5,360 (−3.463%) |
-| Fixed $\beta=0.75$ | 152,666 | −2,106 (−1.361%) |
-| Fixed $\beta=1.00$ | 154,131 | −641 (−0.414%) |
-| $\beta=0.5\max(c_t,0)^4$ | 148,284 | −6,488 (−4.192%) |
-| Selected step-scaled base | 147,004 | −7,768 (−5.019%) |
-
-*Table 4. Classical warm-start development on the 20 common completions of the first boundary cohort. This cohort is not used for the final unbiased estimate.*
-
-The original full-step extrapolator is weak and tail-sensitive; fixed $\beta=0.50$ is better, while fixed $\beta=0.25$ is stronger still. The selected step-scaled rule reaches the lowest classical total by using moderate damping at small increments and stronger damping at large increments. It is retained as the base because a residual trained against a weaker reference would overstate the incremental value of learning.
-
-Table 5 reports residual policies relative to this selected base.
-
-| Residual policy | $\alpha$ | Local iterations | Change vs selected base | Improved / worsened / unchanged trajectories |
-|---|---:|---:|---:|---:|
-| Broad event, $c_t\le0.99$ | 0.25 | 146,409 | −595 (−0.405%) | 5 / 5 / 10 |
-| Broad event, $c_t\le0.99$ | 0.50 | 145,504 | −1,500 (−1.020%) | 6 / 7 / 7 |
-| Broad event, $c_t\le0.99$ | 0.75 | 145,625 | −1,379 (−0.938%) | 7 / 6 / 7 |
-| Broad event, $c_t\le0.99$ | 1.00 | 146,232 | −772 (−0.525%) | 6 / 7 / 7 |
-| Selected risk gate, $c_t\le0.90$ | 0.75 | 145,482 | −1,522 (−1.035%) | 4 / 0 / 16 |
-
-*Table 5. Residual development relative to the 147,004-iteration step-scaled classical base. All outcomes are development-selection results.*
-
-Figure 4 summarizes development selection. At the broad event threshold, every residual scale reduces aggregate local work but trajectory counts reveal heterogeneous effects. At the selected risk gate, 172 network calls on the development cohort produce 168 locally favourable, three harmful and one unchanged outcomes; no development trajectory worsens in total. These selection results are optimistic by construction and motivate the separate final cohort.
+Supplementary Table S2 reports the residual policies relative to this 147,004-iteration base. Every broad-event residual scale reduces aggregate local work, but trajectory outcomes reveal heterogeneous effects. The selected $(\alpha,c_{\max})=(0.75,0.90)$ policy reaches 145,482 iterations (−1,522; −1.035%) and improves four trajectories without worsening any in total. Figure 4 summarizes these development-selection results. At the selected risk gate, 172 network calls produce 168 locally favourable, three harmful and one unchanged outcomes. Because selection used these outcomes, they are optimistic by construction and motivate the separate later cohort; the main text retains only the final-cohort evaluation and complete key endpoints.
 
 ![Sparse residual development selection](sparse_residual_figures/fig1_development_selection.png)
 
@@ -418,7 +392,7 @@ Figure 4 summarizes development selection. At the broad event threshold, every r
 
 The six final methods do not have identical completion sets. Persistence, the step-scaled base and the sparse method complete 21 of 24 trajectories and fail on FV1_0895, FV1_0896 and FV1_0897. Fixed $\beta=0.50$ and both recurrent configurations complete FV1_0895 but still fail on FV1_0896 and FV1_0897. The sparse intervention does not rescue the additional trajectory failed by persistence. The sparse/base failure rate is 3/24 = 12.5%, with Wilson 95% interval 4.3%–31.0%.
 
-Table 6 reports all six methods on the 21 common completions.
+Table 4 reports all six methods on the 21 common completions.
 
 | Method | Local iterations | Change vs persistence | Relative change | Bootstrap 95% CI vs persistence |
 |---|---:|---:|---:|---:|
@@ -429,7 +403,7 @@ Table 6 reports all six methods on the 21 common completions.
 | Gated GRU, $c_t\le0.99$, full recurrence | 156,746 | −3,045 | −1.906% | −5,522 to −1,175 |
 | Step-scaled base + sparse residual, $c_t\le0.90$, $\alpha=0.75$ | 151,713 | −8,078 | −5.055% | −12,256 to −4,618 |
 
-*Table 6. Stage II local Newton work on the 21 trajectories completed by all six methods in the new internally frozen cohort.*
+*Table 4. Stage II local Newton work on the 21 trajectories completed by all six methods in the new internally frozen cohort.*
 
 ![Final sparse-residual local iterations](sparse_residual_figures/fig2_final_local_iterations.png)
 
@@ -441,27 +415,27 @@ The decisive direct contrast is against the strong classical base. The sparse me
 
 Relative to the gated recurrent comparator, the sparse complete method uses 5,033 fewer iterations (95% CI −7,542 to −2,805; lower on 18 of 21 trajectories). Relative to unconditional recurrence it uses 21,801 fewer (95% CI −25,709 to −17,709; lower on 21 of 21). These direct contrasts favour the complete sparse configuration over the tested recurrent implementations. They do not isolate the residual network: the classical base, residual architecture and event threshold all change. Quantitatively, the classical base alone uses 4,549 fewer iterations than the gated recurrent method, whereas the residual adds 484 beyond that base. The contrast with the recurrent comparator is therefore resolved, while the specific value of learning over strong classical initialization is not.
 
-Table 7 makes this arithmetic attribution explicit. The shares are ratios of paired point-estimate differences arranged as a telescoping sequence; they are not causal variance components or independently identified effects.
+Table 5 makes this arithmetic attribution explicit. The shares are ratios of paired point-estimate differences arranged as a telescoping sequence; they are not causal variance components or independently identified effects.
 
 | Attribution question | First difference | Second difference | Interpretation |
 |---|---:|---:|---|
 | Sparse method versus persistence: where do the 8,078 saved iterations come from? | Classical base: saves 7,594, or **94.0%** of the total | Sparse residual over the base: saves 484, or **6.0%** of the total; 95% CI for the incremental difference −1,419 to +342 | Almost all local saving relative to persistence is already obtained without learning; the learned increment is unresolved. |
 | Sparse method versus gated recurrence: where do the 5,033 fewer iterations come from? | Classical base relative to gated recurrence: 4,549 fewer, or **90.4%** of the gap | Sparse residual over the base: 484 fewer, or **9.6%** of the gap; 95% CI −1,419 to +342 | Replacing the recurrent configuration by the complete classical-base method explains most of the apparent sparse advantage; the specific residual increment remains unresolved. |
 
-*Table 7. Point-estimate attribution of the final-cohort differences. Positive saving denotes fewer local iterations. The two rows decompose different complete-method contrasts and share the same 484-iteration residual step.*
+*Table 5. Point-estimate attribution of the final-cohort differences. Positive saving denotes fewer local iterations. The two rows decompose different complete-method contrasts and share the same 484-iteration residual step.*
 
 ### 6.8 Event activation, tail behaviour and compute placement
 
 The final common set contains 16,128 accepted integration-point states. The sparse predictor writes a residual at exactly 160 states, or 0.992%. Of these activations, 128 lower local iterations, 20 increase them and 12 leave them unchanged. Favourable activity is concentrated in four symmetric-cycle trajectories. One variable-amplitude trajectory activates the predictor 64 times and adds 231 iterations; this trajectory turns a larger apparent gain into the modest net estimate. No tension, compression, shear or rate-variation trajectory activates the predictor at $c_t\le0.90$.
 
-Activation outcomes also deteriorate from development to the second internally frozen cohort. Table 8 reports the selected risk gate in both cohorts. Development estimates are selection-optimistic by construction, but their contrast with the later cohort quantifies how much the favourable activation profile shrinks on new orientations.
+Activation outcomes also deteriorate from development to the second internally frozen cohort. Table 6 reports the selected risk gate in both cohorts. Development estimates are selection-optimistic by construction, but their contrast with the later cohort quantifies how much the favourable activation profile shrinks on new orientations.
 
 | Cohort | Network calls | Favourable / harmful / unchanged calls | Favourable share | Trajectory-level net change vs selected base |
 |---|---:|---:|---:|---:|
 | Development selection, 20 trajectories | 172 | 168 / 3 / 1 | 97.7% | −1,522 (−1.035%) |
 | Internally frozen final cohort, 21 common completions | 160 | 128 / 20 / 12 | 80.0% | −484 (−0.318%) |
 
-*Table 8. Calibration drift of the selected deep-reversal gate. Percentages and iterations are descriptive; the final trajectory-level interval crosses zero. The net trajectory change includes downstream Newton effects and is not obtained by summing the call outcomes.*
+*Table 6. Calibration drift of the selected deep-reversal gate. Percentages and iterations are descriptive; the final trajectory-level interval crosses zero. The net trajectory change includes downstream Newton effects and is not obtained by summing the call outcomes.*
 
 ![Attribution of local savings and calibration drift of the sparse gate](integrated_figures/fig6_attribution_and_gate_calibration.png)
 
@@ -475,7 +449,7 @@ Across the 21 paired timing runs, process wall time is 14.320 s for the base and
 
 ### 6.9 Path specialization recovers accuracy that unified students lose
 
-The polycrystal development sequence produced a clear model-selection result before any calibration Newton claim was made. Table 9 reports validation component RMSE on the single validation RVE. The W13 unified hard-target student improved dramatically over zero-increment persistence on the non-proportional path but was substantially worse than the inherited single-element ensemble on tension, compression and shear. W14 balanced the loss and reduced every path relative to W13, yet the ordinary paths still trailed the inherited model. Only the W16 path-specific GRU32 experts beat the inherited ensemble on all three ordinary paths.
+The polycrystal development sequence produced a clear model-selection result before any calibration Newton claim was made. Table 7 reports validation component RMSE on the single validation RVE. The W13 unified hard-target student improved dramatically over zero-increment persistence on the non-proportional path but was substantially worse than the inherited single-element ensemble on tension, compression and shear. W14 balanced the loss and reduced every path relative to W13, yet the ordinary paths still trailed the inherited model. Only the W16 path-specific GRU32 experts beat the inherited ensemble on all three ordinary paths.
 
 | Method | Tension | Compression | Shear | Non-proportional |
 |---|---:|---:|---:|---:|
@@ -486,7 +460,7 @@ The polycrystal development sequence produced a clear model-selection result bef
 | W16 ordinary path experts, five-seed mean ± SD | 1.527 ± 0.072 | 1.554 ± 0.034 | 1.273 ± 0.033 | 7.268 ± 0.078 (W14) |
 | Deployed five-member ensemble | **1.435** | **1.465** | **1.184** | **6.390** (W14) |
 
-*Table 9. Validation component RMSE in MPa on the named validation RVE. Ordinary W16 entries use path-specific experts; non-proportional entries use the W14 safe expert because no W16 expert was trained for that path. The deployed ensemble column is descriptive and the online model is the validation-selected single seed.*
+*Table 7. Validation component RMSE in MPa on the named validation RVE. Ordinary W16 entries use path-specific experts; non-proportional entries use the W14 safe expert because no W16 expert was trained for that path. The deployed ensemble column is descriptive and the online model is the validation-selected single seed.*
 
 The practical improvement is modest but consistent across seeds. For tension, the five W16 seeds span 1.424–1.585 MPa and the ensemble reaches 1.435 MPa; compression spans 1.501–1.593 MPa with a 1.465 MPa ensemble; shear spans 1.241–1.324 MPa with a 1.184 MPa ensemble. Relative to persistence, the ensembles reduce component RMSE by 70.2%, 69.6% and 66.5% on the three ordinary paths. Relative to the inherited single-element ensemble, the reductions are 12.9%, 12.1% and 15.2%. The non-proportional path remains intrinsically harder: W14 improves its RMSE from 69.104 MPa for the inherited ensemble to 6.390 MPa, but the ensemble still has a 66.8 MPa maximum component error. For the ordinary W16 ensembles, maximum component errors remain 20.8–21.8 MPa. Improved aggregate RMSE therefore does not establish uniformly safe pointwise prediction.
 
@@ -498,7 +472,7 @@ The seed dispersion also has a restricted meaning. Five seeds trained on the sam
 
 ### 6.10 Real calibration Newton work improves without a global iteration change
 
-The W16 and W14 candidates were evaluated in real Abaqus `record` and `hybrid` pairs on the four paths of the calibration RVE. `Record` runs the same predictor and diagnostic output but does not replace the predictor-off initial stress; its local-work counter therefore provides the matched cold-path counterfactual. Table 10 reports the paired results.
+The W16 and W14 candidates were evaluated in real Abaqus `record` and `hybrid` pairs on the four paths of the calibration RVE. `Record` runs the same predictor and diagnostic output but does not replace the predictor-off initial stress; its local-work counter therefore provides the matched cold-path counterfactual. Table 8 reports the paired results.
 
 | Path | Deployed predictor | Record local work | Hybrid local work | Local change | Global iterations off / record / hybrid | Cutbacks |
 |---|---|---:|---:|---:|---:|---:|
@@ -507,7 +481,7 @@ The W16 and W14 candidates were evaluated in real Abaqus `record` and `hybrid` p
 | Shear | W16 GRU32, seed 20261225 | 3,779,288 | 3,511,099 | **−7.10%** | 35 / 35 / 35 | 1 |
 | Non-proportional | W14 five-GRU ensemble, $\alpha=0.25$, slip gate | 10,235,377 | 10,146,098 | **−0.87%** | 83 / 83 / 83 | 1 |
 
-*Table 10. Real calibration Newton work for the deployed W16/W14 conditional predictor. Local work is the UMAT-internal Newton-iteration sum. Record and hybrid runs are paired by accepted state; the predictor-off runs have identical global iteration and cutback summaries.*
+*Table 8. Real calibration Newton work for the deployed W16/W14 conditional predictor. Local work is the UMAT-internal Newton-iteration sum. Record and hybrid runs are paired by accepted state; the predictor-off runs have identical global iteration and cutback summaries.*
 
 All eight paired jobs completed the required 25 ordinary or 45 non-proportional increments without error. Every run, including predictor-off, had one automatic cutback. The terminal stress of hybrid agreed with the original accepted capture to $3.8\times10^{-6}$–$1.53\times10^{-5}$ MPa, below the pre-specified $10^{-4}$ MPa check. Thus conditional use changed the inner solution trajectory without changing the converged constitutive state beyond tolerance. It did not reduce global equilibrium iterations or automatic cutbacks.
 
@@ -521,7 +495,7 @@ This local result cannot be read as broad validation. All four paths share one c
 
 ### 6.11 Matched silent timing separates local utility from complete implementation cost
 
-The non-silent diagnostic runs expose an important cost-accounting distinction. Table 11 reports Abaqus analysis CPU and reported wall time for predictor-off, record and hybrid jobs. The W16 predictor jobs wrote per-state diagnostic CSV data, so their excess over predictor-off includes inference, feature and state work, diagnostic I/O and any change in solver effort. It is a total non-silent difference, not a decomposition that assigns every excess second to the GRU.
+The non-silent diagnostic runs expose an important cost-accounting distinction. Table 9 reports Abaqus analysis CPU and reported wall time for predictor-off, record and hybrid jobs. The W16 predictor jobs wrote per-state diagnostic CSV data, so their excess over predictor-off includes inference, feature and state work, diagnostic I/O and any change in solver effort. It is a total non-silent difference, not a decomposition that assigns every excess second to the GRU.
 
 | Path | Off CPU / wall (s) | Record CPU / wall (s) | Hybrid CPU / wall (s) | Hybrid − off CPU / wall (s) |
 |---|---:|---:|---:|---:|
@@ -530,7 +504,7 @@ The non-silent diagnostic runs expose an important cost-accounting distinction. 
 | Shear | 22 / 25 | 31 / 34 | 30 / 33 | +8 / +8 |
 | Non-proportional | 50 / 59 | 80 / 88 | 64 / 72 | +14 / +13 |
 
-*Table 11. Non-silent calibration cost diagnostics at one-second Abaqus report resolution. Predictor jobs include per-state diagnostic output. Differences are descriptive measurements on one calibration RVE; they are not pure inference times or population estimates.*
+*Table 9. Non-silent calibration cost diagnostics at one-second Abaqus report resolution. Predictor jobs include per-state diagnostic output. Differences are descriptive measurements on one calibration RVE; they are not pure inference times or population estimates.*
 
 All four hybrid totals exceed predictor-off: +7 s CPU for tension and compression, +8 s for shear and +14 s for the gated non-proportional ensemble. Within the ordinary non-silent pairs, record-to-hybrid differences are only about one second in the opposite direction. The much lower non-proportional hybrid total relative to record reflects both the pre-inference gate and the different prediction mode, so it also cannot be treated as a pure local-Newton saving.
 
@@ -538,9 +512,9 @@ All four hybrid totals exceed predictor-off: +7 s CPU for tension and compressio
 
 *Figure 9. Abaqus-reported CPU for predictor-off, record and hybrid calibration runs. Record and hybrid predictor jobs include diagnostic output; the title and legend retain that scope. These differences cannot be interpreted as pure neural-network compute time.*
 
-The W19 experiment removes per-state logging and measures the exact validation-best W16 tension expert. Four independent reconstructions of the production-safe source, each loaded with the exported seed-20261224 asset, produced the same fixed counters: 345,600 accepted states, 4,184,317 accepted-state local work, 552,960 cache hits, 345,600 misses and 898,560 total predictor calls. The local-work count exactly reproduces the W16 non-silent tension hybrid in Table 10. The earlier W9 cache model in the historical timing record produced 3,846,334 local work and is therefore not the same candidate. All four W19 on runs also completed 25 increments with one cutback and 42 global iterations, and their final stress differed from the original capture by $3.8147\times10^{-6}$ MPa.
+The W19 experiment removes per-state logging and measures the exact validation-best W16 tension expert. Four independent reconstructions of the production-safe source, each loaded with the exported seed-20261224 asset, produced the same fixed counters: 345,600 accepted states, 4,184,317 accepted-state local work, 552,960 cache hits, 345,600 misses and 898,560 total predictor calls. The local-work count exactly reproduces the W16 non-silent tension hybrid in Table 8. The earlier W9 cache model in the historical timing record produced 3,846,334 local work and is therefore not the same candidate. All four W19 on runs also completed 25 increments with one cutback and 42 global iterations, and their final stress differed from the original capture by $3.8147\times10^{-6}$ MPa.
 
-Table 12 gives the four counterbalanced timing pairs. The order alternates between predictor-on first and predictor-off first, which balances potential first-position drift across the experiment.
+Table 10 gives the four counterbalanced timing pairs. The order alternates between predictor-on first and predictor-off first, which balances potential first-position drift across the experiment.
 
 | Pair | Order | W16 expert on CPU / wall (s) | Predictor off CPU / wall (s) | Paired difference CPU / wall (s) |
 |---:|---|---:|---:|---:|
@@ -550,11 +524,11 @@ Table 12 gives the four counterbalanced timing pairs. The order alternates betwe
 | 4 | Off → on | 26 / 30 | 25 / 29 | +1 / +1 |
 | Mean |  | **26.50 / 30.50** | **25.00 / 29.25** | **+1.50 / +1.25** |
 
-*Table 12. W19 matched silent timing of the actual W16 tension expert on one calibration RVE, serial `cpus=1`. Compilation is excluded from Abaqus-reported analysis CPU and wall time. All four on runs pass the candidate identity and terminal-solution checks.*
+*Table 10. W19 matched silent timing of the actual W16 tension expert on one calibration RVE, serial `cpus=1`. Compilation is excluded from Abaqus-reported analysis CPU and wall time. All four on runs pass the candidate identity and terminal-solution checks.*
 
 ![Matched silent timing of the actual W16 tension expert](../results/polycrystal_closure/figures/fig4_alternating_timing.png)
 
-*Figure 10. Four counterbalanced silent pairs for the exact W16 tension expert and predictor-off. The actual expert remains higher in reported CPU and wall time in every pair; the counter identity and solution checks connect the timing to the same model used in Table 10.*
+*Figure 10. Four counterbalanced silent pairs for the exact W16 tension expert and predictor-off. The actual expert remains higher in reported CPU and wall time in every pair; the counter identity and solution checks connect the timing to the same model used in Table 8.*
 
 The descriptive mean complete-implementation difference is +1.50 s CPU and +1.25 s wall time. All four paired differences are positive. This is much smaller than the +7 s non-silent hybrid excess for tension, showing that diagnostic output and mode differences account for an important part of the latter. It is still not a decomposition of pure neural-network cost: the silent on job includes feature construction, the compact GRU, cache logic, fixed counters, state management and any feedback on solver work. With one RVE, one loading path, serial execution and one-second report resolution, these repeats establish direction and candidate identity for this experiment, not a general timing distribution. Compression, shear and the non-proportional fallback have no equally matched silent timing result.
 
@@ -646,11 +620,23 @@ The combined evidence yields a concrete reporting standard:
 
 The next scientific test is not another isolated accuracy benchmark. It is a prospectively frozen evaluation on multiple genuinely untouched polycrystal RVEs and loading paths, with externally timestamped protocols, autonomous path identification where claimed, matched silent timing of the exact W14 and W16 candidates on every path, and component ablations that separate neural arithmetic, feature construction, caching and fixed counters. The decisive endpoints are local Newton work, global iterations and completion together with complete CPU and wall time over independent RVE units. Only if those endpoints move in the same favourable direction should the method be described as an engineering acceleration.
 
+## Supplementary information
+
+The Supplementary Information accompanies this article as
+`warmstart_boundary_triptych_supplementary_information.pdf` and contains the
+two development-only tables removed from the main narrative: Table S1 gives
+the classical warm-start development ranking, and Table S2 gives the residual
+scale and event-policy selection relative to the selected classical base.
+Main-text Figure 4 and Section 6.6 report the resulting policies and their
+selection-optimistic status. Keeping these tables in the supplement shortens
+the main article without discarding the model-selection record or promoting
+development outcomes to held-out evidence.
+
 ## Data, code and reproducibility
 
 The working repository contains formal manifests, train-only normalizers, signed-slip audits, recurrent and sparse model checkpoints, exported Fortran assets, internally frozen configurations, per-state CSV logs, summary JSON/CSV files, generated figures and SHA-256 evidence manifests. The corrected single-element recurrent evidence manifest records 144 entries and the sparse-residual manifest 540 entries. The polycrystal W16 manifest records 149 artifacts; the post-closure W19 matched timing manifest records 41 artifacts including all four on/off runs, candidate identity checks, analysis summaries and derived figures. All were checked during workspace auditing with no missing file or hash mismatch. Raw Abaqus databases, compiled vendor libraries and vendor UMAT sources are subject to software licences and are not redistributed. Reproduction of the solver experiments requires licensed Abaqus 2024, Intel Fortran Classic 2021.13, Visual Studio 2022, Intel oneAPI and the Python environment recorded in `requirements_frozen.txt`.
 
-A public worktree and data release are recorded in `README.md` at https://github.com/gj178/sparse-cp-warmstart and https://github.com/gj178/sparse-cp-warmstart/releases/tag/v1.0.1. Release v1.0.1 archives the Stage I–II integrated draft, corrected standalone source drafts, shareable single-element models and compact evidence. It predates the Stage III polycrystal extension and therefore does not contain W16/W19 artifacts as an external release. The polycrystal code, reports, compact summaries and sanitized internal release candidate are present locally and checksum-bound; accountable-author review and a new versioned public release are still required before this three-stage manuscript is submitted. A persistent archive DOI was outstanding at the time of this draft. The authors must verify the final journal version, licence terms, data-availability statement, archive identifier and target-journal data policy before submission.
+The public worktree and versioned releases are available at https://github.com/gj178/sparse-cp-warmstart . Release v2.0.1 includes this three-stage author-review manuscript, its Supplementary Information, project-owned polycrystal code/tests/configurations, small checkpoints and checksum-bound compact evidence. The accompanying `polycrystal_retrainable_data_v2.0.1.tar.gz` release asset contains the 19 accepted-state HDF5 datasets, train-only normalizers, checkpoints, exported network assets and project-generated input/working-state files for offline retraining and audit. The archive can therefore be combined with the public v2.0.1 worktree to reconstruct the polycrystal training environment without the private workspace. Historic Release v1.0.1 remains the complete single-element data snapshot. No Abaqus/Oxford vendor source, commercial solver binary or ODB database is included. The release URL is version-pinned and checksummed; a separate persistent DOI had not yet been registered at the time of this draft. The authors must verify the final journal version, licence terms, data-availability statement, archive identifier and target-journal data policy before submission.
 
 ## Declarations
 

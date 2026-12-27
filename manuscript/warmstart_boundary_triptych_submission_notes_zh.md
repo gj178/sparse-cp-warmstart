@@ -4,7 +4,8 @@
 
 - `warmstart_boundary_triptych_paper_en.md`：英文主稿源文件。
 - `warmstart_boundary_triptych_paper_en.docx`：可编辑 Word 稿。
-- `warmstart_boundary_triptych_paper_en.pdf`：由 Word 稿导出的31页审阅版。
+- `warmstart_boundary_triptych_paper_en.pdf`：由 Word 稿导出的30页审阅版。
+- `warmstart_boundary_triptych_supplementary_information.md/.docx/.pdf`：2页补充材料，保留从主文移出的两张纯开发选择表（Table S1/S2）、选择理由及其与主文最终评估的关系。
 - `warmstart_boundary_triptych_highlights.txt`：5条Elsevier格式Highlights，最长75个字符。
 - `graphical_abstract_triptych.png/.pdf`：覆盖单胞递推、事件驱动稀疏残差和多晶路径专家的三阶段图形摘要。
 - `warmstart_boundary_triptych_claim_map.csv`：11条核心主张及其本地证据路径、允许解释和主要限制。
@@ -36,4 +37,4 @@
 .\.venv\Scripts\python.exe -X utf8 src_model\audit_triptych_submission.py
 ```
 
-审计检查摘要不超过250词、7个关键词、5条Highlights、12张表、10幅正文图、图形摘要尺寸、关键多晶数值与冻结JSON一致、11条主张的证据路径存在，以及Word中的图片与Markdown引用图片字节一致。该审计证明文档与证据绑定一致，不代替责任作者批准或期刊同行评审。
+审计检查摘要不超过250词、7个关键词、5条Highlights、10张主表、2张补充表、10幅正文图、图形摘要尺寸、关键多晶数值与冻结JSON一致、11条主张的证据路径存在，以及Word中的图片与Markdown引用图片字节一致。该审计证明文档与证据绑定一致，不代替责任作者批准或期刊同行评审。

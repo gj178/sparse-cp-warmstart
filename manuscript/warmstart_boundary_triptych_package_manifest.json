@@ -1,21 +1,36 @@
 {
-  "schema_version": "warmstart_boundary_triptych_package_v1",
-  "status": "author_review_draft_not_submission_approval",
+  "schema_version": "warmstart_boundary_triptych_package_v2",
+  "status": "author_review_draft_supplement_split",
   "artifacts": [
     {
       "path": "manuscript/warmstart_boundary_triptych_paper_en.md",
-      "bytes": 107711,
-      "sha256": "b332d2355207ac3312b0f6032797178c96f45db8ea21d1024df52ca0eb0be876"
+      "bytes": 107650,
+      "sha256": "680f13040922f7dbf53d4a7616bbc7c3bd70bee852504daac5b98ffdfc015710"
     },
     {
       "path": "manuscript/warmstart_boundary_triptych_paper_en.docx",
-      "bytes": 1157295,
-      "sha256": "66400fe5cf3617092a624d0076adb0f668f375592ff75d4dfb436c6a246832f6"
+      "bytes": 1156300,
+      "sha256": "230b4945ddc473851c64baaa6dd16aff6b11a07f3a40c695518802791dd0ebac"
     },
     {
       "path": "manuscript/warmstart_boundary_triptych_paper_en.pdf",
-      "bytes": 1550775,
-      "sha256": "9192f726ed534a0a47f899c0c2a0b29395c2e657ae9161047112a636b1e72c92"
+      "bytes": 1528164,
+      "sha256": "0d8a0717b64bb0c920b437bbe2271eb0ebb8214ccb76620a9842039bdd0b6d03"
+    },
+    {
+      "path": "manuscript/warmstart_boundary_triptych_supplementary_information.md",
+      "bytes": 3539,
+      "sha256": "3218f7942d814fbc398b6942d0a704bc5009966be15bcd2f17e6cf8ab87cf930"
+    },
+    {
+      "path": "manuscript/warmstart_boundary_triptych_supplementary_information.docx",
+      "bytes": 41138,
+      "sha256": "d7851e8103cc7333dffddd003ddb0110b343abbad638cbffebe204bbed9301f8"
+    },
+    {
+      "path": "manuscript/warmstart_boundary_triptych_supplementary_information.pdf",
+      "bytes": 275221,
+      "sha256": "6bf2d9aaba10831ed5130ad7324bc0f76eabc05d9445af20c970e42e3f475f36"
     },
     {
       "path": "manuscript/warmstart_boundary_triptych_highlights.txt",
@@ -29,8 +44,8 @@
     },
     {
       "path": "manuscript/warmstart_boundary_triptych_submission_notes_zh.md",
-      "bytes": 3099,
-      "sha256": "c1884841171805a54ce58ed8ff907f66d86ae5afd5a1fefe4626c17cf26a7230"
+      "bytes": 3331,
+      "sha256": "751130b6dcfbd9366604aa9aeefbf1f7cd2d23c1c6c50f0a218ce1bc857c3743"
     },
     {
       "path": "manuscript/graphical_abstract_triptych.png",
@@ -44,8 +59,8 @@
     },
     {
       "path": "src_model/audit_triptych_submission.py",
-      "bytes": 6013,
-      "sha256": "00899fad37ccbaef0c00404d0a72727ccc3f8e80277f44a915f02b5f2a52c62c"
+      "bytes": 6666,
+      "sha256": "62b4aefaeb8df7ff3f5e86c6a8f2732df519ef17628aed7f3efc1f03bb5610be"
     },
     {
       "path": "src_model/render_triptych_graphical_abstract.py",

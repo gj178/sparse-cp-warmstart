@@ -5,7 +5,7 @@ three-stage crystal-plasticity warm-start study. It asks when a learned stress
 prediction supplies useful Newton-solver initialization rather than merely
 lowering prediction error.
 
-The current release is **v2.0.0**. It adds a controlled 3D polycrystal study to
+The current release is **v2.0.1**. It adds a controlled 3D polycrystal study to
 the corrected single-element recurrent and event-driven sparse-residual work
 released in v1.0.1. The immutable v1.0.0 and v1.0.1 tags and releases remain
 available.
@@ -40,9 +40,12 @@ path routing, one material and a coarse mesh.
 
 ## Manuscript and review package
 
-- `manuscript/warmstart_boundary_triptych_paper_en.pdf` — 31-page review copy.
+- `manuscript/warmstart_boundary_triptych_paper_en.pdf` — 30-page review copy.
 - `manuscript/warmstart_boundary_triptych_paper_en.docx` — editable manuscript.
 - `manuscript/warmstart_boundary_triptych_paper_en.md` — source text.
+- `manuscript/warmstart_boundary_triptych_supplementary_information.md`,
+  `.docx` and `.pdf` — two-page Supplementary Information containing the two
+  development-only tables removed from the main article.
 - `manuscript/warmstart_boundary_triptych_highlights.txt` — five highlights.
 - `manuscript/graphical_abstract_triptych.png` and `.pdf` — three-stage
   graphical abstract.
@@ -83,13 +86,16 @@ this repository.
 
 The five HDF5 files from the single-element online-consistent study remain
 stored with Git LFS and are available in v1.0.1 and later tags. The large
-project-owned polycrystal accepted-state HDF5 files (about 1.4 GiB), per-state
-gzip prediction logs and commercial solver databases are not committed here.
-Their shapes, roles, selection logic and SHA-256 values remain recorded in the
-versioned normalizers, compact summaries and manifests. Reproducing the
-polycrystal solver jobs requires the project author's local data workspace plus
-separately licensed Abaqus/Standard 2024, the Oxford crystal-plasticity UMAT,
-Intel Fortran Classic 2021.13, Visual Studio 2022 and Intel oneAPI.
+project-owned polycrystal accepted-state HDF5 files (about 1.4 GiB) are not
+committed to Git history. They are deposited as the versioned GitHub Release
+asset `polycrystal_retrainable_data_v2.0.1.tar.gz`, together with the train-only
+normalizers, compact checkpoints, exported W16 assets, project configurations
+and generated inputs/working-state prototypes. That asset and the public
+v2.0.1 worktree form the retrainable polycrystal data/code package. Per-state
+gzip prediction logs and commercial solver databases remain outside the
+release. Reproducing solver jobs additionally requires separately licensed
+Abaqus/Standard 2024, the Oxford crystal-plasticity UMAT, Intel Fortran Classic
+2021.13, Visual Studio 2022 and Intel oneAPI.
 
 No Oxford/Abaqus vendor source, compiled library, executable, object file or
 ODB database is redistributed.
@@ -117,7 +123,7 @@ The original v1.0.0/v1.0.1 layout is preserved:
 - `archive/` — superseded standalone boundary draft retained for provenance.
 - `results/` — compact single-element and polycrystal evidence.
 
-The v2.0.0 addition follows the actual research layout rather than flattening
+The v2.0.x addition follows the actual research layout rather than flattening
 it: project-owned polycrystal code remains under `src_polycrystal/`, while
 models, results, docs, tests and configs use their W-week or closure names so
 that a number in the manuscript can be traced to its exact artifact.
