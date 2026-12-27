@@ -7,10 +7,11 @@
   tables and 10 figures.
 - Adds Markdown, editable Word and PDF versions of the Supplementary
   Information while retaining the development record and its limitations.
-- Deposits the retrainable polycrystal data as the versioned GitHub Release
-  asset `polycrystal_retrainable_data_v2.0.1.tar.gz`: 19 accepted-state HDF5
-  datasets, normalizers, compact project-owned checkpoints, W16 exported
-  assets, configurations and generated inputs/working-state prototypes.
+- Deposits the retrainable polycrystal data in the versioned GitHub Release
+  v2.0.1 as 19 named accepted-state HDF5 assets plus the compact
+  `polycrystal_retrainable_metadata_v2.0.1.tar.gz` containing normalizers,
+  project-owned checkpoints, W16 exported assets, configurations and generated
+  inputs/working-state prototypes, with a machine-readable path/checksum map.
 - Updates the public manifest and release package; vendor solver materials,
   compiled libraries, ODB databases and large per-state logs remain excluded.
 

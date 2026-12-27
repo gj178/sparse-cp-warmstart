@@ -87,13 +87,16 @@ this repository.
 The five HDF5 files from the single-element online-consistent study remain
 stored with Git LFS and are available in v1.0.1 and later tags. The large
 project-owned polycrystal accepted-state HDF5 files (about 1.4 GiB) are not
-committed to Git history. They are deposited as the versioned GitHub Release
-asset `polycrystal_retrainable_data_v2.0.1.tar.gz`, together with the train-only
+committed to Git history. They are deposited as 19 named HDF5 assets in the
+versioned GitHub Release v2.0.1. The companion
+`polycrystal_retrainable_metadata_v2.0.1.tar.gz` asset supplies the train-only
 normalizers, compact checkpoints, exported W16 assets, project configurations
-and generated inputs/working-state prototypes. That asset and the public
-v2.0.1 worktree form the retrainable polycrystal data/code package. Per-state
-gzip prediction logs and commercial solver databases remain outside the
-release. Reproducing solver jobs additionally requires separately licensed
+and generated inputs/working-state prototypes. `DATA_ASSET_MAP.csv` and
+`polycrystal_retrainable_assets_v2.0.1.sha256` map every HDF5 download to its
+repository path and pin every byte. The release assets and public v2.0.1
+worktree form the retrainable polycrystal data/code package. Per-state gzip
+prediction logs and commercial solver databases remain outside the release.
+Reproducing solver jobs additionally requires separately licensed
 Abaqus/Standard 2024, the Oxford crystal-plasticity UMAT, Intel Fortran Classic
 2021.13, Visual Studio 2022 and Intel oneAPI.
 

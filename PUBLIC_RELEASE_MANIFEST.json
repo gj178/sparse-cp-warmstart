@@ -1,7 +1,7 @@
 {
   "version": "2.0.1",
-  "created_utc": "2026-12-27T14:15:43.479462+00:00",
-  "scope": "Three-stage crystal-plasticity warm-start study: source, compact evidence, small project-owned models, main/supplementary manuscripts; polycrystal raw HDF5 available as v2.0.1 Release asset; vendor solver materials excluded.",
+  "created_utc": "2026-12-27T14:34:21.255811+00:00",
+  "scope": "Three-stage crystal-plasticity warm-start study: source, compact evidence, small project-owned models, main/supplementary manuscripts; polycrystal HDF5 and metadata available as v2.0.1 Release assets; vendor solver materials excluded.",
   "files": [
     {
       "path": ".gitattributes",
@@ -15,8 +15,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 3374,
-      "sha256": "6abf40c013342c151c320f3dba7be01ba87d54cb51cca0dbe202f22d16da6333"
+      "bytes": 3449,
+      "sha256": "a84a1fc2dafc0723464e6073a3d336ed168087605425a680166f3d2b044307a6"
     },
     {
       "path": "CITATION.cff",
@@ -40,8 +40,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 7382,
-      "sha256": "d199635335c6b189dce88f64dc8ed98fd477e3f01c2dfb8d2933af960573fc39"
+      "bytes": 7569,
+      "sha256": "37ce0ffd205006c9722c3bab80c407a0c9deffcda00eb749b03a090bf0aa1d4e"
     },
     {
       "path": "archive/prior_boundary_draft/boundary_figures/fig1_accuracy_is_not_iteration_benefit.pdf",
